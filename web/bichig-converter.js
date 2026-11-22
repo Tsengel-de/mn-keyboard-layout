@@ -456,17 +456,17 @@
       } else if (/^[A-Za-zА-Яа-яӨөҮүЁё-]+$/u.test(tok)) {
         result += convertWord(tok);
       } else if (convertPunct && tok === '.') {
-        result += ' ' + BICHIG_FULL_STOP;
+        result += BICHIG_FULL_STOP;
       } else if (convertPunct && tok === ',') {
-        result += ' ' + BICHIG_COMMA;
+        result += BICHIG_COMMA;
       } else if (convertPunct && tok === ':') {
         result += BICHIG_COLON;
       } else if (convertPunct && tok === '...') {
         result += BICHIG_ELLIPSIS;
       } else if (convertPunct && tok === '?') {
-        result += ' ?';
+        result += '?';
       } else if (convertPunct && tok === '!') {
-        result += ' !';
+        result += '!';
       } else {
         result += tok;
       }
