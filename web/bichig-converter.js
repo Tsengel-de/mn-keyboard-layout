@@ -244,6 +244,12 @@
   // Lexicon storage
   let LEXICON = {};
 
+  function ensureLexiconLoaded() {
+    if (Object.keys(LEXICON).length === 0 && typeof window !== 'undefined' && window.BICHIG_LEXICON) {
+      LEXICON = window.BICHIG_LEXICON;
+    }
+  }
+
   // Try synchronous load in Node.js
   if (typeof require !== 'undefined') {
     try {
@@ -277,6 +283,7 @@
 
   function convertWord(w) {
     if (!w) return '';
+    ensureLexiconLoaded();
     const lower = w.toLowerCase();
 
     // 1. Direct dictionary match (exact headword or compound)
@@ -373,6 +380,7 @@
 
   function convertText(text, options = {}) {
     if (!text || typeof text !== 'string') return '';
+    ensureLexiconLoaded();
     const convertPunct = options.convertPunctuation !== false;
     const convertNumbers = options.convertDigits !== false;
 
@@ -474,6 +482,10 @@
 
   // Asynchronous lexicon loading for browser
   function initBrowserLexicon(url) {
+    ensureLexiconLoaded();
+    if (Object.keys(LEXICON).length > 0) {
+      return Promise.resolve(true);
+    }
     const targetUrl = url || 'data/lexicon.json';
     return fetch(targetUrl)
       .then(res => res.json())
@@ -494,6 +506,9 @@
     convertDigits: convertDigits,
     initBrowserLexicon: initBrowserLexicon,
     setLexicon: (lex) => { LEXICON = lex; },
-    isReady: () => Object.keys(LEXICON).length > 0
+    isReady: () => {
+      ensureLexiconLoaded();
+      return Object.keys(LEXICON).length > 0;
+    }
   };
 }));

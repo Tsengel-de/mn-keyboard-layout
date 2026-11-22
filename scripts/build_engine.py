@@ -19,6 +19,7 @@ GRAMMAR_CSV = Path("/home/bachka/repos-privat/tsengel-de/language-dev/mongolian-
 GOLD_PAIRS = Path("/home/bachka/repos-privat/tsengel-de/language-dev/mongolian-ai-language-platform/data/gold_standards/mongolian_grammar_corpus/mongolian_grammar_master_gold_pairs.txt")
 BICHIG_MAPPING = Path("/home/bachka/repos-privat/tsengel-de/language-dev/apple-dictionary-mongolian/data/bichig_mapping.json")
 OUT_JSON = BASE_DIR / "web" / "data" / "lexicon.json"
+OUT_JS = BASE_DIR / "web" / "data" / "lexicon.js"
 
 OUT_JSON.parent.mkdir(parents=True, exist_ok=True)
 
@@ -285,5 +286,10 @@ print(f"Total unified lexicon: {len(lexicon)} entries.")
 
 with open(OUT_JSON, "w", encoding="utf-8") as f:
     json.dump(lexicon, f, ensure_ascii=False, separators=(",", ":"))
-
 print(f"Saved to {OUT_JSON} ({OUT_JSON.stat().st_size / 1024 / 1024:.2f} MB)")
+
+with open(OUT_JS, "w", encoding="utf-8") as f:
+    f.write("window.BICHIG_LEXICON = ")
+    json.dump(lexicon, f, ensure_ascii=False, separators=(",", ":"))
+    f.write(";\n")
+print(f"Saved to {OUT_JS} ({OUT_JS.stat().st_size / 1024 / 1024:.2f} MB)")
