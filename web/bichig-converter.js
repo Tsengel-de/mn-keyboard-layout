@@ -474,8 +474,8 @@
     }
 
     // Post-processing:
-    // Normalize regular spaces (do NOT match NNBSP \u202F or MVS \u180E)
-    result = result.replace(/[ \t\r\n]+/g, ' ').trim();
+    // Normalize regular spaces preserving newlines (do NOT match NNBSP \u202F or MVS \u180E)
+    result = result.replace(/[ \t]+/g, ' ').replace(/[ \t]*\n[ \t]*/g, '\n').trim();
 
     return result;
   }

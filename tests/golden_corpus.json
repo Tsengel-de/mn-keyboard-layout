@@ -4,7 +4,10 @@
     "category": "Presidential Inauguration / State News",
     "cyrillic": "Монгол Улсын зургаа дахь Ерөнхийлөгч У.Хүрэлсүхийг хүндэтгэн үдэх ёслол өнөөдөр Сүхбаатарын талбайд боллоо.",
     "traditional": "ᠮᠣᠩᠭᠣᠯ ᠤᠯᠤᠰ ᠤᠨ ᠵᠢᠷᠭᠤᠭᠠᠨ ᠳᠠᠬᠢ ᠶᠡᠷᠦᠩᠬᠡᠶᠢᠯᠡᠭᠴᠢ ᠤ ∙ ᠬᠦᠷᠡᠯᠰᠦᠬᠡ ᠶᠢ ᠬᠦᠨᠳᠦᠳᠬᠡᠨ ᠦᠳᠡᠬᠦ ᠶᠣᠰᠣᠯᠠᠯ ᠥᠨᠥᠳᠦᠷ ᠰᠦᠬᠡᠪᠠᠭᠠᠲᠤᠷ ᠤᠨ ᠲᠠᠯᠠᠪᠠᠢ ᠳᠤ ᠪᠣᠯᠪᠠ ᠃",
-    "romanization": "Mongɣol ulus-un jirɣuɣan daki yerüngkeyilegči u . kürelsüke-yi kündüdkün üdekü yosulal önödür sükebaɣatur-un talabai-du bolba ."
+    "romanization": "Mongɣol ulus-un jirɣuɣan daki yerüngkeyilegči u . kürelsüke-yi kündüdkün üdekü yosulal önödür sükebaɣatur-un talabai-du bolba .",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ ᠤᠯᠤᠰ ᠤᠨ ᠵᠢᠷᠭᠤᠭᠠᠨ ᠳᠠᠬᠢ ᠶᠡᠷᠦᠩᠬᠡᠶᠢᠯᠡᠭᠴᠢ ᠤ ∙ ᠬᠦᠷᠡᠯᠰᠦᠬᠡ ᠶᠢ ᠬᠦᠨᠳᠦᠳᠬᠡᠨ ᠦᠳᠡᠬᠦ ᠶᠣᠰᠤᠯᠠᠯ ᠥᠨᠦᠳᠦᠷ ᠰᠦᠬᠡᠪᠠᠭᠠᠲᠤᠷ ᠤᠨ ᠲᠠᠯᠠᠪᠠᠢ ᠳᠤ ᠪᠣᠯᠪᠠ ᠃"
+    ]
   },
   {
     "id": "BENCHMARK-USER-002",
@@ -18,14 +21,20 @@
     "category": "Linguistic Framework & Methodological Foundations",
     "cyrillic": "Монгол хэлзүй",
     "traditional": "ᠮᠣᠩᠭᠣᠯ ᠬᠡᠯᠡᠨ ᠦ ᠵᠦᠢ",
-    "romanization": "Mongγol kelen-ü jüi"
+    "romanization": "Mongγol kelen-ü jüi",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ ᠬᠡᠯᠡᠨ ᠦ ᠵᠦᠢ"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-00002",
     "category": "Linguistic Framework & Methodological Foundations",
     "cyrillic": "Монгол судлаач",
     "traditional": "ᠮᠣᠩᠭᠣᠯ ᠰᠤᠳᠤᠯᠤᠭᠴᠢ",
-    "romanization": "Mongγol suduluγči"
+    "romanization": "Mongγol suduluγči",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ ᠰᠤᠳᠤᠯᠤᠭᠴᠢ"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-00003",
@@ -60,7 +69,10 @@
     "category": "Linguistic Framework & Methodological Foundations",
     "cyrillic": "Монгол",
     "traditional": "ᠮᠣᠩᠭᠣᠯ",
-    "romanization": "Mongγol"
+    "romanization": "Mongγol",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-00008",
@@ -130,14 +142,20 @@
     "category": "Linguistic Framework & Methodological Foundations",
     "cyrillic": "Монгол судлаач",
     "traditional": "ᠮᠣᠩᠭᠣᠯ ᠰᠤᠳᠤᠯᠤᠭᠴᠢ",
-    "romanization": "Mongγol suduluγči"
+    "romanization": "Mongγol suduluγči",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ ᠰᠤᠳᠤᠯᠤᠭᠴᠢ"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-00018",
     "category": "Linguistic Framework & Methodological Foundations",
     "cyrillic": "Өвөр Монголын Их Сургууль",
     "traditional": "ᠥᠪᠥᠷ ᠮᠣᠩᠭᠣᠯ ᠤᠨ ᠶᠡᠬᠡ ᠰᠤᠷᠭᠠᠭᠤᠯᠢ",
-    "romanization": "Öbör Mongγol-un yeke surγaγuli"
+    "romanization": "Öbör Mongγol-un yeke surγaγuli",
+    "variants": [
+      "ᠥᠪᠥᠷ ᠮᠣᠩᠭᠤᠯ ᠤᠨ ᠶᠡᠬᠡ ᠰᠤᠷᠭᠠᠭᠤᠯᠢ"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-00019",
@@ -158,7 +176,10 @@
     "category": "Linguistic Framework & Methodological Foundations",
     "cyrillic": "Монгол бичиг",
     "traditional": "ᠮᠣᠩᠭᠣᠯ ᠪᠢᠴᠢᠭ",
-    "romanization": "Mongγol bičig"
+    "romanization": "Mongγol bičig",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ ᠪᠢᠴᠢᠭ"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-00022",
@@ -207,7 +228,10 @@
     "category": "Linguistic Framework & Methodological Foundations",
     "cyrillic": "Бичгийн монгол хэл",
     "traditional": "ᠪᠢᠴᠢᠭ ᠦᠨ ᠮᠣᠩᠭᠣᠯ ᠬᠡᠯᠡ",
-    "romanization": "Bičig-ün mongγol kele"
+    "romanization": "Bičig-ün mongγol kele",
+    "variants": [
+      "ᠪᠢᠴᠢᠭ ᠦᠨ ᠮᠣᠩᠭᠤᠯ ᠬᠡᠯᠡ"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-00029",
@@ -228,14 +252,20 @@
     "category": "Classical Mongolian Script & Historical Phonology",
     "cyrillic": "Монгол хэлний зүй",
     "traditional": "ᠮᠣᠩᠭᠣᠯ ᠬᠡᠯᠡᠨ ᠦ ᠵᠦᠢ",
-    "romanization": "mongɣol kelen-ü ǰüi"
+    "romanization": "mongɣol kelen-ü ǰüi",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ ᠬᠡᠯᠡᠨ ᠦ ᠵᠦᠢ"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-00178",
     "category": "Classical Mongolian Script & Historical Phonology",
     "cyrillic": "Монгол хэл",
     "traditional": "ᠮᠣᠩᠭᠣᠯ ᠬᠡᠯᠡ",
-    "romanization": "mongɣol kele"
+    "romanization": "mongɣol kele",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ ᠬᠡᠯᠡ"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-00179",
@@ -277,7 +307,10 @@
     "category": "Classical Mongolian Script & Historical Phonology",
     "cyrillic": "Өвөр Монгол",
     "traditional": "ᠥᠪᠥᠷ ᠮᠣᠩᠭᠣᠯ",
-    "romanization": "öbör mongɣol"
+    "romanization": "öbör mongɣol",
+    "variants": [
+      "ᠥᠪᠥᠷ ᠮᠣᠩᠭᠤᠯ"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-00185",
@@ -375,7 +408,10 @@
     "category": "Classical Mongolian Script & Historical Phonology",
     "cyrillic": "монголоо",
     "traditional": "ᠮᠣᠩᠭᠣᠯ ᠢᠶᠠᠨ",
-    "romanization": "mongɣol-iyan"
+    "romanization": "mongɣol-iyan",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ ᠢᠶᠠᠨ"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-00199",
@@ -529,7 +565,10 @@
     "category": "Modern Cyrillic Orthography & Phonotactics",
     "cyrillic": "монгол",
     "traditional": "ᠮᠣᠩᠭᠣᠯ",
-    "romanization": "mongɣol"
+    "romanization": "mongɣol",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-00554",
@@ -676,7 +715,10 @@
     "category": "Lexicology & Derivational Suffixes",
     "cyrillic": "монголч",
     "traditional": "ᠮᠣᠩᠭᠣᠯᠴᠢ",
-    "romanization": "mongɣolči"
+    "romanization": "mongɣolči",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯᠴᠢ"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-01229",
@@ -1325,7 +1367,10 @@
     "category": "Morphology: Numerals & Quantifiers",
     "cyrillic": "1939 оны зун Монгол, Зөвлөлтийн хамтарсан хүч Халх голд Японы цэргийг бут цохив.",
     "traditional": "1939 ᠣᠨ ᠤ ᠵᠤᠨ ᠮᠣᠩᠭᠣᠯ᠂ ᠵᠥᠪᠯᠡᠯᠲᠦ ᠶᠢᠨ ᠬᠠᠮᠲᠤᠷᠠᠭᠰᠠᠨ ᠬᦦᠴᠦ ᠬᠠᠯᠬ᠎ᠠ ᠭᠣᠤᠯ ᠳᠤ ᠶᠠᠫᠣᠨ ᠤ ᠴᠡᠷᠢᠭ ᠢ ᠪᠤᠲᠠ ᠴᠣᠬᠢᠪᠠ ᠃",
-    "romanization": "1939 on-u jun mongɣol, jöbleltü-yin qamturaɣsan küčü qalq-a ɣoul-du yapon-u čerig-i buta čoqiba ."
+    "romanization": "1939 on-u jun mongɣol, jöbleltü-yin qamturaɣsan küčü qalq-a ɣoul-du yapon-u čerig-i buta čoqiba .",
+    "variants": [
+      "1939 ᠣᠨ ᠤ ᠵᠤᠨ ᠮᠣᠩᠭᠤᠯ᠂ ᠵᠥᠪᠯᠡᠯᠲᠦ ᠶᠢᠨ ᠬᠠᠮᠲᠤᠷᠠᠭᠰᠠᠨ ᠬᦦᠴᠦ ᠬᠠᠯᠬ᠎ᠠ ᠭᠣᠤᠯ ᠳᠤ ᠶᠠᠫᠣᠨ ᠤ ᠴᠡᠷᠢᠭ ᠢ ᠪᠤᠲᠠ ᠴᠣᠬᠢᠪᠠ ᠃"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-03418",
@@ -1437,7 +1482,10 @@
     "category": "Morphology: Numerals & Quantifiers",
     "cyrillic": "Өнөөдөр би өдөржин ийш тийш явсан.",
     "traditional": "ᠥᠨᠥᠳᠦᠷ ᠪᠢ ᠡᠳᠦᠷᠵᠢᠨ ᠢᠶᠢᠰᠢ ᠲᠡᠶᠢᠰᠢ ᠶᠠᠪᠤᠪᠠ ᠃",
-    "romanization": "önödür bi edürjin iyisi teyisi yabuba ."
+    "romanization": "önödür bi edürjin iyisi teyisi yabuba .",
+    "variants": [
+      "ᠥᠨᠦᠳᠦᠷ ᠪᠢ ᠡᠳᠦᠷᠵᠢᠨ ᠢᠶᠢᠰᠢ ᠲᠡᠶᠢᠰᠢ ᠶᠠᠪᠤᠪᠠ ᠃"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-03434",
@@ -1528,7 +1576,10 @@
     "category": "Morphology: Pronouns & Deixis",
     "cyrillic": "Бид өнөөдөр оюутны арваадтай нь хамт ажил хийсэн.",
     "traditional": "ᠪᠢᠳᠠ ᠥᠨᠥᠳᠦᠷ ᠣᠶᠤᠲᠠᠨ ᠤ ᠠᠷᠪᠠᠭᠠᠳ ᠲᠠᠢ ᠨᠢ ᠬᠠᠮᠲᠤ ᠠᠵᠢᠯ ᠬᠢᠭᠰᠡᠨ ᠃",
-    "romanization": "bida önödür oyutan-u arbaɣad-tai ni qamtu ajil kigsen ."
+    "romanization": "bida önödür oyutan-u arbaɣad-tai ni qamtu ajil kigsen .",
+    "variants": [
+      "ᠪᠢᠳᠠ ᠥᠨᠦᠳᠦᠷ ᠣᠶᠤᠲᠠᠨ ᠤ ᠠᠷᠪᠠᠭᠠᠳ ᠲᠠᠢ ᠨᠢ ᠬᠠᠮᠲᠤ ᠠᠵᠢᠯ ᠬᠢᠭᠰᠡᠨ ᠃"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-03706",
@@ -1640,7 +1691,10 @@
     "category": "Morphology: Pronouns & Deixis",
     "cyrillic": "долоохон",
     "traditional": "ᠳᠣᠯᠣᠭᠠᠬᠠᠨ",
-    "romanization": "doluɣaqan"
+    "romanization": "doluɣaqan",
+    "variants": [
+      "ᠳᠣᠯᠤᠭᠠᠬᠠᠨ"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-03722",
@@ -1675,7 +1729,10 @@
     "category": "Morphology: Pronouns & Deixis",
     "cyrillic": "Тэр өнөөдөр тавхан цаг ажиллав.",
     "traditional": "ᠲᠡᠷᠡ ᠥᠨᠥᠳᠦᠷ ᠲᠠᠪᠤᠬᠠᠨ ᠴᠠᠭ ᠠᠵᠢᠯᠯᠠᠪᠠ ᠃",
-    "romanization": "tere önödür tabuqan čaɣ ajillaba ."
+    "romanization": "tere önödür tabuqan čaɣ ajillaba .",
+    "variants": [
+      "ᠲᠡᠷᠡ ᠥᠨᠦᠳᠦᠷ ᠲᠠᠪᠤᠬᠠᠨ ᠴᠠᠭ ᠠᠵᠢᠯᠯᠠᠪᠠ ᠃"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-03727",
@@ -1710,7 +1767,10 @@
     "category": "Morphology: Adverbs & Postpositions",
     "cyrillic": "Бид Монголд ирээд 5 жил гаруй болж байна.",
     "traditional": "ᠪᠢᠳᠡ ᠮᠣᠩᠭᠣᠯ ᠳᠤ ᠢᠷᠡᠭᠡᠳ 5 ᠵᠢᠯ ᠭᠠᠷᠤᠢ ᠪᠣᠯᠵᠤ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
-    "romanization": "bide mongɣol-du ireged 5 jil ɣarui bolju bayin-a ."
+    "romanization": "bide mongɣol-du ireged 5 jil ɣarui bolju bayin-a .",
+    "variants": [
+      "ᠪᠢᠳᠡ ᠮᠣᠩᠭᠤᠯ ᠳᠤ ᠢᠷᠡᠭᠡᠳ 5 ᠵᠢᠯ ᠭᠠᠷᠤᠢ ᠪᠣᠯᠵᠤ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-04343",
@@ -1738,7 +1798,10 @@
     "category": "Morphology: Adverbs & Postpositions",
     "cyrillic": "Бид Монголд 3 жил орчим амьдарна.",
     "traditional": "ᠪᠢᠳᠡ ᠮᠣᠩᠭᠣᠯ ᠳᠤ 3 ᠵᠢᠯ ᠣᠷᠴᠢᠮ ᠠᠮᠢᠳᠤᠷᠨ᠎ᠠ ᠃",
-    "romanization": "bide mongɣol-du 3 jil orchim amidurn-a ."
+    "romanization": "bide mongɣol-du 3 jil orchim amidurn-a .",
+    "variants": [
+      "ᠪᠢᠳᠡ ᠮᠣᠩᠭᠤᠯ ᠳᠤ 3 ᠵᠢᠯ ᠣᠷᠴᠢᠮ ᠠᠮᠢᠳᠤᠷᠨ᠎ᠠ ᠃"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-04347",
@@ -1766,7 +1829,10 @@
     "category": "Morphology: Adverbs & Postpositions",
     "cyrillic": "Ирэх хавар гэхэд миний монгол хэл овоо болно гэж найдаж байна.",
     "traditional": "ᠢᠷᠡᠬᠦ ᠬᠠᠪᠤᠷ ᠭᠡᠬᠦ ᠳᠦ ᠮᠢᠨᠦ ᠮᠣᠩᠭᠣᠯ ᠬᠡᠯᠡ ᠣᠪᠣᠭᠣ ᠪᠣᠯᠣᠨ᠎ᠠ ᠭᠡᠵᠦ ᠨᠠᠶᠢᠳᠠᠵᠤ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
-    "romanization": "irekü qabur gekü-dü minü mongɣol kele oboɣo bolon-a gejü nayidaju bayin-a ."
+    "romanization": "irekü qabur gekü-dü minü mongɣol kele oboɣo bolon-a gejü nayidaju bayin-a .",
+    "variants": [
+      "ᠢᠷᠡᠬᠦ ᠬᠠᠪᠤᠷ ᠭᠡᠬᠦ ᠳᠦ ᠮᠢᠨᠦ ᠮᠣᠩᠭᠤᠯ ᠬᠡᠯᠡ ᠣᠪᠣᠭᠣ ᠪᠣᠯᠣᠨ᠎ᠠ ᠭᠡᠵᠦ ᠨᠠᠶᠢᠳᠠᠵᠤ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-04351",
@@ -1836,14 +1902,20 @@
     "category": "Morphology: Adverbs & Postpositions",
     "cyrillic": "Миний монгол хэл жил тутам улам сайн болсоор байна.",
     "traditional": "ᠮᠢᠨᠦ ᠮᠣᠩᠭᠣᠯ ᠬᠡᠯᠡ ᠵᠢᠯ ᠲᠤᠲᠤᠮ ᠤᠯᠠᠮ ᠰᠠᠶᠢᠨ ᠪᠣᠯᠤᠭᠰᠠᠭᠠᠷ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
-    "romanization": "minü mongɣol kele jil tutum ulam sayin boluɣsaɣar bayin-a ."
+    "romanization": "minü mongɣol kele jil tutum ulam sayin boluɣsaɣar bayin-a .",
+    "variants": [
+      "ᠮᠢᠨᠦ ᠮᠣᠩᠭᠤᠯ ᠬᠡᠯᠡ ᠵᠢᠯ ᠲᠤᠲᠤᠮ ᠤᠯᠠᠮ ᠰᠠᠶᠢᠨ ᠪᠣᠯᠤᠭᠰᠠᠭᠠᠷ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-04361",
     "category": "Morphology: Adverbs & Postpositions",
     "cyrillic": "Монгол хэлээ сайжруулахын тулд өдөр тутам хичээллэж байна.",
     "traditional": "ᠮᠣᠩᠭᠣᠯ ᠬᠡᠯᠡ ᠪᠡᠨ ᠰᠠᠶᠢᠵᠢᠷᠠᠭᠤᠯᠬᠤ ᠶᠢᠨ ᠲᠤᠯᠠᠳᠠ ᠡᠳᠦᠷ ᠲᠤᠲᠤᠮ ᠬᠢᠴᠢᠶᠡᠯᠯᠡᠵᠦ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
-    "romanization": "mongɣol kele-ben sayijiraɣulqu-yin tulada edür tutum kichiyellejü bayin-a ."
+    "romanization": "mongɣol kele-ben sayijiraɣulqu-yin tulada edür tutum kichiyellejü bayin-a .",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ ᠬᠡᠯᠡ ᠪᠡᠨ ᠰᠠᠶᠢᠵᠢᠷᠠᠭᠤᠯᠬᠤ ᠶᠢᠨ ᠲᠤᠯᠠᠳᠠ ᠡᠳᠦᠷ ᠲᠤᠲᠤᠮ ᠬᠢᠴᠢᠶᠡᠯᠯᠡᠵᠦ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-04362",
@@ -1906,7 +1978,10 @@
     "category": "Morphology: Adverbs & Postpositions",
     "cyrillic": "Монголд ирэхийн тулд виз авах хэрэгтэй.",
     "traditional": "ᠮᠣᠩᠭᠣᠯ ᠳᠤ ᠢᠷᠡᠬᠦ ᠶᠢᠨ ᠲᠤᠯᠠᠳᠠ ᠸᠢᠽᠠ ᠠᠪᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠢ ᠃",
-    "romanization": "mongɣol-du irekü-yin tulada wisa abqu keregtei ."
+    "romanization": "mongɣol-du irekü-yin tulada wisa abqu keregtei .",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ ᠳᠤ ᠢᠷᠡᠬᠦ ᠶᠢᠨ ᠲᠤᠯᠠᠳᠠ ᠸᠢᠽᠠ ᠠᠪᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠢ ᠃"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-04371",
@@ -2011,7 +2086,10 @@
     "category": "Morphology: Conjunctions & Particles",
     "cyrillic": "Та монголоор ярьдаг уу? Үгүй.",
     "traditional": "ᠲᠠ ᠮᠣᠩᠭᠣᠯ ᠢᠶᠠᠷ ᠶᠠᠷᠢᠳᠠᠭ ᠤᠤ﹖ ᠦᠭᠡᠢ ᠃",
-    "romanization": "Ta mongoloor yaridag uu? Ügüi."
+    "romanization": "Ta mongoloor yaridag uu? Ügüi.",
+    "variants": [
+      "ᠲᠠ ᠮᠣᠩᠭᠤᠯ ᠢᠶᠠᠷ ᠶᠠᠷᠢᠳᠠᠭ ᠤᠤ﹖ ᠦᠭᠡᠢ ᠃"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-04837",
@@ -2168,7 +2246,10 @@
     "category": "Syntax: Sentence Structure, Clauses & Word Order",
     "cyrillic": "Би монгол багшаар англи хэл заалгадаг.",
     "traditional": "ᠪᠢ ᠮᠣᠩᠭᠣᠯ ᠪᠠᠭᠰᠢ ᠪᠠᠷ ᠠᠩᠭᠯᠢ ᠬᠡᠯᠡ ᠵᠢᠭᠠᠯᠭᠠᠳᠠᠭ ᠃",
-    "romanization": "Bi mongol bagshaar angli khel zaalgadag."
+    "romanization": "Bi mongol bagshaar angli khel zaalgadag.",
+    "variants": [
+      "ᠪᠢ ᠮᠣᠩᠭᠤᠯ ᠪᠠᠭᠰᠢ ᠪᠠᠷ ᠠᠩᠭᠯᠢ ᠬᠡᠯᠡ ᠵᠢᠭᠠᠯᠭᠠᠳᠠᠭ ᠃"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-05370",
@@ -2238,7 +2319,10 @@
     "category": "Syntax: Sentence Structure, Clauses & Word Order",
     "cyrillic": "Танд олон монгол ном бий юү?",
     "traditional": "ᠲᠠᠨ ᠳᠤ ᠣᠯᠠᠨ ᠮᠣᠩᠭᠣᠯ ᠨᠣᠮ ᠪᠤᠢ ᠶᠠᠭᠤ ﹖",
-    "romanization": "Tand olon mongol nom bii yü?"
+    "romanization": "Tand olon mongol nom bii yü?",
+    "variants": [
+      "ᠲᠠᠨ ᠳᠤ ᠣᠯᠠᠨ ᠮᠣᠩᠭᠤᠯ ᠨᠣᠮ ᠪᠤᠢ ᠶᠠᠭᠤ ﹖"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-05380",
@@ -2301,7 +2385,10 @@
     "category": "Syntax: Sentence Structure, Clauses & Word Order",
     "cyrillic": "Тэр Монголд хэзээ ирсэн бэ?",
     "traditional": "ᠲᠡᠷᠡ ᠮᠣᠩᠭᠣᠯ ᠳᠤ ᠬᠡᠵᠢᠶᠡ ᠢᠷᠡᠭᠰᠡᠨ ᠪᠤᠢ ﹖",
-    "romanization": "Ter Mongold khezee irsen be?"
+    "romanization": "Ter Mongold khezee irsen be?",
+    "variants": [
+      "ᠲᠡᠷᠡ ᠮᠣᠩᠭᠤᠯ ᠳᠤ ᠬᠡᠵᠢᠶᠡ ᠢᠷᠡᠭᠰᠡᠨ ᠪᠤᠢ ﹖"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-05389",
@@ -2371,7 +2458,10 @@
     "category": "Appendices: Morphological Matrices & Trilingual Index",
     "cyrillic": "Би монгол хоолонд дассан.",
     "traditional": "ᠪᠢ ᠮᠣᠩᠭᠣᠯ ᠬᠣᠭᠣᠯᠠᠨ ᠳᠤ ᠳᠠᠰᠴᠢᠬᠠᠢ ᠃",
-    "romanization": "Bi mongγol qoγulan-du dasčaqai."
+    "romanization": "Bi mongγol qoγulan-du dasčaqai.",
+    "variants": [
+      "ᠪᠢ ᠮᠣᠩᠭᠤᠯ ᠬᠣᠭᠣᠯᠠᠨ ᠳᠤ ᠳᠠᠰᠴᠢᠬᠠᠢ ᠃"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-05696",
@@ -2518,7 +2608,10 @@
     "category": "Appendices: Morphological Matrices & Trilingual Index",
     "cyrillic": "Монгол хэлийг сонирхдог.",
     "traditional": "ᠮᠣᠩᠭᠣᠯ ᠬᠡᠯᠡ ᠶᠢ ᠰᠣᠨᠢᠷᠬᠠᠳᠠᠭ ᠃",
-    "romanization": "Mongγol kele-yi sonirqadaγ."
+    "romanization": "Mongγol kele-yi sonirqadaγ.",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ ᠬᠡᠯᠡ ᠶᠢ ᠰᠣᠨᠢᠷᠬᠠᠳᠠᠭ ᠃"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-05717",

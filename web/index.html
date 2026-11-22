@@ -2017,6 +2017,7 @@ function convertCurrentText() {
     }
     if (wrapper) {
       wrapper.style.height = autoHeight + 'px';
+      wrapper.scrollLeft = 0;
       const btn = document.getElementById('btn-toggle-conv-height');
       if (btn) btn.innerText = '↕ ' + autoHeight + 'px';
     }
