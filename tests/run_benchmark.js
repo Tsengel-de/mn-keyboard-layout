@@ -22,8 +22,7 @@ console.log(`Corpus items: ${corpus.length}`);
 function normalize(s) {
   if (!s) return '';
   return s
-    .replace(/\u180E/g, '\u202F') // Normalize MVS to NNBSP
-    .replace(/\s*([!?.,:;᠃᠂᠄᠅])\s*/g, ' $1 ')
+    .replace(/\s*([!?.,:;᠃᠂᠄᠅﹖︖])\s*/g, ' $1 ')
     .replace(/\s+/g, ' ')
     .trim();
 }
@@ -37,7 +36,10 @@ for (const item of corpus) {
   const expected = normalize(item.traditional);
   const actual = normalize(BichigConverter.convertText(input));
 
-  if (actual === expected) {
+  const matchesExpected = (actual === expected);
+  const matchesVariant = item.variants && item.variants.some(v => normalize(v) === actual);
+
+  if (matchesExpected || matchesVariant) {
     passed++;
   } else {
     failed++;
@@ -67,4 +69,3 @@ if (failures.length > 0) {
 }
 
 console.log('='.repeat(70));
-

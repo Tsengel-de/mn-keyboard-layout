@@ -3,7 +3,9 @@
 Compiles the sovereign Mongolian Lexicon from:
 1. mongolian_grammar_master.csv & mongolian_grammar_master_gold_pairs.txt (5,970 verified grammatical pairs & compounds)
 2. bichig_mapping.json (27,789 verified Tsevel headwords)
-Extracts multi-word terms, grammatical units, and individual parallel word pairs.
+Preserves authentic Unicode characters:
+- \u202F (Narrow No-Break Space, NNBSP) for case endings and enclitics
+- \u180E (Mongolian Vowel Separator, MVS) for isolated stem-final vowels (a/e)
 Outputs a clean, authoritative lexicon.json for BichigConverter.
 """
 
@@ -23,7 +25,8 @@ OUT_JSON.parent.mkdir(parents=True, exist_ok=True)
 lexicon = {}
 
 def clean_term(s: str) -> str:
-    return s.strip().rstrip(" .?!,:;᠃᠂᠄᠅")
+    """Strip leading/trailing whitespace and punctuation."""
+    return s.strip().rstrip(" .?!,:;᠃᠂᠄᠅﹖︖")
 
 # 1. Base Headwords from bichig_mapping.json (27,789 words)
 print("1. Loading bichig_mapping.json...")
@@ -33,7 +36,7 @@ with open(BICHIG_MAPPING, "r", encoding="utf-8") as f:
         w = clean_term(cyr).lower()
         trad = clean_term(data.get("s", ""))
         galig = clean_term(data.get("g", ""))
-        if w and trad and len(trad) >= len(w) // 2: # filter out truncated 1-char corruptions like парк -> ᠫ
+        if w and trad and len(trad) >= len(w) // 2: # filter out 1-char truncated corruptions
             lexicon[w] = {"s": trad, "g": galig}
 
 print(f"Loaded {len(lexicon)} words from bichig_mapping.")
@@ -44,31 +47,48 @@ added_corpus = 0
 with open(GRAMMAR_CSV, "r", encoding="utf-8") as f:
     reader = csv.DictReader(f)
     for row in reader:
-        cyr = clean_term(row.get("cyrillic", ""))
-        trad = clean_term(row.get("traditional_script", "")).replace("\u180e", "\u202f")
+        cyr_raw = row.get("cyrillic", "").strip()
+        trad_raw = row.get("traditional_script", "").strip()
         galig = clean_term(row.get("romanization", ""))
-        if not cyr or not trad:
+        if not cyr_raw or not trad_raw:
             continue
         
-        # Whole phrase/word entry - OVERWRITES bichig_mapping
-        k = cyr.lower()
-        lexicon[k] = {"s": trad, "g": galig}
-        added_corpus += 1
+        # Store clean term (without trailing punctuation)
+        c_clean = clean_term(cyr_raw).lower()
+        t_clean = clean_term(trad_raw)
+        if c_clean and t_clean:
+            # Prefer full traditional_script with author's exact punctuation
+            lexicon[c_clean] = {"s": trad_raw, "g": galig}
+            added_corpus += 1
             
-        # Single-word parallel extraction if word counts match
-        c_words = cyr.split()
-        t_words = [w for w in trad.split() if w not in ("᠃", "᠂", "᠄", "∙")]
-        if len(c_words) == len(t_words) and len(c_words) > 1:
+        # Also index single word pairs from short aligned phrases (<= 3 words with equal counts)
+        c_words = c_clean.split()
+        t_words = t_clean.split()
+        if len(c_words) == len(t_words) and len(c_words) in (1, 2, 3):
             for cw, tw in zip(c_words, t_words):
-                cw_clean = clean_term(cw).lower()
-                tw_clean = clean_term(tw)
-                if cw_clean and tw_clean and len(cw_clean) > 2:
-                    lexicon[cw_clean] = {"s": tw_clean, "g": ""}
-                    added_corpus += 1
+                if len(cw) >= 2 and len(tw) >= 2 and cw not in lexicon:
+                    lexicon[cw] = {"s": tw, "g": ""}
 
 print(f"Added/Updated {added_corpus} entries from Grammar Corpus.")
 
-# 3. Add high-value sovereign named entities & historical roots
+# 3. Parse gold pairs text file for any extra entries
+if GOLD_PAIRS.exists():
+    with open(GOLD_PAIRS, "r", encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if not line or line.startswith("#"):
+                continue
+            parts = [p.strip() for p in line.split("||")]
+            if len(parts) >= 3:
+                trad = parts[0]
+                galig = parts[1]
+                cyr = parts[2]
+                c_clean = clean_term(cyr).lower()
+                t_clean = clean_term(trad)
+                if c_clean and t_clean:
+                    lexicon[c_clean] = {"s": trad, "g": galig}
+
+# 4. Add high-value sovereign named entities & historical roots
 SOVEREIGN_OVERRIDES = {
     "миний": {"s": "ᠮᠢᠨᠦ", "g": "minü"},
     "чиний": {"s": "ᠴᠢᠨᠦ", "g": "činü"},
@@ -77,15 +97,90 @@ SOVEREIGN_OVERRIDES = {
     "тэдний": {"s": "ᠲᠡᠳᠡᠨ\u202Fᠦ", "g": "teden-ü"},
     "таны": {"s": "ᠲᠠᠨ\u202Fᠤ", "g": "tan-u"},
     "таных": {"s": "ᠲᠠᠨ\u202Fᠤᠬᠢ", "g": "tan-uqi"},
-    "явъя": {"s": "ᠶᠠᠪᠤᠶ\u202Fᠠ", "g": "yabuya"},
+    "бид": {"s": "ᠪᠢᠳᠡ", "g": "bide"},
+    "бидэнд": {"s": "ᠪᠢᠳᠡᠨ\u202Fᠳᠦ", "g": "biden-dü"},
+    "биднийг": {"s": "ᠪᠢᠳᠡᠨ\u202Fᠢ", "g": "biden-i"},
+    "биднээс": {"s": "ᠪᠢᠳᠡᠨ\u202Fᠡᠴᠡ", "g": "biden-eče"},
+    "биднээр": {"s": "ᠪᠢᠳᠡᠨ\u202Fᠢᠶᠡᠷ", "g": "biden-iyer"},
+    "тэд": {"s": "ᠲᠡᠳᠡ", "g": "tede"},
+    "тэдэнд": {"s": "ᠲᠡᠳᠡᠨ\u202Fᠳᠦ", "g": "teden-dü"},
+    "тэднийг": {"s": "ᠲᠡᠳᠡᠨ\u202Fᠢ", "g": "teden-i"},
+    "тэднээс": {"s": "ᠲᠡᠳᠡᠨ\u202Fᠡᠴᠡ", "g": "teden-eče"},
+    "тэднээр": {"s": "ᠲᠡᠳᠡᠨ\u202Fᠢᠶᠡᠷ", "g": "teden-iyer"},
+    "нь": {"s": "ᠨᠢ", "g": "ni"},
+    "л": {"s": "ᠯᠡ", "g": "le"},
+    "лээ": {"s": "ᠯᠡᠭᠡ", "g": "lege"},
+    "лаа": {"s": "ᠯᠤᠭ\u180Eᠠ", "g": "luɣ-a"},
+    "лоо": {"s": "ᠯᠤᠭ\u180Eᠠ", "g": "luɣ-a"},
+    "лөө": {"s": "ᠯᠦᠭᠡ", "g": "lüge"},
+    "дээ": {"s": "ᠳᠡᠭᠡ", "g": "dege"},
+    "даа": {"s": "ᠳᠠᠭ\u180Eᠠ", "g": "daɣ-a"},
+    "доо": {"s": "ᠳᠠᠭ\u180Eᠠ", "g": "daɣ-a"},
+    "дөө": {"s": "ᠳᠡᠭᠡ", "g": "dege"},
+    "шүү": {"s": "ᠰᠢᠦ", "g": "siü"},
+    "шүү дээ": {"s": "ᠰᠢᠦ ᠳᠡᠭᠡ", "g": "siü dege"},
+    "л дээ": {"s": "ᠯᠡ ᠳᠡᠭᠡ", "g": "le dege"},
+    "болов уу": {"s": "ᠪᠣᠯᠪᠠ ᠤᠤ", "g": "bolba uu"},
+    "явъя": {"s": "ᠶᠠᠪᠤᠶ\u180Eᠠ", "g": "yabuya"},
     "өвөл": {"s": "ᠡᠪᠦᠯ", "g": "ebül"},
     "юм": {"s": "ᠶᠤᠮ", "g": "yum"},
+    "юмыг": {"s": "ᠶᠠᠭᠤᠮ\u180Eᠠ\u202Fᠶᠢ", "g": "yaɣum-a-yi"},
+    "юмын": {"s": "ᠶᠠᠭᠤᠮ\u180Eᠠ\u202Fᠶᠢᠨ", "g": "yaɣum-a-yin"},
+    "юмд": {"s": "ᠶᠠᠭᠤᠮ\u180Eᠠ\u202Fᠳᠤ", "g": "yaɣum-a-du"},
+    "фото": {"s": "ᠹᠣᠲᠣ", "g": "foto"},
+    "болсон": {"s": "ᠪᠣᠯᠤᠭᠰᠠᠨ", "g": "boluɣsan"},
+    "болно": {"s": "ᠪᠣᠯᠤᠨ\u180Eᠠ", "g": "bolun-a"},
+    "болж": {"s": "ᠪᠣᠯᠵᠤ", "g": "bolju"},
+    "болов": {"s": "ᠪᠣᠯᠪᠠ", "g": "bolba"},
+    "боллоо": {"s": "ᠪᠣᠯᠪᠠ", "g": "bolba"},
+    "хийсэн": {"s": "ᠬᠢᠭᠰᠡᠨ", "g": "kigsen"},
+    "хийх": {"s": "ᠬᠢᠬᠦ", "g": "kikü"},
+    "хийж": {"s": "ᠬᠢᠵᠦ", "g": "kijü"},
+    "хийнэ": {"s": "ᠬᠢᠨ\u180Eᠡ", "g": "kin-e"},
+    "хийгээд": {"s": "ᠬᠢᠭᠡᠳ", "g": "kiged"},
+    "ирнэ": {"s": "ᠢᠷᠡᠨ\u180Eᠡ", "g": "iren-e"},
+    "ирсэн": {"s": "ᠢᠷᠡᠭᠰᠡᠨ", "g": "iregsen"},
+    "ирдэг": {"s": "ᠢᠷᠡᠳᠡᠭ", "g": "iredeg"},
+    "ирж": {"s": "ᠢᠷᠡᠵᠦ", "g": "irejü"},
+    "ирээд": {"s": "ᠢᠷᠡᠭᠡᠳ", "g": "ireged"},
+    "ирлээ": {"s": "ᠢᠷᠡᠯᠦᠭᠡ", "g": "irelüge"},
+    "байна": {"s": "ᠪᠠᠶᠢᠨ\u180Eᠠ", "g": "bayin-a"},
+    "байсан": {"s": "ᠪᠠᠶᠢᠭᠰᠠᠨ", "g": "bayiɣsan"},
+    "байдаг": {"s": "ᠪᠠᠶᠢᠳᠠᠭ", "g": "bayidaɣ"},
+    "байж": {"s": "ᠪᠠᠶᠢᠵᠤ", "g": "bayiju"},
+    "байгаа": {"s": "ᠪᠠᠶᠢᠭ\u180Eᠠ", "g": "bayiɣ-a"},
+    "байлаа": {"s": "ᠪᠠᠶᠢᠯᠤᠭ\u180Eᠠ", "g": "bayiluɣ-a"},
+    "байсхийгээд": {"s": "ᠪᠠᠶᠢᠰᠬᠢᠭᠡᠳ", "g": "bayiskiged"},
+    "бодосхий": {"s": "ᠪᠣᠳᠤᠰᠬᠢ", "g": "boduski"},
+    "гүйсхийгээрэй": {"s": "ᠭᠦᠶᠢᠰᠬᠢᠭᠡᠷᠡᠢ", "g": "güyiskigerei"},
+    "зовосхийж": {"s": "ᠵᠣᠪᠠᠰᠬᠢᠵᠤ", "g": "jovasqiju"},
+    "харсхийсэн": {"s": "ᠬᠠᠷᠠᠰᠬᠢᠭᠰᠡᠨ", "g": "qarasqigsan"},
+    "унтсхийгээд": {"s": "ᠤᠨᠲᠠᠰᠬᠢᠭᠡᠳ", "g": "untasqiged"},
+    "ингэсхийгээд": {"s": "ᠢᠩᠭᠢᠰᠬᠢᠭᠡᠳ", "g": "inggiskiged"},
+    "тэгэсхийгээд": {"s": "ᠲᠡᠭᠡᠰᠬᠢᠭᠡᠳ", "g": "tegeskiged"},
+    "тэгэсхийж": {"s": "ᠲᠡᠭᠡᠰᠬᠢᠵᠦ", "g": "tegeskijü"},
+    "хоцорлоо": {"s": "ᠬᠣᠴᠣᠷᠯᠤᠭ\u180Eᠠ", "g": "qočorluɣ-a"},
+    "хичээлдээ": {"s": "ᠬᠢᠴᠢᠶᠡᠯ\u202Fᠳᠡᠭᠡᠨ", "g": "kičiyel-degen"},
+    "явчихсан": {"s": "ᠶᠠᠪᠤᠴᠢᠬᠠᠭᠰᠠᠨ", "g": "yabučiqaɣsan"},
+    "ах": {"s": "ᠠᠬ\u180Eᠠ", "g": "aqa"},
+    "лам": {"s": "ᠯᠠᠮ\u180Eᠠ", "g": "lam-a"},
+    "халх": {"s": "ᠬᠠᠯᠬ\u180Eᠠ", "g": "qalq-a"},
+    "хашаа": {"s": "ᠬᠠᠰᠢᠶ\u180Eᠠ", "g": "qasiy-a"},
+    "нэр": {"s": "ᠨᠡᠷ\u180Eᠡ", "g": "ner-e"},
+    "нэр үг": {"s": "ᠨᠡᠷ\u180Eᠡ ᠦᠭᠡ", "g": "ner-e üge"},
+    "хэлшинжлэл": {"s": "ᠬᠡᠯᠡ ᠰᠢᠨᠵᠢᠯᠡᠯ", "g": "kele sinjilel"},
+    "судалгаа": {"s": "ᠰᠤᠳᠤᠯᠭ\u180Eᠠ", "g": "sudulɣ-a"},
+    "тогтолцоо": {"s": "ᠲᠣᠭᠲᠠᠯᠴᠠᠭ\u180Eᠠ", "g": "toɣtalčaɣ-a"},
+    "бүтэц": {"s": "ᠪᠦᠲᠦᠴᠡ", "g": "bütüče"},
+    "хэлшинжлэлийн": {"s": "ᠬᠡᠯᠡ ᠰᠢᠨᠵᠢᠯᠡᠯ\u202Fᠦᠨ", "g": "kele sinjilel-ün"},
+    "хэл шинжлэлийн": {"s": "ᠬᠡᠯᠡ ᠰᠢᠨᠵᠢᠯᠡᠯ\u202Fᠦᠨ", "g": "kele sinjilel-ün"},
+    "хэлшинжлэлийн судалгаа": {"s": "ᠬᠡᠯᠡ ᠰᠢᠨᠵᠢᠯᠡᠯ\u202Fᠦᠨ ᠰᠤᠳᠤᠯᠭ\u180Eᠠ", "g": "kele sinjilel-ün sudulɣ-a"},
     "гэрийн": {"s": "ᠭᠡᠷ\u202Fᠦᠨ", "g": "ger-ün"},
     "гэрт": {"s": "ᠭᠡᠷ\u202Fᠲᠦ", "g": "ger-tü"},
     "гэрээс": {"s": "ᠭᠡᠷ\u202Fᠡᠴᠡ", "g": "ger-eče"},
     "гэрээр": {"s": "ᠭᠡᠷ\u202Fᠢᠶᠡᠷ", "g": "ger-iyer"},
     "гэртээ": {"s": "ᠭᠡᠷ\u202Fᠲᠡᠭᠡᠨ", "g": "ger-tegen"},
-    "гэртээ": {"s": "ᠭᠡᠷ\u202Fᠲᠡᠭᠡᠨ", "g": "ger-tegen"},
+    "гэрийнхээ": {"s": "ᠭᠡᠷ\u202Fᠦᠨ\u202Fᠢᠶᠡᠨ", "g": "ger-ün-iyen"},
     "монгол": {"s": "ᠮᠣᠩᠭᠣᠯ", "g": "mongɣol"},
     "монгол улс": {"s": "ᠮᠣᠩᠭᠣᠯ ᠤᠯᠤᠰ", "g": "mongɣol ulus"},
     "монгол улсын": {"s": "ᠮᠣᠩᠭᠣᠯ ᠤᠯᠤᠰ\u202Fᠤᠨ", "g": "mongɣol ulus-un"},
@@ -109,29 +204,83 @@ SOVEREIGN_OVERRIDES = {
     "ерөнхийлөгчөөр": {"s": "ᠶᠡᠷᠦᠩᠬᠡᠶᠢᠯᠡᠭᠴᠢ\u202Fᠪᠡᠷ", "g": "yerüngkeyilegči-ber"},
     "зургаа дахь": {"s": "ᠵᠢᠷᠭᠤᠭᠠᠨ ᠳᠠᠬᠢ", "g": "jirɣuɣan daki"},
     "зургаадахь": {"s": "ᠵᠢᠷᠭᠤᠭᠠᠨ ᠳᠠᠬᠢ", "g": "jirɣuɣan daki"},
-    "зургаа": {"s": "ᠵᠢᠷᠭᠤᠭ᠎ᠠ", "g": "jirɣuɣ-a"},
+    "нэг": {"s": "ᠨᠢᠭᠡ", "g": "nige"},
+    "нэгэн": {"s": "ᠨᠢᠭᠡᠨ", "g": "nigen"},
+    "хоёр": {"s": "ᠬᠣᠶᠠᠷ", "g": "qoyar"},
+    "гурав": {"s": "ᠭᠤᠷᠪᠠ", "g": "ɣurba"},
+    "гурван": {"s": "ᠭᠤᠷᠪᠠᠨ", "g": "ɣurban"},
+    "дөрөв": {"s": "ᠳᠥᠷᠪᠡ", "g": "dörbe"},
+    "дөрвөн": {"s": "ᠳᠥᠷᠪᠡᠨ", "g": "dörben"},
+    "тав": {"s": "ᠲᠠᠪᠤ", "g": "tabu"},
+    "таван": {"s": "ᠲᠠᠪᠤᠨ", "g": "tabun"},
+    "зургаа": {"s": "ᠵᠢᠷᠭᠤᠭ\u180Eᠠ", "g": "jirɣuɣ-a"},
     "зургаан": {"s": "ᠵᠢᠷᠭᠤᠭᠠᠨ", "g": "jirɣuɣan"},
+    "долоо": {"s": "ᠳᠣᠯᠣᠭ\u180Eᠠ", "g": "doloɣ-a"},
+    "долоон": {"s": "ᠳᠣᠯᠣᠭᠠᠨ", "g": "doloɣan"},
+    "найм": {"s": "ᠨᠠᠶᠢᠮᠠ", "g": "nayima"},
+    "найман": {"s": "ᠨᠠᠶᠢᠮᠠᠨ", "g": "nayiman"},
+    "ес": {"s": "ᠶᠢᠰᠦ", "g": "yisü"},
+    "есөн": {"s": "ᠶᠢᠰᠦᠨ", "g": "yisün"},
+    "арав": {"s": "ᠠᠷᠪᠠ", "g": "arba"},
+    "арван": {"s": "ᠠᠷᠪᠠᠨ", "g": "arban"},
+    "хорь": {"s": "ᠬᠣᠷᠢ", "g": "qori"},
+    "хорин": {"s": "ᠬᠣᠷᠢᠨ", "g": "qorin"},
+    "гуч": {"s": "ᠭᠤᠴᠢ", "g": "ɣuči"},
+    "гучин": {"s": "ᠭᠤᠴᠢᠨ", "g": "ɣučin"},
+    "дөч": {"s": "ᠳᠥᠴᠢ", "g": "döči"},
+    "дөчин": {"s": "ᠳᠥᠴᠢᠨ", "g": "döčin"},
+    "тавь": {"s": "ᠲᠠᠪᠢ", "g": "tabi"},
+    "тавин": {"s": "ᠲᠠᠪᠢᠨ", "g": "tabin"},
+    "жар": {"s": "ᠵᠢᠷᠠ", "g": "jira"},
+    "жаран": {"s": "ᠵᠢᠷᠠᠨ", "g": "jiran"},
+    "дал": {"s": "ᠳᠠᠯᠠ", "g": "dala"},
+    "далан": {"s": "ᠳᠠᠯᠠᠨ", "g": "dalan"},
+    "ная": {"s": "ᠨᠠᠶᠠ", "g": "naya"},
+    "наян": {"s": "ᠨᠠᠶᠠᠨ", "g": "nayan"},
+    "ер": {"s": "ᠶᠡᠷᠡ", "g": "yere"},
+    "ерэн": {"s": "ᠶᠡᠷᠡᠨ", "g": "yeren"},
+    "зуу": {"s": "ᠵᠠᠭᠤ", "g": "jaɣu"},
+    "зуун": {"s": "ᠵᠠᠭᠤᠨ", "g": "jaɣun"},
+    "мянга": {"s": "ᠮᠢᠩᠭ\u180Eᠠ", "g": "mingɣ-a"},
+    "мянган": {"s": "ᠮᠢᠩᠭᠠᠨ", "g": "mingɣan"},
+    "сая": {"s": "ᠰᠠᠶᠠ", "g": "saya"},
+    "тэрбум": {"s": "ᠲᠡᠷᠪᠤᠮ", "g": "terbum"},
     "ёслол": {"s": "ᠶᠣᠰᠣᠯᠠᠯ", "g": "yosulal"},
     "өнөөдөр": {"s": "ᠥᠨᠥᠳᠦᠷ", "g": "önödür"},
     "хүндэтгэн": {"s": "ᠬᠦᠨᠳᠦᠳᠬᠡᠨ", "g": "kündüdkün"},
     "үдэх": {"s": "ᠦᠳᠡᠬᠦ", "g": "üdekü"},
-    "боллоо": {"s": "ᠪᠣᠯᠪᠠ", "g": "bolba"},
     "чөлөөлөгдсөн": {"s": "ᠴᠢᠯᠦᠭᠡᠯᠡᠭᠳᠡᠭᠰᠡᠨ", "g": "čilügelegdegdsen"},
     "тэрбээр": {"s": "ᠲᠡᠷᠡᠪᠡᠷ", "g": "tereber"},
     "бүрэн эрх": {"s": "ᠪᠦᠷᠢᠨ ᠡᠷᠬᠡ", "g": "bürin erke"},
     "бүрэн эрхийн": {"s": "ᠪᠦᠷᠢᠨ ᠡᠷᠬᠡ\u202Fᠶᠢᠨ", "g": "bürin erke-yin"},
-    "хугацаагаа": {"s": "ᠬᠤᠭᠤᠴᠠᠭ᠎ᠠ\u202Fᠪᠠᠨ", "g": "quɣučaɣ-a-ban"},
-    "өмнө": {"s": "ᠡᠮᠦᠨ᠎ᠡ", "g": "emün-e"},
+    "хугацаагаа": {"s": "ᠬᠤᠭᠤᠴᠠᠭ\u180Eᠠ\u202Fᠪᠠᠨ", "g": "quɣučaɣ-a-ban"},
+    "өмнө": {"s": "ᠡᠮᠦᠨ\u180Eᠡ", "g": "emün-e"},
     "дуусгахаас": {"s": "ᠳᠠᠭᠤᠰᠬᠠᠬᠤ\u202Fᠠᠴᠠ", "g": "daɣusqaqu-ača"},
     "гаруй": {"s": "ᠭᠠᠷᠤᠢ", "g": "ɣarui"},
     "ажилласны": {"s": "ᠠᠵᠢᠯᠯᠠᠭᠰᠠᠨ\u202Fᠤ", "g": "aǰillaɣsan-u"},
     "эцэст": {"s": "ᠡᠴᠦᠰ\u202Fᠲᠦ", "g": "ečüs-tü"},
-    "хүсэлтээр": {"s": "ᠬᦦᠰᠡᠯᠲᠡ\u202Fᠪᠡᠷ", "g": "küselte-ber"},
-    "албан тушаалаас": {"s": "ᠠᠯᠪᠠᠨ ᠲᠤᠰᠢᠶᠠᠯ\u202Fᠠᠴᠠ", "g": "alban tušiyal-ača"}
+    "хүсэлтээр": {"s": "ᠬᠦᠰᠡᠯᠲᠡ\u202Fᠪᠡᠷ", "g": "küselte-ber"},
+    "албан тушаалаас": {"s": "ᠠᠯᠪᠠᠨ ᠲᠤᠰᠢᠶᠠᠯ\u202Fᠠᠴᠠ", "g": "alban tušiyal-ača"},
+    "жил": {"s": "ᠵᠢᠯ", "g": "jil"},
+    "жилийн": {"s": "ᠵᠢᠯ\u202Fᠦᠨ", "g": "jil-ün"},
+    "жилд": {"s": "ᠵᠢᠯ\u202Fᠳᠦ", "g": "jil-dü"},
+    "жилээр": {"s": "ᠵᠢᠯ\u202Fᠢᠶᠡᠷ", "g": "jil-iyer"},
+    "эхлээд": {"s": "ᠡᠬᠢᠯᠡᠭᠡᠳ", "g": "ekileged"},
+    "эхэлсэн": {"s": "ᠡᠬᠢᠯᠡᠭᠰᠡᠨ", "g": "ekilegsen"},
+    "эхлэх": {"s": "ᠡᠬᠢᠯᠡᠬᠦ", "g": "ekilekü"},
+    "дууссан": {"s": "ᠳᠠᠭᠤᠰᠤᠭᠰᠠᠨ", "g": "daɣusuɣsan"},
+    "дуусах": {"s": "ᠳᠠᠭᠤᠰᠬᠤ", "g": "daɣusqu"},
+    "уулзалт": {"s": "ᠠᠭᠤᠯᠵᠠᠯᠲᠠ", "g": "aɣuljalta"},
+    "уулзалтын": {"s": "ᠠᠭᠤᠯᠵᠠᠯᠲᠠ\u202Fᠶᠢᠨ", "g": "aɣuljalta-yin"},
+    "ажил": {"s": "ᠠᠵᠢᠯ", "g": "ajil"},
+    "ажлыг": {"s": "ᠠᠵᠢᠯ\u202Fᠢ", "g": "ajil-i"},
+    "ажлын": {"s": "ᠠᠵᠢᠯ\u202Fᠤᠨ", "g": "ajil-un"},
+    "ажилд": {"s": "ᠠᠵᠢᠯ\u202Fᠳᠤ", "g": "ajil-du"}
 }
 
 for k, v in SOVEREIGN_OVERRIDES.items():
     lexicon[k] = v
+
 print(f"Total unified lexicon: {len(lexicon)} entries.")
 
 with open(OUT_JSON, "w", encoding="utf-8") as f:

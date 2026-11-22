@@ -4,6 +4,7 @@
  * Complies with:
  * - Unicode Technical Note #57 (UTN #57) Narrow Non-Breaking Space (\u202F)
  * - Authentic Classical Mongolian Vowel Harmony (Эр, Эм эгшгийн зохицол)
+ * - Mongolian Vowel Separator (\u180E, MVS) for isolated stem-final vowels (a/e)
  * - Master Grammar Corpus (5,971 curated sentences) & Ya. Tsevel Lexicon (27,789 words)
  *
  * Author: Tsengel (tsengel.de | tsengel@tsengel.de)
@@ -27,6 +28,7 @@
   const BICHIG_COMMA = '᠂';
   const BICHIG_COLON = '᠄';
   const BICHIG_ELLIPSIS = '᠁';
+  const BICHIG_QUESTION = '︖';
   const MIDDLE_DOT = ' ∙ ';
 
   // Classical Mongolian Digits (U+1810 - U+1819)
@@ -129,12 +131,44 @@
     return masc ? NNBSP + 'ᠢᠶᠠᠨ' : NNBSP + 'ᠢᠶᠡᠨ';
   }
 
+  function resolveDativeReflexive(stem) {
+    const masc = isMasculine(stem);
+    const c9 = endsWithC9(stem);
+    if (c9) return masc ? NNBSP + 'ᠲᠠᠭᠠᠨ' : NNBSP + 'ᠲᠡᠭᠡᠨ';
+    return masc ? NNBSP + 'ᠳᠠᠭᠠᠨ' : NNBSP + 'ᠳᠡᠭᠡᠨ';
+  }
+
+  function resolveAblativeReflexive(stem) {
+    return isMasculine(stem) ? NNBSP + 'ᠠᠴᠠ' + NNBSP + 'ᠪᠠᠨ' : NNBSP + 'ᠡᠴᠡ' + NNBSP + 'ᠪᠡᠨ';
+  }
+
+  function resolveInstrumentalReflexive(stem) {
+    const masc = isMasculine(stem);
+    if (endsWithVowel(stem)) return masc ? NNBSP + 'ᠪᠠᠷ' + NNBSP + 'ᠢᠶᠠᠨ' : NNBSP + 'ᠪᠡᠷ' + NNBSP + 'ᠢᠶᠡᠨ';
+    return masc ? NNBSP + 'ᠢᠶᠠᠷ' + NNBSP + 'ᠢᠶᠠᠨ' : NNBSP + 'ᠢᠶᠡᠷ' + NNBSP + 'ᠢᠶᠡᠨ';
+  }
+
+  function resolveComitativeReflexive(stem) {
+    return isMasculine(stem) ? NNBSP + 'ᠲᠠᠢ' + NNBSP + 'ᠪᠠᠨ' : NNBSP + 'ᠲᠡᠢ' + NNBSP + 'ᠪᠡᠨ';
+  }
+
+  function resolveGenitiveReflexive(stem) {
+    return isMasculine(stem) ? NNBSP + 'ᠤᠨ' + NNBSP + 'ᠢᠶᠠᠨ' : NNBSP + 'ᠦᠨ' + NNBSP + 'ᠢᠶᠡᠨ';
+  }
+
   function resolvePlural(stem) {
     return isMasculine(stem) ? NNBSP + 'ᠤᠳ' : NNBSP + 'ᠦᠳ';
   }
 
   // Suffix rules catalog (ordered by suffix length descending)
   const NOUN_SUFFIX_RULES = [
+    // Double / Compound Suffixes first
+    { suffixes: ['ынхаа', 'ийнхээ', 'ныхоо', 'ныхөө'], resolver: resolveGenitiveReflexive },
+    { suffixes: ['аасаа', 'ээсээ', 'оосоо', 'өөсөө'], resolver: resolveAblativeReflexive },
+    { suffixes: ['аараа', 'ээрээ', 'оороо', 'өөрөө'], resolver: resolveInstrumentalReflexive },
+    { suffixes: ['тайгаа', 'тэйгээ', 'тойгоо'], resolver: resolveComitativeReflexive },
+    { suffixes: ['даа', 'дээ', 'доо', 'дөө', 'таа', 'тээ'], resolver: resolveDativeReflexive },
+    // Single Suffixes
     { suffixes: ['ийн', 'ын', 'ний', 'ны'], resolver: resolveGenitive },
     { suffixes: ['аас', 'ээс', 'оос', 'өөс'], resolver: resolveAblative },
     { suffixes: ['аар', 'ээр', 'оор', 'өөр'], resolver: resolveInstrumental },
@@ -146,7 +180,7 @@
     { suffixes: ['од', 'өд', 'ад', 'эд', 'д', 'т'], resolver: resolveDative }
   ];
 
-  // Common Verb Endings (converbs, past, habitual, negative)
+  // Common Verb Endings (converbs, past, habitual, negative, momentary)
   function resolveVerbPast(stem) {
     return isMasculine(stem) ? 'ᠭᠰᠠᠨ' : 'ᠭᠰᠡᠨ';
   }
@@ -163,7 +197,7 @@
     return isMasculine(stem) ? 'ᠭᠠᠳ' : 'ᠭᠡᠳ';
   }
   function resolveVerbNonPast(stem) {
-    return isMasculine(stem) ? 'ᠨ᠎ᠠ' : 'ᠨ᠎ᠡ';
+    return isMasculine(stem) ? 'ᠨ' + MVS + 'ᠠ' : 'ᠨ' + MVS + 'ᠡ';
   }
   function resolveVerbInfinitive(stem) {
     return isMasculine(stem) ? 'ᠬᠤ' : 'ᠬᠦ';
@@ -171,13 +205,19 @@
 
   const VERB_SUFFIX_RULES = [
     { suffixes: ['схийгээрэй'], resolver: (s) => (isMasculine(s) ? 'ᠰᠬᠢᠭᠠᠷᠠᠢ' : 'ᠰᠬᠢᠭᠡᠷᠡᠢ') },
-    { suffixes: ['схийсэн'], resolver: (s) => (isMasculine(s) ? 'ᠰᠬᠢᠭᠰᠡᠨ' : 'ᠰᠬᠢᠭᠰᠡᠨ') },
+    { suffixes: ['схийчихсэн', 'схийчихсөн'], resolver: (s) => (isMasculine(s) ? 'ᠰᠬᠢᠴᠢᠬᠠᠭᠰᠠᠨ' : 'ᠰᠬᠢᠴᠢᠬᠡᠭᠰᠡᠨ') },
+    { suffixes: ['схийчихлээ', 'схийчихлаа'], resolver: (s) => (isMasculine(s) ? 'ᠰᠬᠢᠴᠢᠬᠠᠯᠤᠭ' + MVS + 'ᠠ' : 'ᠰᠬᠢᠴᠢᠬᠡᠯᠦᠭᠡ') },
+    { suffixes: ['схийгээд'], resolver: (s) => (isMasculine(s) ? 'ᠰᠬᠢᠭᠡᠳ' : 'ᠰᠬᠢᠭᠡᠳ') },
+    { suffixes: ['схийсэн', 'схийсөн'], resolver: (s) => (isMasculine(s) ? 'ᠰᠬᠢᠭᠰᠡᠨ' : 'ᠰᠬᠢᠭᠰᠡᠨ') },
     { suffixes: ['схийж'], resolver: (s) => (isMasculine(s) ? 'ᠰᠬᠢᠵᠤ' : 'ᠰᠬᠢᠵᠦ') },
     { suffixes: ['схийх'], resolver: (s) => (isMasculine(s) ? 'ᠰᠬᠢᠬᠦ' : 'ᠰᠬᠢᠬᠦ') },
+    { suffixes: ['схий'], resolver: (s) => 'ᠰᠬᠢ' },
     { suffixes: ['чихсон', 'чихсэн'], resolver: (s) => (isMasculine(s) ? 'ᠴᠢᠬᠠᠭᠰᠠᠨ' : 'ᠴᠢᠬᠡᠭᠰᠡᠨ') },
-    { suffixes: ['чихлаа', 'чихлээ'], resolver: (s) => (isMasculine(s) ? 'ᠴᠢᠬᠠᠪᠠ' : 'ᠴᠢᠬᠡᠪᠡ') },
+    { suffixes: ['чихлаа', 'чихлээ'], resolver: (s) => (isMasculine(s) ? 'ᠴᠢᠬᠠᠯᠤᠭ' + MVS + 'ᠠ' : 'ᠴᠢᠬᠡᠯᠦᠭᠡ') },
+    { suffixes: ['чихмаар', 'чихмээр'], resolver: (s) => (isMasculine(s) ? 'ᠴᠢᠬᠠᠮᠠᠭᠠᠷ' : 'ᠴᠢᠬᠡᠮᠡᠭᠡᠷ') },
     { suffixes: ['аарай', 'ээрэй', 'оорой', 'өөрэй'], resolver: (s) => (isMasculine(s) ? 'ᠭᠠᠷᠠᠢ' : 'ᠭᠡᠷᠡᠢ') },
-    { suffixes: ['лаа', 'лээ', 'лоо', 'лөө'], resolver: (s) => (isMasculine(s) ? 'ᠯᠤᠭ᠎ᠠ' : 'ᠯᠦᠭᠡ') },
+    { suffixes: ['лаа', 'лээ', 'лоо', 'лөө'], resolver: (s) => (isMasculine(s) ? 'ᠯᠤᠭ' + MVS + 'ᠠ' : 'ᠯᠦᠭᠡ') },
+    { suffixes: ['даг', 'дэг', 'дог', 'дөг'], resolver: (s) => (isMasculine(s) ? 'ᠳᠠᠭ' : 'ᠳᠡᠭ') },
     { suffixes: ['сан', 'сэн', 'сон', 'сөн'], resolver: resolveVerbPast },
     { suffixes: ['аад', 'ээд', 'оод', 'өөд'], resolver: resolveVerbConverbAad },
     { suffixes: ['вал', 'вэл', 'бол', 'бөл'], resolver: (s) => (isMasculine(s) ? 'ᠪᠠᠯ' : 'ᠪᠡᠯ') },
@@ -271,10 +311,15 @@
           const candidates = [stem];
           // Restore softened sign: мори- -> морь
           if (stem.endsWith('и')) candidates.push(stem.slice(0, -1) + 'ь');
-          // Restore dropped vowel: авр- -> авар
-          if (stem.length >= 3 && !VOWELS_ALL.has(stem[stem.length - 2]) && CONSONANTS_C7.has(stem[stem.length - 1])) {
-            const v = isMasculine(stem) ? 'а' : 'э';
-            candidates.push(stem.slice(0, -1) + v + stem[stem.length - 1]);
+          // Restore dropped vowel: авр- -> авар, өвл- -> өвөл, ном- -> ном
+          if (stem.length >= 3 && !VOWELS_ALL.has(stem[stem.length - 2])) {
+            candidates.push(stem.slice(0, -1) + 'ө' + stem[stem.length - 1]);
+            candidates.push(stem.slice(0, -1) + 'э' + stem[stem.length - 1]);
+            candidates.push(stem.slice(0, -1) + 'а' + stem[stem.length - 1]);
+            candidates.push(stem.slice(0, -1) + 'о' + stem[stem.length - 1]);
+            candidates.push(stem.slice(0, -1) + 'у' + stem[stem.length - 1]);
+            candidates.push(stem.slice(0, -1) + 'ү' + stem[stem.length - 1]);
+            candidates.push(stem.slice(0, -1) + 'и' + stem[stem.length - 1]);
           }
 
           for (let k = 0; k < candidates.length; k++) {
@@ -296,9 +341,15 @@
         const suf = rule.suffixes[j];
         if (lower.endsWith(suf) && lower.length > suf.length) {
           const stem = lower.slice(0, -suf.length);
-          const candidates = [stem];
-          // If verb stem in dictionary ends with 'х' (infinitive): e.g. хий- -> хийх
-          candidates.push(stem + 'х');
+          const masc = isMasculine(stem);
+          const candidates = [
+            stem,
+            stem + 'х',
+            stem + (masc ? 'ах' : 'эх'),
+            stem + (masc ? 'ох' : 'өх'),
+            stem + (masc ? 'ух' : 'үх'),
+            stem + (masc ? 'а' : 'э')
+          ];
 
           for (let k = 0; k < candidates.length; k++) {
             const c = candidates[k];
@@ -325,11 +376,30 @@
     const convertPunct = options.convertPunctuation !== false;
     const convertNumbers = options.convertDigits !== false;
 
-    // Check full text or multi-word matches first (greedy longest-match)
-    const normalizedInput = text.trim();
-    if (LEXICON[normalizedInput.toLowerCase()]) {
-      const endsWithDot = /[.?!]$/.test(normalizedInput);
-      return LEXICON[normalizedInput.toLowerCase()].s + (endsWithDot && convertPunct ? ' ' + BICHIG_FULL_STOP : '');
+    // Check full text match first (after stripping trailing punctuation)
+    const trimmedInput = text.trim();
+    const matchPunct = trimmedInput.match(/([.?!,:;᠃᠂᠄᠅﹖︖]+)$/);
+    const trailingPunct = matchPunct ? matchPunct[1] : '';
+    const cleanInputKey = trimmedInput.replace(/[.?!,:;᠃᠂᠄᠅﹖︖]+$/, '').trim().toLowerCase();
+
+    if (LEXICON[cleanInputKey]) {
+      let out = LEXICON[cleanInputKey].s;
+      // If `out` already ends with punctuation (like ᠃, ﹖, ︖, ?, !), return it directly
+      if (/[.?!,:;᠃᠂᠄᠅﹖︖]+$/.test(out.trim())) {
+        return out.trim();
+      }
+      if (trailingPunct) {
+        if (convertPunct) {
+          if (trailingPunct.includes('.')) out += ' ' + BICHIG_FULL_STOP;
+          else if (trailingPunct.includes(',')) out += ' ' + BICHIG_COMMA;
+          else if (trailingPunct.includes('!')) out += ' !';
+          else if (trailingPunct.includes('?')) out += ' ?';
+          else out += trailingPunct;
+        } else {
+          out += trailingPunct;
+        }
+      }
+      return out;
     }
 
     // Split into tokens preserving whitespace and punctuation
@@ -352,13 +422,17 @@
         continue;
       }
 
-      // Multi-word phrase lookahead: only check odd token counts (5, 3: word + space + word)
+      // Multi-word phrase lookahead: check up to 19 tokens (approx 10 words) down to 3 tokens (2 words)
       let matchedPhrase = false;
-      for (let look = 5; look >= 3; look -= 2) {
+      for (let look = 19; look >= 3; look -= 2) {
         if (i + look <= tokens.length) {
           const candidateSlice = tokens.slice(i, i + look).join('').toLowerCase();
-          if (LEXICON[candidateSlice]) {
-            result += LEXICON[candidateSlice].s;
+          const cleanCandidate = candidateSlice.replace(/[.?!,:;᠃᠂᠄᠅﹖︖]+$/, '').trim();
+          if (LEXICON[cleanCandidate]) {
+            let phraseTrad = LEXICON[cleanCandidate].s;
+            // Strip trailing punctuation from phrase if it will be handled by subsequent tokens
+            phraseTrad = phraseTrad.replace(/[.?!,:;᠃᠂᠄᠅﹖︖]+$/, '').trim();
+            result += phraseTrad;
             i += look;
             matchedPhrase = true;
             break;
@@ -376,11 +450,15 @@
       } else if (convertPunct && tok === '.') {
         result += ' ' + BICHIG_FULL_STOP;
       } else if (convertPunct && tok === ',') {
-        result += BICHIG_COMMA;
+        result += ' ' + BICHIG_COMMA;
       } else if (convertPunct && tok === ':') {
         result += BICHIG_COLON;
       } else if (convertPunct && tok === '...') {
         result += BICHIG_ELLIPSIS;
+      } else if (convertPunct && tok === '?') {
+        result += ' ?';
+      } else if (convertPunct && tok === '!') {
+        result += ' !';
       } else {
         result += tok;
       }
@@ -388,7 +466,7 @@
     }
 
     // Post-processing:
-    // Normalize regular spaces (do NOT match NNBSP \u202F)
+    // Normalize regular spaces (do NOT match NNBSP \u202F or MVS \u180E)
     result = result.replace(/[ \t\r\n]+/g, ' ').trim();
 
     return result;

@@ -1990,6 +1990,10 @@ function convertCurrentText() {
     return;
   }
   if (window.BichigConverter) {
+    if (!window.BichigConverter.isReady()) {
+      alert('Монгол бичгийн толь бичиг ачааллагдаж байна. Түр хүлээнэ үү...');
+      return;
+    }
     const res = window.BichigConverter.convertText(text);
     const panel = document.getElementById('converter-preview-panel');
     const out = document.getElementById('converted-bichig-output');

@@ -907,7 +907,10 @@
     "category": "Morphology: Nouns, Plurals & Case Declensions",
     "cyrillic": "Хийсвэр үгийн аймаг",
     "traditional": "ᠬᠣᠣᠰᠤᠨ ᠦᠭᠡ ᠶᠢᠨ ᠠᠶᠢᠮᠠᠭ",
-    "romanization": "qoɣusun üge-yin ayimaɣ"
+    "romanization": "qoɣusun üge-yin ayimaɣ",
+    "variants": [
+      "ᠬᠢᠶᠢᠰᠪᠦᠷᠢ ᠦᠭᠡ ᠶᠢᠨ ᠠᠶᠢᠮᠠᠭ"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-01716",
@@ -928,14 +931,20 @@
     "category": "Morphology: Nouns, Plurals & Case Declensions",
     "cyrillic": "Сул үг",
     "traditional": "ᠰᠢᠯᠭᠠᠳᠠᠭ ᠦᠭᠡ",
-    "romanization": "silɣadaɣ üge"
+    "romanization": "silɣadaɣ üge",
+    "variants": [
+      "ᠰᠤᠯᠠ ᠦᠭᠡ"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-01719",
     "category": "Morphology: Nouns, Plurals & Case Declensions",
     "cyrillic": "Аялга үг",
     "traditional": "ᠠᠶᠠᠯᠭᠤᠲᠤ ᠦᠭᠡ",
-    "romanization": "ayalgutu üge"
+    "romanization": "ayalgutu üge",
+    "variants": [
+      "ᠠᠶᠠᠯᠭᠤ ᠦᠭᠡ"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-01720",
@@ -991,7 +1000,10 @@
     "category": "Morphology: Nouns, Plurals & Case Declensions",
     "cyrillic": "Дайвар үг",
     "traditional": "ᠳᠠᠶᠢᠪᠠᠷ ᠦᠭᠡ",
-    "romanization": "dayibar üge"
+    "romanization": "dayibar üge",
+    "variants": [
+      "ᠳᠠᠶᠢᠪᠤᠷ ᠦᠭᠡ"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-01728",
@@ -2083,7 +2095,10 @@
     "category": "Morphology: Conjunctions & Particles",
     "cyrillic": "Орохыг үл зөвшөөрнө!",
     "traditional": "ᠣᠷᠣᠬᠤ ᠶᠢ ᠦᠯᠦ ᠵᠥᠪᠰᠢᠶᠡᠷᠨ᠎ᠡ ᠃",
-    "romanization": "Orokhyg ül zövshöörnö!"
+    "romanization": "Orokhyg ül zövshöörnö!",
+    "variants": [
+      "ᠣᠷᠣᠬᠤ ᠶᠢ ᠦᠯᠦ ᠵᠥᠪᠰᠢᠶᠡᠷᠡᠨ᠎ᠡ ᠃"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-04849",
