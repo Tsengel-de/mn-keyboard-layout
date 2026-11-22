@@ -22,7 +22,8 @@ console.log(`Corpus items: ${corpus.length}`);
 function normalize(s) {
   if (!s) return '';
   return s
-    .replace(/\s*([!?.,:;᠃᠂᠄᠅﹖︖])\s*/g, ' $1 ')
+    .replace(/[﹖︖]/g, '?')
+    .replace(/\s*([!?.,:;᠃᠂᠄᠅«»《》])\s*/g, ' $1 ')
     .replace(/\s+/g, ' ')
     .trim();
 }

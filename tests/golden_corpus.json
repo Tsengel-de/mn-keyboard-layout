@@ -490,14 +490,20 @@
     "category": "Modern Cyrillic Orthography & Phonotactics",
     "cyrillic": "авах (авбал)",
     "traditional": "ᠠᠪᠬᠤ",
-    "romanization": "abqu (ab-bal)"
+    "romanization": "abqu (ab-bal)",
+    "variants": [
+      "ᠠᠪᠬᠤ (ᠠᠪᠪᠠᠯ)"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-00543",
     "category": "Modern Cyrillic Orthography & Phonotactics",
     "cyrillic": "гал (бага) (огт)",
     "traditional": "ᠭᠠᠯ",
-    "romanization": "gal (baɣa) (oɣt)"
+    "romanization": "gal (baɣa) (oɣt)",
+    "variants": [
+      "ᠭᠠᠯ (ᠪᠠᠭ᠎ᠠ) (ᠣᠭᠲᠤ)"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-00544",
@@ -511,7 +517,10 @@
     "category": "Modern Cyrillic Orthography & Phonotactics",
     "cyrillic": "еэвэн (ер)",
     "traditional": "ᠶᠧᠸᠧᠩ",
-    "romanization": "yéwéng (yer)"
+    "romanization": "yéwéng (yer)",
+    "variants": [
+      "ᠶᠧᠪᠢᠩ (ᠶᠡᠷᠡ)"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-00546",
@@ -546,7 +555,11 @@
     "category": "Modern Cyrillic Orthography & Phonotactics",
     "cyrillic": "найм, ойлгох",
     "traditional": "ᠨᠠᠶᠢᠮᠠ",
-    "romanization": "nayima, oyilɣaqu"
+    "romanization": "nayima, oyilɣaqu",
+    "variants": [
+      "ᠨᠠᠶᠢᠮᠠ ᠂ ᠣᠶᠢᠯᠠᠭᠠᠬᠤ",
+      "ᠨᠠᠶᠢᠮᠠ ᠂ ᠣᠢᠯᠠᠭᠠᠬᠤ"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-00551",
@@ -577,7 +590,10 @@
     "category": "Modern Cyrillic Orthography & Phonotactics",
     "cyrillic": "ном (авсан)",
     "traditional": "ᠨᠣᠮ",
-    "romanization": "nom (ab-u-ɣsan)"
+    "romanization": "nom (ab-u-ɣsan)",
+    "variants": [
+      "ᠨᠣᠮ (ᠠᠪᠤᠭᠰᠠᠨ)"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-00555",
@@ -1313,7 +1329,10 @@
     "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
     "cyrillic": "Цай дэврээд асгарчихлаа!",
     "traditional": "ᠴᠠᠢ ᠳᠡᠪᠡᠷᠢᠭᠡᠳ ᠠᠰᠬᠠᠷᠠᠴᠢᠬᠠᠯᠤᠭ᠎ᠠ ᠃",
-    "romanization": "čai deberiged asqaračiqaluɣ-a ."
+    "romanization": "čai deberiged asqaračiqaluɣ-a .",
+    "variants": [
+      "ᠴᠠᠢ ᠳᠡᠪᠡᠷᠢᠭᠡᠳ ᠠᠰᠬᠠᠷᠠᠴᠢᠬᠠᠯᠤᠭ᠎ᠠ !"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-02701",
@@ -1368,10 +1387,11 @@
     "id": "MGL-GRAMMAR-03417",
     "category": "Morphology: Numerals & Quantifiers",
     "cyrillic": "1939 оны зун Монгол, Зөвлөлтийн хамтарсан хүч Халх голд Японы цэргийг бут цохив.",
-    "traditional": "1939 ᠣᠨ ᠤ ᠵᠤᠨ ᠮᠣᠩᠭᠣᠯ᠂ ᠵᠥᠪᠯᠡᠯᠲᠦ ᠶᠢᠨ ᠬᠠᠮᠲᠤᠷᠠᠭᠰᠠᠨ ᠬᦦᠴᠦ ᠬᠠᠯᠬ᠎ᠠ ᠭᠣᠤᠯ ᠳᠤ ᠶᠠᠫᠣᠨ ᠤ ᠴᠡᠷᠢᠭ ᠢ ᠪᠤᠲᠠ ᠴᠣᠬᠢᠪᠠ ᠃",
+    "traditional": "1939 ᠣᠨ ᠤ ᠵᠤᠨ ᠮᠣᠩᠭᠣᠯ᠂ ᠵᠥᠪᠯᠡᠯᠲᠦ ᠶᠢᠨ ᠬᠠᠮᠲᠤᠷᠠᠭᠰᠠᠨ ᠬᠦᠴᠦ ᠬᠠᠯᠬ᠎ᠠ ᠭᠣᠤᠯ ᠳᠤ ᠶᠠᠫᠣᠨ ᠤ ᠴᠡᠷᠢᠭ ᠢ ᠪᠤᠲᠠ ᠴᠣᠬᠢᠪᠠ ᠃",
     "romanization": "1939 on-u jun mongɣol, jöbleltü-yin qamturaɣsan küčü qalq-a ɣoul-du yapon-u čerig-i buta čoqiba .",
     "variants": [
-      "1939 ᠣᠨ ᠤ ᠵᠤᠨ ᠮᠣᠩᠭᠤᠯ᠂ ᠵᠥᠪᠯᠡᠯᠲᠦ ᠶᠢᠨ ᠬᠠᠮᠲᠤᠷᠠᠭᠰᠠᠨ ᠬᦦᠴᠦ ᠬᠠᠯᠬ᠎ᠠ ᠭᠣᠤᠯ ᠳᠤ ᠶᠠᠫᠣᠨ ᠤ ᠴᠡᠷᠢᠭ ᠢ ᠪᠤᠲᠠ ᠴᠣᠬᠢᠪᠠ ᠃"
+      "1939 ᠣᠨ ᠤ ᠵᠤᠨ ᠮᠣᠩᠭᠤᠯ᠂ ᠵᠥᠪᠯᠡᠯᠲᠦ ᠶᠢᠨ ᠬᠠᠮᠲᠤᠷᠠᠭᠰᠠᠨ ᠬᠦᠴᠦ ᠬᠠᠯᠬ᠎ᠠ ᠭᠣᠤᠯ ᠳᠤ ᠶᠠᠫᠣᠨ ᠤ ᠴᠡᠷᠢᠭ ᠢ ᠪᠤᠲᠠ ᠴᠣᠬᠢᠪᠠ ᠃",
+      "1939 ᠣᠨ ᠤ ᠵᠤᠨ ᠮᠣᠩᠭᠤᠯ᠂ ᠵᠥᠪᠯᠡᠯᠲᠦ ᠶᠢᠨ ᠬᠠᠮᠲᠠᠷᠠᠭᠰᠠᠨ ᠬᠦᠴᠦ ᠬᠠᠯᠬ᠎ᠠ ᠭᠣᠣᠯ ᠳᠤ ᠶᠠᠫᠣᠨ ᠤ ᠴᠡᠷᠢᠭ ᠢ ᠪᠤᠲᠠ ᠴᠣᠬᠢᠪᠠ ᠃"
     ]
   },
   {
@@ -1833,7 +1853,9 @@
     "traditional": "ᠢᠷᠡᠬᠦ ᠬᠠᠪᠤᠷ ᠭᠡᠬᠦ ᠳᠦ ᠮᠢᠨᠦ ᠮᠣᠩᠭᠣᠯ ᠬᠡᠯᠡ ᠣᠪᠣᠭᠣ ᠪᠣᠯᠣᠨ᠎ᠠ ᠭᠡᠵᠦ ᠨᠠᠶᠢᠳᠠᠵᠤ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
     "romanization": "irekü qabur gekü-dü minü mongɣol kele oboɣo bolon-a gejü nayidaju bayin-a .",
     "variants": [
-      "ᠢᠷᠡᠬᠦ ᠬᠠᠪᠤᠷ ᠭᠡᠬᠦ ᠳᠦ ᠮᠢᠨᠦ ᠮᠣᠩᠭᠤᠯ ᠬᠡᠯᠡ ᠣᠪᠣᠭᠣ ᠪᠣᠯᠣᠨ᠎ᠠ ᠭᠡᠵᠦ ᠨᠠᠶᠢᠳᠠᠵᠤ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃"
+      "ᠢᠷᠡᠬᠦ ᠬᠠᠪᠤᠷ ᠭᠡᠬᠦ ᠳᠦ ᠮᠢᠨᠦ ᠮᠣᠩᠭᠤᠯ ᠬᠡᠯᠡ ᠣᠪᠣᠭᠣ ᠪᠣᠯᠣᠨ᠎ᠠ ᠭᠡᠵᠦ ᠨᠠᠶᠢᠳᠠᠵᠤ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+      "ᠢᠷᠡᠬᠦ ᠬᠠᠪᠤᠷ ᠭᠡᠬᠦ ᠳᠦ ᠮᠢᠨᠦ ᠮᠣᠩᠭᠣᠯ ᠬᠡᠯᠡ ᠣᠪᠣᠭᠣ ᠪᠣᠯᠣᠨ᠎ᠠ ᠭᠡᠵᠦ ᠨᠠᠢᠳᠠᠵᠤ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+      "ᠢᠷᠡᠬᠦ ᠬᠠᠪᠤᠷ ᠭᠡᠬᠦ ᠳᠦ ᠮᠢᠨᠦ ᠮᠣᠩᠭᠤᠯ ᠬᠡᠯᠡ ᠣᠪᠣᠭᠣ ᠪᠣᠯᠣᠨ᠎ᠠ ᠭᠡᠵᠦ ᠨᠠᠢᠳᠠᠵᠤ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃"
     ]
   },
   {
@@ -1997,7 +2019,10 @@
     "category": "Morphology: Conjunctions & Particles",
     "cyrillic": "Би ямар азгүй хүн бэ!",
     "traditional": "ᠪᠢ ᠶᠠᠮᠠᠷ ᠠᠵᠢ ᠦᠭᠡᠢ ᠬᠦᠮᠦᠨ ᠪᠤᠢᠡ᠃",
-    "romanization": "Bi yamar azgüi khün be!"
+    "romanization": "Bi yamar azgüi khün be!",
+    "variants": [
+      "ᠪᠢ ᠶᠠᠮᠠᠷ ᠠᠵᠢ ᠦᠭᠡᠢ ᠬᠦᠮᠦᠨ ᠪᠤᠢᠡ!"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-04824",
@@ -2161,14 +2186,20 @@
     "category": "Morphology: Conjunctions & Particles",
     "cyrillic": "Ах нь дүүгээ өнөөдөр үл оловч маргааш заавал олно гэж бодлоо.",
     "traditional": "ᠠᠬ᠎ᠠ ᠨᠢ ᠳᠡᠭᠦᠦ ᠪᠡᠨ ᠥᠨᠦᠳᠦᠷ ᠦᠯᠦ ᠣᠯᠣᠪᠠᠴᠤ ᠮᠠᠷᠭᠠᠰᠢ ᠵᠠᠭᠠᠪᠠᠯ ᠣᠯᠣᠨ᠎ᠠ ᠭᠡᠵᠦ ᠪᠣᠳᠣᠯᠤᠭ᠎ᠠ ᠃",
-    "romanization": "Akh n' düügee önöödör ül olovch margaash zaaval olno gej bodloo."
+    "romanization": "Akh n' düügee önöödör ül olovch margaash zaaval olno gej bodloo.",
+    "variants": [
+      "ᠠᠬ᠎ᠠ ᠨᠢ ᠳᠡᠭᠦᠦ ᠪᠡᠨ ᠥᠨᠦᠳᠦᠷ ᠦᠯᠦ ᠣᠯᠣᠪᠠᠴᠤ ᠮᠠᠷᠭᠠᠰᠢ ᠵᠢᠭᠠᠪᠠᠯ ᠣᠯᠣᠨ᠎ᠠ ᠭᠡᠵᠦ ᠪᠣᠳᠣᠯᠤᠭ᠎ᠠ ᠃"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-04847",
     "category": "Morphology: Conjunctions & Particles",
     "cyrillic": "Тамхи татаж үл болно!",
     "traditional": "ᠲᠠᠮᠠᠬᠢ ᠲᠠᠲᠠᠵᠤ ᠦᠯᠦ ᠪᠣᠯᠣᠨ᠎ᠠ ᠃",
-    "romanization": "Tamkhi tatakh ül bolno!"
+    "romanization": "Tamkhi tatakh ül bolno!",
+    "variants": [
+      "ᠲᠠᠮᠠᠬᠢ ᠲᠠᠲᠠᠵᠤ ᠦᠯᠦ ᠪᠣᠯᠣᠨ᠎ᠠ !"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-04848",
@@ -2177,7 +2208,9 @@
     "traditional": "ᠣᠷᠣᠬᠤ ᠶᠢ ᠦᠯᠦ ᠵᠥᠪᠰᠢᠶᠡᠷᠨ᠎ᠡ ᠃",
     "romanization": "Orokhyg ül zövshöörnö!",
     "variants": [
-      "ᠣᠷᠣᠬᠤ ᠶᠢ ᠦᠯᠦ ᠵᠥᠪᠰᠢᠶᠡᠷᠡᠨ᠎ᠡ ᠃"
+      "ᠣᠷᠣᠬᠤ ᠶᠢ ᠦᠯᠦ ᠵᠥᠪᠰᠢᠶᠡᠷᠡᠨ᠎ᠡ ᠃",
+      "ᠣᠷᠣᠬᠤ ᠶᠢ ᠦᠯᠦ ᠵᠥᠪᠰᠢᠶᠡᠷᠨ᠎ᠡ !",
+      "ᠣᠷᠣᠬᠤ ᠶᠢ ᠦᠯᠦ ᠵᠥᠪᠰᠢᠶᠡᠷᠡᠨ᠎ᠡ !"
     ]
   },
   {
@@ -2307,7 +2340,10 @@
     "category": "Syntax: Sentence Structure, Clauses & Word Order",
     "cyrillic": "Эдгээр номыг унш!",
     "traditional": "ᠡᠳᠡᠭᠡᠷ ᠨᠣᠮ ᠢ ᠤᠩᠰᠢ ᠃",
-    "romanization": "Edgeer nomyg unsh!"
+    "romanization": "Edgeer nomyg unsh!",
+    "variants": [
+      "ᠡᠳᠡᠭᠡᠷ ᠨᠣᠮ ᠢ ᠤᠩᠰᠢ !"
+    ]
   },
   {
     "id": "MGL-GRAMMAR-05378",
