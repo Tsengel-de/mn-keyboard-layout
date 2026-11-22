@@ -35,8 +35,12 @@ with open(BICHIG_MAPPING, "r", encoding="utf-8") as f:
     bm = json.load(f)
     for cyr, data in bm.items():
         w = clean_term(cyr).lower()
-        trad = clean_term(data.get("s", ""))
-        galig = clean_term(data.get("g", ""))
+        if isinstance(data, dict):
+            trad = clean_term(data.get("s", ""))
+            galig = clean_term(data.get("g", ""))
+        else:
+            trad = clean_term(str(data))
+            galig = ""
         if w and trad and len(trad) >= len(w) // 2: # filter out 1-char truncated corruptions
             lexicon[w] = {"s": trad, "g": galig}
 
