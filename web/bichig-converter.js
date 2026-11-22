@@ -126,11 +126,13 @@
   // High-Frequency Canonical Overrides & Pronouns & Numbers
   // -------------------------------------------------------------
   const CORE_CANONICAL_LEMMAS = {
+    'бат': 'ᠪᠠᠲ',
+    'ирсэн': 'ᠢᠷᠰᠡᠨ',
     'ерөнхий': 'ᠶᠡᠷᠦᠩᠬᠡᠢ',
-    'ерөнхийлөгч': 'ᠶᠡᠷᠦᠩᠬᠡᠢᠯᠡᠭ\u180Bᠴᠢ',
-    'ерөнхийлөгчийн': 'ᠶᠡᠷᠦᠩᠬᠡᠢᠯᠡᠭ\u180Bᠴᠢ' + NNBSP + 'ᠶᠢᠨ',
-    'ерөнхийлөгчийг': 'ᠶᠡᠷᠦᠩᠬᠡᠢᠯᠡᠭ\u180Bᠴᠢ' + NNBSP + 'ᠶᠢ',
-    'ерөнхийлөгчөөр': 'ᠶᠡᠷᠦᠩᠬᠡᠢᠯᠡᠭ\u180Bᠴᠢ' + NNBSP + 'ᠪᠡᠷ',
+    'ерөнхийлөгч': 'ᠶᠡᠷᠦᠩᠬᠡᠢᠯᠡᠭᠴᠢ',
+    'ерөнхийлөгчийн': 'ᠶᠡᠷᠦᠩᠬᠡᠢᠯᠡᠭᠴᠢ' + NNBSP + 'ᠶᠢᠨ',
+    'ерөнхийлөгчийг': 'ᠶᠡᠷᠦᠩᠬᠡᠢᠯᠡᠭᠴᠢ' + NNBSP + 'ᠶᠢ',
+    'ерөнхийлөгчөөр': 'ᠶᠡᠷᠦᠩᠬᠡᠢᠯᠡᠭᠴᠢ' + NNBSP + 'ᠪᠡᠷ',
     'япон': 'ᠶᠠᠫᠣᠨ',
     'японы': 'ᠶᠠᠫᠣᠨ' + NNBSP + 'ᠤ',
     'батцэнгэл': 'ᠪᠠᠲᠤᠴᠡᠩᠭᠡᠯ',
@@ -162,7 +164,7 @@
     'төр': 'ᠲᠥᠷᠦ',
     'төрийн': 'ᠲᠥᠷᠦ' + NNBSP + 'ᠶᠢᠨ',
     'төрд': 'ᠲᠥᠷᠦ' + NNBSP + 'ᠳᠦ',
-    'бат': 'ᠪᠠᠲᠤ',
+    'бат': 'ᠪᠠᠲ',
     'сүх': 'ᠰᠦᠬᠡ',
     'цэнгэл': 'ᠴᠡᠩᠭᠡᠯ',
     'баяр': 'ᠪᠠᠶᠠᠷ',
@@ -719,11 +721,9 @@
       if (lowerTok === 'нь') {
         result = result.replace(/\s+$/, '') + NNBSP + 'ᠨᠢ';
       } else if (lowerTok === 'ч') {
-        const masc = isClassicalMasculine(result.trim());
-        result = result.replace(/\s+$/, '') + NNBSP + (masc ? 'ᠴᠤ' : 'ᠴᠦ');
+        result = result.replace(/\s+$/, '') + ' ᠴ';
       } else if (lowerTok === 'л') {
-        const masc = isClassicalMasculine(result.trim());
-        result = result.replace(/\s+$/, '') + NNBSP + (masc ? 'ᠯᠠ' : 'ᠯᠡ');
+        result = result.replace(/\s+$/, '') + ' ᠯ';
       } else if (lowerTok === 'нар' && i + 1 < tokens.length && tokens[i + 1] === '²') {
         result += 'ᠨᠠᠷ';
         i += 2;
