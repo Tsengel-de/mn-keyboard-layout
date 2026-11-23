@@ -38,39 +38,6 @@
     '5': '᠕', '6': '᠖', '7': '᠗', '8': '᠘', '9': '᠙'
   };
 
-  // Phonetic fallback mapping
-  const CYR_FALLBACK = {
-    'а': 'ᠠ', 'б': 'ᠪ', 'в': 'ᠸ', 'г': 'ᠭ', 'д': 'ᠳ', 'е': 'ᠶᠡ', 'ё': 'ᠶᠣ',
-    'ж': 'ᠵ', 'з': 'ᠽ', 'и': 'ᠢ', 'й': 'ᠢ', 'к': 'ᠺ', 'л': 'ᠯ', 'м': 'ᠮ',
-    'н': 'ᠨ', 'о': 'ᠣ', 'ө': 'ᠥ', 'п': 'ᠫ', 'р': 'ᠷ', 'с': 'ᠰ', 'т': 'ᠲ',
-    'у': 'ᠤ', 'ү': 'ᠦ', 'ф': 'ᠹ', 'х': 'ᠬ', 'ц': 'ᠼ', 'ч': 'ᠴ', 'ш': 'ᠰᠢ',
-    'щ': 'ᠰᠢ', 'ъ': '', 'ы': 'ᠶᠢ', 'ь': 'ᠢ', 'э': 'ᠡ', 'ю': 'ᠶᠤ', 'я': 'ᠶᠠ'
-  };
-
-  function fallbackTranscribe(word) {
-    const s = word.toLowerCase();
-    let out = '';
-    let i = 0;
-    while (i < s.length) {
-      if (s.slice(i, i + 2) === 'ай') { out += 'ᠠᠶᠢ'; i += 2; continue; }
-      if (s.slice(i, i + 2) === 'ой') { out += 'ᠣᠶᠢ'; i += 2; continue; }
-      if (s.slice(i, i + 2) === 'уй') { out += 'ᠤᠶᠢ'; i += 2; continue; }
-      if (s.slice(i, i + 2) === 'үй') { out += 'ᠦᠶᠢ'; i += 2; continue; }
-      if (s.slice(i, i + 2) === 'эй' || s.slice(i, i + 2) === 'ий') { out += 'ᠡᠶᠢ'; i += 2; continue; }
-
-      if (s.slice(i, i + 2) === 'аа') { out += 'ᠠᠭᠠ'; i += 2; continue; }
-      if (s.slice(i, i + 2) === 'ээ') { out += 'ᠡᠭᠡ'; i += 2; continue; }
-      if (s.slice(i, i + 2) === 'оо') { out += 'ᠣᠭᠣ'; i += 2; continue; }
-      if (s.slice(i, i + 2) === 'өө') { out += 'ᠥᠭᠡ'; i += 2; continue; }
-      if (s.slice(i, i + 2) === 'уу') { out += 'ᠠᠭᠤ'; i += 2; continue; }
-      if (s.slice(i, i + 2) === 'үү') { out += 'ᠦᠭᠦ'; i += 2; continue; }
-
-      out += CYR_FALLBACK[s[i]] || s[i];
-      i++;
-    }
-    return out;
-  }
-
   // -------------------------------------------------------------
   // Phonology & Harmony Rules
   // -------------------------------------------------------------
@@ -80,6 +47,9 @@
 
   const CYR_MASC_VOWELS = new Set(['а', 'о', 'у', 'я', 'ё', 'ю']);
   const CYR_FEM_VOWELS = new Set(['э', 'ө', 'ү', 'е']);
+  const CYR_VOWELS = new Set(['а', 'е', 'ё', 'и', 'й', 'о', 'ө', 'у', 'ү', 'э', 'ю', 'я', 'ы']);
+  const CYR_CONSONANTS = new Set(['б', 'в', 'г', 'д', 'ж', 'з', 'к', 'л', 'м', 'н', 'п', 'р', 'с', 'т', 'ф', 'х', 'ц', 'ч', 'ш', 'щ']);
+  const FINAL_VOWEL_REQUIRING = new Set(['д', 'ж', 'з', 'ц', 'ч', 'ш', 'х', 'т', 'с']);
   const BAGARASADA = new Set(['б', 'г', 'р', 'с', 'д', 'Б', 'Г', 'Р', 'С', 'Д']);
 
   function isClassicalMasculine(bichigWord) {
@@ -123,6 +93,109 @@
   }
 
   // -------------------------------------------------------------
+  // Phonetic Fallback & Golden Rule Engine
+  // -------------------------------------------------------------
+  const CYR_FALLBACK = {
+    'а': 'ᠠ', 'б': 'ᠪ', 'в': 'ᠸ', 'г': 'ᠭ', 'д': 'ᠳ', 'е': 'ᠶᠡ', 'ё': 'ᠶᠣ',
+    'ж': 'ᠵ', 'з': 'ᠽ', 'и': 'ᠢ', 'й': 'ᠢ', 'к': 'ᠺ', 'л': 'ᠯ', 'м': 'ᠮ',
+    'н': 'ᠨ', 'о': 'ᠣ', 'ө': 'ᠥ', 'п': 'ᠫ', 'р': 'ᠷ', 'с': 'ᠰ', 'т': 'ᠲ',
+    'у': 'ᠤ', 'ү': 'ᠦ', 'ф': 'ᠹ', 'х': 'ᠬ', 'ц': 'ᠼ', 'ч': 'ᠴ', 'ш': 'ᠰᠢ',
+    'щ': 'ᠰᠢ', 'ъ': '', 'ы': 'ᠶᠢ', 'ь': 'ᠢ', 'э': 'ᠡ', 'ю': 'ᠶᠤ', 'я': 'ᠶᠠ'
+  };
+
+  function fallbackTranscribe(word) {
+    if (!word) return '';
+    const s = word.toLowerCase();
+    const masc = isMasculineCyrillic(s);
+    const connVowel = masc ? 'ᠤ' : 'ᠦ';
+
+    let out = '';
+    let i = 0;
+    while (i < s.length) {
+      // Diphthongs & Long Vowels
+      if (s.slice(i, i + 2) === 'ай') { out += 'ᠠᠶᠢ'; i += 2; continue; }
+      if (s.slice(i, i + 2) === 'ой') { out += 'ᠣᠶᠢ'; i += 2; continue; }
+      if (s.slice(i, i + 2) === 'уй') { out += 'ᠤᠶᠢ'; i += 2; continue; }
+      if (s.slice(i, i + 2) === 'үй') { out += 'ᠦᠶᠢ'; i += 2; continue; }
+      if (s.slice(i, i + 2) === 'эй' || s.slice(i, i + 2) === 'ий') { out += 'ᠡᠶᠢ'; i += 2; continue; }
+
+      if (s.slice(i, i + 2) === 'аа') { out += 'ᠠᠭᠠ'; i += 2; continue; }
+      if (s.slice(i, i + 2) === 'ээ') { out += 'ᠡᠭᠡ'; i += 2; continue; }
+      if (s.slice(i, i + 2) === 'оо') { out += 'ᠣᠭᠣ'; i += 2; continue; }
+      if (s.slice(i, i + 2) === 'өө') { out += 'ᠥᠭᠡ'; i += 2; continue; }
+      if (s.slice(i, i + 2) === 'уу') { out += 'ᠠᠭᠤ'; i += 2; continue; }
+      if (s.slice(i, i + 2) === 'үү') { out += 'ᠦᠭᠦ'; i += 2; continue; }
+
+      // 'нг' ligature
+      if (s.slice(i, i + 2) === 'нг') {
+        out += 'ᠩ';
+        i += 2;
+        continue;
+      }
+
+      const ch = s[i];
+      const prevCh = i > 0 ? s[i - 1] : '';
+      const nextCh = i + 1 < s.length ? s[i + 1] : '';
+
+      // Contextual Vowels
+      if (ch === 'е') {
+        out += (prevCh && CYR_CONSONANTS.has(prevCh)) ? 'ᠡ' : 'ᠶᠡ';
+        i++;
+        continue;
+      }
+      if (ch === 'ё') {
+        out += (prevCh && CYR_CONSONANTS.has(prevCh)) ? 'ᠣ' : 'ᠶᠣ';
+        i++;
+        continue;
+      }
+      if (ch === 'ю') {
+        out += (prevCh && CYR_CONSONANTS.has(prevCh)) ? (masc ? 'ᠤ' : 'ᠦ') : (masc ? 'ᠶᠤ' : 'ᠶᠦ');
+        i++;
+        continue;
+      }
+      if (ch === 'я') {
+        out += (prevCh && CYR_CONSONANTS.has(prevCh)) ? 'ᠠ' : 'ᠶᠠ';
+        i++;
+        continue;
+      }
+
+      // Feminine consonant soft protection
+      if (!masc) {
+        if (ch === 'х' || ch === 'г') {
+          out += 'ᠭ'; // Soft feminine tooth GA
+          i++;
+          continue;
+        }
+      }
+
+      // Golden Rule: Consonant cluster vowel insertion
+      if (CYR_CONSONANTS.has(ch) && nextCh && CYR_CONSONANTS.has(nextCh)) {
+        const isStopOrAffricate = 'бдгжзкптфцч'.includes(ch);
+        const thirdCh = i + 2 < s.length ? s[i + 2] : '';
+        const threeConsonants = thirdCh && CYR_CONSONANTS.has(thirdCh);
+
+        out += CYR_FALLBACK[ch] || ch;
+        if (isStopOrAffricate || threeConsonants) {
+          out += connVowel;
+        }
+        i++;
+        continue;
+      }
+
+      out += CYR_FALLBACK[ch] || ch;
+      i++;
+    }
+
+    // Final consonant requiring vowel in classical script
+    const lastChar = s[s.length - 1];
+    if (FINAL_VOWEL_REQUIRING.has(lastChar) && s.length >= 3) {
+      out += connVowel;
+    }
+
+    return out;
+  }
+
+  // -------------------------------------------------------------
   // High-Frequency Canonical Overrides & Pronouns & Numbers
   // -------------------------------------------------------------
   const CORE_CANONICAL_LEMMAS = {
@@ -158,6 +231,22 @@
     'очирбатыг': 'ᠣᠴᠢᠷᠪᠠᠲᠤ' + NNBSP + 'ᠶᠢ',
     'чөлөөлөгдсөн': 'ᠴᠢᠯᠦᠭᠡᠯᠡᠭᠳᠡᠭᠰᠡᠨ',
     'чөлөөлөгдөх': 'ᠴᠢᠯᠦᠭᠡᠯᠡᠭᠳᠡᠬᠦ',
+    'хэл': 'ᠬᠡᠯᠡ',
+    'хэлэх': 'ᠬᠡᠯᠡᠬᠦ',
+    'хэлэв': 'ᠬᠡᠯᠡᠪᠡ',
+    'хэлсэн': 'ᠬᠡᠯᠡᠭᠰᠡᠨ',
+    'хэлнэ': 'ᠬᠡᠯᠡᠨ᠎ᠡ',
+    'хэлжээ': 'ᠬᠡᠯᠡᠵᠡᠢ',
+    'хэлэхэд': 'ᠬᠡᠯᠡᠬᠦ' + NNBSP + 'ᠳᠦ',
+    'хүрнэ': 'ᠬᠦᠷᠦᠨ᠎ᠡ',
+    'хүрэв': 'ᠬᠦᠷᠪᠡ',
+    'хүрсэн': 'ᠬᠦᠷᠦᠭᠰᠡᠨ',
+    'хүрэх': 'ᠬᠦᠷᠬᠦ',
+    'хүрэхэд': 'ᠬᠦᠷᠬᠦ' + NNBSP + 'ᠳᠦ',
+    'чингис': 'ᠴᠢᠩᠭᠢᠰ',
+    'хамар': 'ᠬᠠᠮᠠᠷ',
+    'үндэс': 'ᠦᠨᠳᠦᠰᠦ',
+    'тоос': 'ᠲᠣᠭᠣᠰᠤ',
     'хүндэтгэн': 'ᠬᠦᠨᠳᠦᠳᠬᠡᠨ',
     'хүндэтгэх': 'ᠬᠦᠨᠳᠦᠳᠬᠡᠬᠦ',
     'ард': 'ᠠᠷᠠᠳ',
@@ -313,7 +402,12 @@
     if (HIDDEN_N_NOUNS[lower]) return HIDDEN_N_NOUNS[lower].bare;
     ensureLexiconLoaded();
     if (LEXICON[lower]) {
-      return typeof LEXICON[lower] === 'string' ? LEXICON[lower] : LEXICON[lower].s;
+      const entry = typeof LEXICON[lower] === 'string' ? LEXICON[lower] : LEXICON[lower].s;
+      // Filter out alphabet sample header corruptions (e.g. 'хэлэх' -> 'ᠺ')
+      if (lower.length > 2 && entry && entry.length <= 1) {
+        return null;
+      }
+      return entry;
     }
     return null;
   }
@@ -672,6 +766,24 @@
               return rootBichig + resolved;
             }
           }
+        }
+      }
+    }
+
+    // 8.5 Suffix Peeling for Unknown Stems (Golden Rule for unseen roots)
+    for (let i = 0; i < NOUN_SUFFIX_RULES.length; i++) {
+      const rule = NOUN_SUFFIX_RULES[i];
+      for (let j = 0; j < rule.suffixes.length; j++) {
+        const suf = rule.suffixes[j];
+        if (suf.length >= 2 && lower.endsWith(suf) && lower.length >= suf.length + 2) {
+          const stem = lower.slice(0, -suf.length);
+          const masc = isMasculineCyrillic(stem);
+          const stemBichig = fallbackTranscribe(stem);
+          const vocalic = endsWithClassicalVowel(stemBichig);
+          const bagarasada = endsWithBagarasada(stem);
+          const nasalN = endsWithN(stem);
+          const resolved = rule.resolver(masc, vocalic, bagarasada, nasalN, stemBichig);
+          return stemBichig + resolved;
         }
       }
     }
