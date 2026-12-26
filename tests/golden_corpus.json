@@ -1,0 +1,2682 @@
+[
+  {
+    "id": "BENCHMARK-USER-001",
+    "category": "Presidential Inauguration / State News",
+    "cyrillic": "Монгол Улсын зургаа дахь Ерөнхийлөгч У.Хүрэлсүхийг хүндэтгэн үдэх ёслол өнөөдөр Сүхбаатарын талбайд боллоо.",
+    "traditional": "ᠮᠣᠩᠭᠤᠯ ᠤᠯᠤᠰ ᠤᠨ ᠵᠢᠷᠭᠤᠭᠠᠨ ᠳᠠᠬᠢ ᠶᠡᠷᠤᠡᠢᠢᠯᠡᠭᠡᠴᠢ ᠤ ∙ ᠬᠦᠷᠡᠯᠰᠦᠬᠡ ᠶᠢ ᠬᠦᠨᠳᠦᠳᠬᠡᠨ ᠦᠳᠡᠬᠦ ᠶᠣᠰᠤᠯᠠᠯ ᠥᠨᠦᠳᠦᠷ ᠰᠦᠬᠡᠪᠠᠭᠠᠲᠤᠷ ᠤᠨ ᠲᠠᠯᠠᠪᠠᠢ ᠳᠤ ᠪᠣᠯᠪᠠ ᠃",
+    "romanization": "Mongɣol ulus-un jirɣuɣan daki yerüngkeyilegči u . kürelsüke-yi kündüdkün üdekü yosulal önödür sükebaɣatur-un talabai-du bolba .",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ ᠤᠯᠤᠰ ᠤᠨ ᠵᠢᠷᠭᠤᠭᠠᠨ ᠳᠠᠬᠢ ᠶᠡᠷᠤᠡᠢᠢᠯᠡᠭᠡᠴᠢ ᠤ ∙ ᠬᠦᠷᠡᠯᠰᠦᠬᠡ ᠶᠢ ᠬᠦᠨᠳᠦᠳᠬᠡᠨ ᠦᠳᠡᠬᠦ ᠶᠣᠰᠤᠯᠠᠯ ᠥᠨᠦᠳᠦᠷ ᠰᠦᠬᠡᠪᠠᠭᠠᠲᠤᠷ ᠤᠨ ᠲᠠᠯᠠᠪᠠᠢ ᠳᠤ ᠪᠣᠯᠪᠠ ᠃"
+    ],
+    "classical": "ᠮᠣᠩᠭᠤᠯ ᠤᠯᠤᠰ ᠤᠨ ᠵᠢᠷᠭᠤᠭᠠᠨ ᠳᠠᠬᠢ ᠶᠡᠷᠤᠡᠢᠢᠯᠡᠭᠡᠴᠢ ᠤ ∙ ᠬᠦᠷᠡᠯᠰᠦᠬᠡ ᠶᠢ ᠬᠦᠨᠳᠦᠳᠬᠡᠨ ᠦᠳᠡᠬᠦ ᠶᠣᠰᠤᠯᠠᠯ ᠥᠨᠦᠳᠦᠷ ᠰᠦᠬᠡᠪᠠᠭᠠᠲᠤᠷ ᠤᠨ ᠲᠠᠯᠠᠪᠠᠢ ᠳᠤ ᠪᠣᠯᠪᠠ ᠃"
+  },
+  {
+    "id": "BENCHMARK-USER-002",
+    "category": "Vowel Harmony Feminine Test",
+    "cyrillic": "Ерөнхийлөгчийн албан тушаалаас чөлөөлөгдсөн юм.",
+    "traditional": "ᠶᠡᠷᠤᠡᠢᠢᠯᠡᠭᠡᠴᠢ ᠶᠢᠨ ᠠᠯᠪᠠᠨ ᠲᠤᠰᠢᠶᠠᠯ ᠠᠴᠠ ᠴᠢᠯᠦᠭᠡᠯᠡᠭᠳᠡᠭᠰᠡᠨ ᠶᠤᠮ ᠃",
+    "romanization": "yerüngkeyilegči-yin alban tušiyal-ača čilügelegdegdsen yum .",
+    "classical": "ᠶᠡᠷᠤᠡᠢᠢᠯᠡᠭᠡᠴᠢ ᠶᠢᠨ ᠠᠯᠪᠠᠨ ᠲᠤᠰᠢᠶᠠᠯ ᠠᠴᠠ ᠴᠢᠯᠦᠭᠡᠯᠡᠭᠳᠡᠭᠰᠡᠨ ᠶᠤᠮ ᠃"
+  },
+  {
+    "id": "MGL-GRAMMAR-00001",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Монгол хэлзүй",
+    "traditional": "ᠮᠣᠩᠭᠣᠯ ᠬᠡᠯᠡᠨ ᠦ ᠵᠦᠢ",
+    "romanization": "Mongγol kelen-ü jüi",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ ᠬᠡᠯᠡᠨ ᠦ ᠵᠦᠢ"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-00002",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Монгол судлаач",
+    "traditional": "ᠮᠣᠩᠭᠣᠯ ᠰᠤᠳᠤᠯᠤᠭᠴᠢ",
+    "romanization": "Mongγol suduluγči",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ ᠰᠤᠳᠤᠯᠤᠭᠴᠢ"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-00003",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Хэлшинжээч",
+    "traditional": "ᠬᠡᠯᠡ ᠰᠢᠨᠵᠢᠯᠡᠭᠴᠢ",
+    "romanization": "Kele sinjilegči"
+  },
+  {
+    "id": "MGL-GRAMMAR-00004",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Хэл зохиолын хүрээлэн",
+    "traditional": "ᠬᠡᠯᠡ ᠵᠣᠬᠢᠶᠠᠯ ᠤᠨ ᠬᠦᠷᠢᠶᠡᠯᠡᠩ",
+    "romanization": "Kele jokiyal-un küriyeleng"
+  },
+  {
+    "id": "MGL-GRAMMAR-00005",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Шинжлэх Ухааны Академи",
+    "traditional": "ᠰᠢᠨᠵᠢᠯᠡᠬᠦ ᠤᠬᠠᠭᠠᠨ ᠤ ᠠᠺᠠᠳᠧᠮᠢ",
+    "romanization": "Sinjilekü uqaγan-u akademi"
+  },
+  {
+    "id": "MGL-GRAMMAR-00006",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Улаанбаатар",
+    "traditional": "ᠤᠯᠠᠭᠠᠨᠪᠠᠭᠠᠲᠤᠷ",
+    "romanization": "Ulaγanbaγatur"
+  },
+  {
+    "id": "MGL-GRAMMAR-00007",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Монгол",
+    "traditional": "ᠮᠣᠩᠭᠣᠯ",
+    "romanization": "Mongγol",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-00008",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Хэл шинжлэлийн судалгааны төв",
+    "traditional": "ᠬᠡᠯᠡ ᠰᠢᠨᠵᠢᠯᠡᠯ ᠦᠨ ᠰᠤᠳᠤᠯᠭᠠᠨ ᠤ ᠲᠥᠪ",
+    "romanization": "Kele sinjilel-ün sudulγan-u töb"
+  },
+  {
+    "id": "MGL-GRAMMAR-00009",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Зохиогчийн эрх",
+    "traditional": "ᠵᠣᠬᠢᠶᠠᠭᠴᠢ ᠶᠢᠨ ᠡᠷᠬᠡ",
+    "romanization": "Jokiyaγči-yin erke"
+  },
+  {
+    "id": "MGL-GRAMMAR-00010",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Хэлшинжээч",
+    "traditional": "ᠬᠡᠯᠡ ᠰᠢᠨᠵᠢᠯᠡᠭᠴᠢ",
+    "romanization": "Kele sinjilegči"
+  },
+  {
+    "id": "MGL-GRAMMAR-00011",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Эртний бичгийн хэл",
+    "traditional": "ᠡᠷᠲᠡᠨ ᠦ ᠪᠢᠴᠢᠭ ᠦᠨ ᠬᠡᠯᠡ",
+    "romanization": "Erten-ü bičig-ün kele"
+  },
+  {
+    "id": "MGL-GRAMMAR-00012",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Сонгодог бичгийн хэл",
+    "traditional": "ᠰᠣᠩᠭᠣᠳᠣᠭ ᠪᠢᠴᠢᠭ ᠦᠨ ᠬᠡᠯᠡ",
+    "romanization": "Songγoduγ bičig-ün kele"
+  },
+  {
+    "id": "MGL-GRAMMAR-00013",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Орчин цагийн кирилл бичиг",
+    "traditional": "ᠣᠷᠴᠢᠨ ᠴᠠᠭ ᠤᠨ ᠺᠢᠷᠢᠯ ᠪᠢᠴᠢᠭ",
+    "romanization": "Orčin čaγ-un kiril bičig"
+  },
+  {
+    "id": "MGL-GRAMMAR-00014",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Шинжлэх ухааны галиг",
+    "traditional": "ᠰᠢᠨᠵᠢᠯᠡᠬᠦ ᠤᠬᠠᠭᠠᠨ ᠤ ᠭᠠᠯᠢᠭ",
+    "romanization": "Sinjilekü uqaγan-u γaliγ"
+  },
+  {
+    "id": "MGL-GRAMMAR-00015",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Олон бичгийн хэлшинжлэлийн стандарт",
+    "traditional": "ᠣᠯᠠᠨ ᠪᠢᠴᠢᠭ ᠦᠨ ᠬᠡᠯᠡ ᠰᠢᠨᠵᠢᠯᠡᠯ ᠦᠨ ᠰᠲ᠋ᠠᠨᠳᠠᠷᠲ",
+    "romanization": "Olan bičig-ün kele sinjilel-ün standart"
+  },
+  {
+    "id": "MGL-GRAMMAR-00016",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Герман хэлнээс орчуулсан",
+    "traditional": "ᠭᠧᠷᠮᠠᠨ ᠬᠡᠯᠡᠨ ᠡᠴᠡ ᠣᠷᠴᠢᠭᠤᠯᠤᠭᠰᠠᠨ",
+    "romanization": "German kelen-eče orčiγuluγsan"
+  },
+  {
+    "id": "MGL-GRAMMAR-00017",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Монгол судлаач",
+    "traditional": "ᠮᠣᠩᠭᠣᠯ ᠰᠤᠳᠤᠯᠤᠭᠴᠢ",
+    "romanization": "Mongγol suduluγči",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ ᠰᠤᠳᠤᠯᠤᠭᠴᠢ"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-00018",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Өвөр Монголын Их Сургууль",
+    "traditional": "ᠥᠪᠥᠷ ᠮᠣᠩᠭᠣᠯ ᠤᠨ ᠶᠡᠬᠡ ᠰᠤᠷᠭᠠᠭᠤᠯᠢ",
+    "romanization": "Öbör Mongγol-un yeke surγaγuli",
+    "variants": [
+      "ᠥᠪᠥᠷ ᠮᠣᠩᠭᠤᠯ ᠤᠨ ᠶᠡᠬᠡ ᠰᠤᠷᠭᠠᠭᠤᠯᠢ"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-00019",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Хөх хот",
+    "traditional": "ᠬᠥᠬᠡᠬᠣᠲᠠ",
+    "romanization": "Kökeqota"
+  },
+  {
+    "id": "MGL-GRAMMAR-00020",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Улаанбаатар",
+    "traditional": "ᠤᠯᠠᠭᠠᠨᠪᠠᠭᠠᠲᠤᠷ",
+    "romanization": "Ulaγanbaγatur"
+  },
+  {
+    "id": "MGL-GRAMMAR-00021",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Монгол бичиг",
+    "traditional": "ᠮᠣᠩᠭᠣᠯ ᠪᠢᠴᠢᠭ",
+    "romanization": "Mongγol bičig",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ ᠪᠢᠴᠢᠭ"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-00022",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Кирилл цагаан толгой",
+    "traditional": "ᠺᠢᠷᠢᠯ ᠴᠠᠭᠠᠨ ᠲᠣᠯᠣᠭᠠᠢ",
+    "romanization": "Kiril čaγan toloγai"
+  },
+  {
+    "id": "MGL-GRAMMAR-00023",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Хэлшинжлэлийн судалгаа",
+    "traditional": "ᠬᠡᠯᠡ ᠰᠢᠨᠵᠢᠯᠡᠯ ᠦᠨ ᠰᠤᠳᠤᠯᠭ᠎ᠠ",
+    "romanization": "Kele sinjilel-ün sudulγ-a"
+  },
+  {
+    "id": "MGL-GRAMMAR-00024",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Бүтэц тогтолцоо",
+    "traditional": "ᠪᠦᠲᠦᠴᠡ ᠲᠣᠭᠲᠠᠯᠴᠠᠭ᠎ᠠ",
+    "romanization": "Bütüče togtalčaγ-a"
+  },
+  {
+    "id": "MGL-GRAMMAR-00025",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Хэлний багш нар",
+    "traditional": "ᠬᠡᠯᠡᠨ ᠦ ᠪᠠᠭᠰᠢ ᠨᠠᠷ",
+    "romanization": "Kelen-ü baγsi nar"
+  },
+  {
+    "id": "MGL-GRAMMAR-00026",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Үйлдэгдэх хэв",
+    "traditional": "ᠦᠢᠯᠡᠳᠦᠭᠳᠡᠬᠦ ᠬᠡᠪ",
+    "romanization": "Üiledügdekü keb"
+  },
+  {
+    "id": "MGL-GRAMMAR-00027",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Талархал",
+    "traditional": "ᠲᠠᠯᠠᠷᠬᠠᠯ",
+    "romanization": "Talarqal"
+  },
+  {
+    "id": "MGL-GRAMMAR-00028",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Бичгийн монгол хэл",
+    "traditional": "ᠪᠢᠴᠢᠭ ᠦᠨ ᠮᠣᠩᠭᠣᠯ ᠬᠡᠯᠡ",
+    "romanization": "Bičig-ün mongγol kele",
+    "variants": [
+      "ᠪᠢᠴᠢᠭ ᠦᠨ ᠮᠣᠩᠭᠤᠯ ᠬᠡᠯᠡ"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-00029",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Суралцах хэрэглэгдэхүүн",
+    "traditional": "ᠰᠤᠷᠤᠯᠴᠠᠬᠤ ᠬᠡᠷᠡᠭᠯᠡᠭᠳᠡᠬᠦᠨ",
+    "romanization": "Surulčaqu kereglekdekün"
+  },
+  {
+    "id": "MGL-GRAMMAR-00030",
+    "category": "Linguistic Framework & Methodological Foundations",
+    "cyrillic": "Герман хэлтэй уншигчид",
+    "traditional": "ᠭᠧᠷᠮᠠᠨ ᠬᠡᠯᠡᠲᠡᠢ ᠤᠩᠰᠢᠭᠴᠢᠳ",
+    "romanization": "German keletü unsiγčid"
+  },
+  {
+    "id": "MGL-GRAMMAR-00177",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "Монгол хэлний зүй",
+    "traditional": "ᠮᠣᠩᠭᠣᠯ ᠬᠡᠯᠡᠨ ᠦ ᠵᠦᠢ",
+    "romanization": "mongɣol kelen-ü ǰüi",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ ᠬᠡᠯᠡᠨ ᠦ ᠵᠦᠢ"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-00178",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "Монгол хэл",
+    "traditional": "ᠮᠣᠩᠭᠣᠯ ᠬᠡᠯᠡ",
+    "romanization": "mongɣol kele",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ ᠬᠡᠯᠡ"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-00179",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "Үсэг",
+    "traditional": "ᠦᠰᠦᠭ",
+    "romanization": "üsüg"
+  },
+  {
+    "id": "MGL-GRAMMAR-00180",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "Үгийн бүтэц",
+    "traditional": "ᠦᠭᠡ ᠶᠢᠨ ᠪᠦᠲᠦᠴᠡ",
+    "romanization": "üge-yin bütüče"
+  },
+  {
+    "id": "MGL-GRAMMAR-00181",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "Халх",
+    "traditional": "ᠬᠠᠯᠬ᠎ᠠ",
+    "romanization": "qalq-a"
+  },
+  {
+    "id": "MGL-GRAMMAR-00182",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "Буриад",
+    "traditional": "ᠪᠤᠷᠢᠶᠠᠳ",
+    "romanization": "buriyad"
+  },
+  {
+    "id": "MGL-GRAMMAR-00183",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "Ойрад",
+    "traditional": "ᠣᠶᠢᠷᠠᠳ",
+    "romanization": "oyirad"
+  },
+  {
+    "id": "MGL-GRAMMAR-00184",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "Өвөр Монгол",
+    "traditional": "ᠥᠪᠥᠷ ᠮᠣᠩᠭᠣᠯ",
+    "romanization": "öbör mongɣol",
+    "variants": [
+      "ᠥᠪᠥᠷ ᠮᠣᠩᠭᠤᠯ"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-00185",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "Цахар",
+    "traditional": "ᠴᠠᠬᠠᠷ",
+    "romanization": "čaqar"
+  },
+  {
+    "id": "MGL-GRAMMAR-00186",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "Дөрвөд",
+    "traditional": "ᠳᠥᠷᠪᠡᠳ",
+    "romanization": "dörbed"
+  },
+  {
+    "id": "MGL-GRAMMAR-00187",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "Торгууд",
+    "traditional": "ᠲᠣᠷᠭᠤᠳ",
+    "romanization": "torɣud"
+  },
+  {
+    "id": "MGL-GRAMMAR-00188",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "Баяд",
+    "traditional": "ᠪᠠᠶᠠᠳ",
+    "romanization": "bayad"
+  },
+  {
+    "id": "MGL-GRAMMAR-00189",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "Захчин",
+    "traditional": "ᠵᠠᠬᠠᠴᠢᠨ",
+    "romanization": "ǰaqačin"
+  },
+  {
+    "id": "MGL-GRAMMAR-00190",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "Үзэмчин",
+    "traditional": "ᠦᠵᠦᠮᠦᠴᠢᠨ",
+    "romanization": "üǰümüčin"
+  },
+  {
+    "id": "MGL-GRAMMAR-00191",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "Хорчин",
+    "traditional": "ᠬᠣᠷᠴᠢᠨ",
+    "romanization": "qorčin"
+  },
+  {
+    "id": "MGL-GRAMMAR-00192",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "Харчин",
+    "traditional": "ᠬᠠᠷᠠᠴᠢᠨ",
+    "romanization": "qaračin"
+  },
+  {
+    "id": "MGL-GRAMMAR-00193",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "Дагуур",
+    "traditional": "ᠳᠠᠭᠤᠷ",
+    "romanization": "daɣur"
+  },
+  {
+    "id": "MGL-GRAMMAR-00194",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "Монгор",
+    "traditional": "ᠮᠣᠩᠭᠣᠷ",
+    "romanization": "mongɣor"
+  },
+  {
+    "id": "MGL-GRAMMAR-00195",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "Дуншян",
+    "traditional": "ᠳ᠋ᠦᠩᠰᠢᠶᠠᠩ",
+    "romanization": "düngsiyang"
+  },
+  {
+    "id": "MGL-GRAMMAR-00196",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "Баоань",
+    "traditional": "ᠪᠠᠣᠠᠨ",
+    "romanization": "baoan"
+  },
+  {
+    "id": "MGL-GRAMMAR-00197",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "гэрийн",
+    "traditional": "ᠭᠡᠷ ᠦᠨ",
+    "romanization": "ger-ün"
+  },
+  {
+    "id": "MGL-GRAMMAR-00198",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "монголоо",
+    "traditional": "ᠮᠣᠩᠭᠣᠯ ᠢᠶᠠᠨ",
+    "romanization": "mongɣol-iyan",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ ᠢᠶᠠᠨ"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-00199",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "хаан",
+    "traditional": "ᠬᠠᠭᠠᠨ",
+    "romanization": "qaɣan"
+  },
+  {
+    "id": "MGL-GRAMMAR-00200",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "хашаа",
+    "traditional": "ᠬᠠᠰᠢᠶ᠎ᠠ",
+    "romanization": "qašiy-a"
+  },
+  {
+    "id": "MGL-GRAMMAR-00201",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "аюул",
+    "traditional": "ᠠᠶᠤᠯ",
+    "romanization": "ayul"
+  },
+  {
+    "id": "MGL-GRAMMAR-00202",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "олон",
+    "traditional": "ᠣᠯᠠᠨ",
+    "romanization": "olan"
+  },
+  {
+    "id": "MGL-GRAMMAR-00203",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "өрвөн",
+    "traditional": "ᠥᠷᠪᠡᠨ",
+    "romanization": "örben"
+  },
+  {
+    "id": "MGL-GRAMMAR-00204",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "өвөл",
+    "traditional": "ᠡᠪᠦᠯ",
+    "romanization": "ebül"
+  },
+  {
+    "id": "MGL-GRAMMAR-00205",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "ах",
+    "traditional": "ᠠᠬ᠎ᠠ",
+    "romanization": "aqa"
+  },
+  {
+    "id": "MGL-GRAMMAR-00206",
+    "category": "Classical Mongolian Script & Historical Phonology",
+    "cyrillic": "нутаг",
+    "traditional": "ᠨᠤᠲᠤᠭ",
+    "romanization": "nutuɣ"
+  },
+  {
+    "id": "MGL-GRAMMAR-00540",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "ах",
+    "traditional": "ᠠᠬ᠎ᠠ",
+    "romanization": "aqa"
+  },
+  {
+    "id": "MGL-GRAMMAR-00541",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "барс",
+    "traditional": "ᠪᠠᠷᠰ",
+    "romanization": "bars"
+  },
+  {
+    "id": "MGL-GRAMMAR-00542",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "авах (авбал)",
+    "traditional": "ᠠᠪᠬᠤ",
+    "romanization": "abqu (ab-bal)",
+    "variants": [
+      "ᠠᠪᠬᠤ (ᠠᠪᠪᠠᠯ)"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-00543",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "гал (бага) (огт)",
+    "traditional": "ᠭᠠᠯ",
+    "romanization": "gal (baɣa) (oɣt)",
+    "variants": [
+      "ᠭᠠᠯ (ᠪᠠᠭ᠎ᠠ) (ᠣᠭᠲᠤ)"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-00544",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "дэвтэр",
+    "traditional": "ᠳᠡᠪᠲᠡᠷ",
+    "romanization": "debter"
+  },
+  {
+    "id": "MGL-GRAMMAR-00545",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "еэвэн (ер)",
+    "traditional": "ᠶᠧᠸᠧᠩ",
+    "romanization": "yéwéng (yer)",
+    "variants": [
+      "ᠶᠧᠪᠢᠩ (ᠶᠡᠷᠡ)"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-00546",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "ёотон",
+    "traditional": "ᠶᠣᠣᠲᠣᠩ",
+    "romanization": "yootong"
+  },
+  {
+    "id": "MGL-GRAMMAR-00547",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "жаргал",
+    "traditional": "ᠵᠢᠷᠭᠠᠯ",
+    "romanization": "jirɣal"
+  },
+  {
+    "id": "MGL-GRAMMAR-00548",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "зураг",
+    "traditional": "ᠵᠢᠷᠤᠭ",
+    "romanization": "jiruɣ"
+  },
+  {
+    "id": "MGL-GRAMMAR-00549",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "ишиг",
+    "traditional": "ᠢᠰᠢᠭᠡ",
+    "romanization": "isige"
+  },
+  {
+    "id": "MGL-GRAMMAR-00550",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "найм, ойлгох",
+    "traditional": "ᠨᠠᠶᠢᠮᠠ",
+    "romanization": "nayima, oyilɣaqu",
+    "variants": [
+      "ᠨᠠᠶᠢᠮᠠ ᠂ ᠣᠶᠢᠯᠠᠭᠠᠬᠤ",
+      "ᠨᠠᠶᠢᠮᠠ ᠂ ᠣᠢᠯᠠᠭᠠᠬᠤ"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-00551",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "кило",
+    "traditional": "ᠺᠢᠯᠣ",
+    "romanization": "kilo"
+  },
+  {
+    "id": "MGL-GRAMMAR-00552",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "лам",
+    "traditional": "ᠯᠠᠮ᠎ᠠ",
+    "romanization": "lam-a"
+  },
+  {
+    "id": "MGL-GRAMMAR-00553",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "монгол",
+    "traditional": "ᠮᠣᠩᠭᠣᠯ",
+    "romanization": "mongɣol",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-00554",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "ном (авсан)",
+    "traditional": "ᠨᠣᠮ",
+    "romanization": "nom (ab-u-ɣsan)",
+    "variants": [
+      "ᠨᠣᠮ (ᠠᠪᠤᠭᠰᠠᠨ)"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-00555",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "олон",
+    "traditional": "ᠣᠯᠠᠨ",
+    "romanization": "olan"
+  },
+  {
+    "id": "MGL-GRAMMAR-00556",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "өдөр",
+    "traditional": "ᠡᠳᠦᠷ",
+    "romanization": "edür"
+  },
+  {
+    "id": "MGL-GRAMMAR-00557",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "парк",
+    "traditional": "ᠫᠠᠷᠺ",
+    "romanization": "park"
+  },
+  {
+    "id": "MGL-GRAMMAR-00558",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "орох",
+    "traditional": "ᠣᠷᠣᠬᠤ",
+    "romanization": "oroqu"
+  },
+  {
+    "id": "MGL-GRAMMAR-00559",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "самар",
+    "traditional": "ᠰᠠᠮᠠᠷ",
+    "romanization": "samar"
+  },
+  {
+    "id": "MGL-GRAMMAR-00560",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "тэнгэр",
+    "traditional": "ᠲᠩᠷᠢ",
+    "romanization": "tngri"
+  },
+  {
+    "id": "MGL-GRAMMAR-00561",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "уул",
+    "traditional": "ᠠᠭᠤᠯᠠ",
+    "romanization": "aɣula"
+  },
+  {
+    "id": "MGL-GRAMMAR-00562",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "үүл",
+    "traditional": "ᠡᠭᠦᠯᠡ",
+    "romanization": "egüle"
+  },
+  {
+    "id": "MGL-GRAMMAR-00563",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "фото",
+    "traditional": "ᠹᠣᠲᠣ",
+    "romanization": "foto"
+  },
+  {
+    "id": "MGL-GRAMMAR-00564",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "хамар / хэл",
+    "traditional": "ᠬᠠᠮᠠᠷ",
+    "romanization": "qamar / kele"
+  },
+  {
+    "id": "MGL-GRAMMAR-00565",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "цас",
+    "traditional": "ᠴᠠᠰᠤ",
+    "romanization": "času"
+  },
+  {
+    "id": "MGL-GRAMMAR-00566",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "чих",
+    "traditional": "ᠴᠢᠬᠢ",
+    "romanization": "čiki"
+  },
+  {
+    "id": "MGL-GRAMMAR-00567",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "шөл",
+    "traditional": "ᠰᠢᠯᠦ",
+    "romanization": "silü"
+  },
+  {
+    "id": "MGL-GRAMMAR-00568",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "борщ",
+    "traditional": "ᠪᠣᠷᠰᠢᠴᠢ",
+    "romanization": "borshch"
+  },
+  {
+    "id": "MGL-GRAMMAR-00569",
+    "category": "Modern Cyrillic Orthography & Phonotactics",
+    "cyrillic": "явъя",
+    "traditional": "ᠶᠠᠪᠤᠶ᠎ᠠ",
+    "romanization": "yabu-ya"
+  },
+  {
+    "id": "MGL-GRAMMAR-01224",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "Үгийн сангийн судлал",
+    "traditional": "ᠦᠭᠡ ᠶᠢᠨ ᠰᠠᠩ ᠤᠨ ᠰᠤᠳᠤᠯᠤᠯ",
+    "romanization": "üge-yin sang-un sudulul"
+  },
+  {
+    "id": "MGL-GRAMMAR-01225",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "Үг бүтээлт",
+    "traditional": "ᠦᠭᠡ ᠪᠦᠲᠦᠭᠡᠯᠲᠡ",
+    "romanization": "üge bütügelte"
+  },
+  {
+    "id": "MGL-GRAMMAR-01226",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "Үгийн сангийн онцгой хэсэг",
+    "traditional": "ᠦᠭᠡ ᠶᠢᠨ ᠰᠠᠩ ᠤᠨ ᠣᠨᠴᠠᠭᠠᠢ ᠬᠡᠰᠡᠭ",
+    "romanization": "üge-yin sang-un ončaɣai keseg"
+  },
+  {
+    "id": "MGL-GRAMMAR-01227",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "эмч",
+    "traditional": "ᠡᠮᠴᠢ",
+    "romanization": "emeči"
+  },
+  {
+    "id": "MGL-GRAMMAR-01228",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "монголч",
+    "traditional": "ᠮᠣᠩᠭᠣᠯᠴᠢ",
+    "romanization": "mongɣolči",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯᠴᠢ"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-01229",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "сэтгүүлч",
+    "traditional": "ᠰᠡᠲᠭᠦᠭᠦᠯᠴᠢ",
+    "romanization": "setgülči"
+  },
+  {
+    "id": "MGL-GRAMMAR-01230",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "жолооч",
+    "traditional": "ᠵᠢᠯᠣᠭᠠᠴᠢ",
+    "romanization": "ǰiloɣači"
+  },
+  {
+    "id": "MGL-GRAMMAR-01231",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "дуучин",
+    "traditional": "ᠳᠠᠭᠤᠴᠢᠨ",
+    "romanization": "daɣučin"
+  },
+  {
+    "id": "MGL-GRAMMAR-01232",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "хөгжимчин",
+    "traditional": "ᠬᠥᠭᠵᠢᠮᠴᠢᠨ",
+    "romanization": "kögjimčin"
+  },
+  {
+    "id": "MGL-GRAMMAR-01233",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "нүүдэлчин",
+    "traditional": "ᠨᠡᠭᠦᠳᠡᠯᠴᠢᠨ",
+    "romanization": "negüdelčin"
+  },
+  {
+    "id": "MGL-GRAMMAR-01234",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "үсчин",
+    "traditional": "ᠦᠰᠦᠴᠢᠨ",
+    "romanization": "üsüčin"
+  },
+  {
+    "id": "MGL-GRAMMAR-01235",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "малчин",
+    "traditional": "ᠮᠠᠯᠴᠢᠨ",
+    "romanization": "malčin"
+  },
+  {
+    "id": "MGL-GRAMMAR-01236",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "анчин",
+    "traditional": "ᠠᠩᠴᠢᠨ",
+    "romanization": "angčin"
+  },
+  {
+    "id": "MGL-GRAMMAR-01237",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "хуульч",
+    "traditional": "ᠬᠠᠤᠯᠢᠴᠢ",
+    "romanization": "qauliči"
+  },
+  {
+    "id": "MGL-GRAMMAR-01238",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "амьтан",
+    "traditional": "ᠠᠮᠢᠲᠠᠨ",
+    "romanization": "amitan"
+  },
+  {
+    "id": "MGL-GRAMMAR-01239",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "буруутан",
+    "traditional": "ᠪᠤᠷᠤᠭᠤᠲᠠᠨ",
+    "romanization": "buruɣutan"
+  },
+  {
+    "id": "MGL-GRAMMAR-01240",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "эрдэмтэн",
+    "traditional": "ᠡᠷᠳᠡᠮᠲᠡᠨ",
+    "romanization": "erdemten"
+  },
+  {
+    "id": "MGL-GRAMMAR-01241",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "холбоотон",
+    "traditional": "ᠬᠣᠯᠪᠣᠭᠠᠲᠠᠨ",
+    "romanization": "qolbuɣatan"
+  },
+  {
+    "id": "MGL-GRAMMAR-01242",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "өвчтөн",
+    "traditional": "ᠡᠪᠡᠳᠴᠢᠲᠡᠨ",
+    "romanization": "ebčiten"
+  },
+  {
+    "id": "MGL-GRAMMAR-01243",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "хөрөнгөтөн",
+    "traditional": "ᠬᠥᠷᠥᠩᠭᠡᠲᠡᠨ",
+    "romanization": "kөрөnggeten"
+  },
+  {
+    "id": "MGL-GRAMMAR-01244",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "чихэвч",
+    "traditional": "ᠴᠢᠬᠡᠪᠴᠢ",
+    "romanization": "čikebči"
+  },
+  {
+    "id": "MGL-GRAMMAR-01245",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "хүзүүвч",
+    "traditional": "ᠬᠦᠵᠦᠭᠡᠪᠴᠢ",
+    "romanization": "küzügebči"
+  },
+  {
+    "id": "MGL-GRAMMAR-01246",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "цээживч",
+    "traditional": "ᠴᠡᠭᠡᠵᠢᠪᠴᠢ",
+    "romanization": "čegebǰibči"
+  },
+  {
+    "id": "MGL-GRAMMAR-01247",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "бугуйвч",
+    "traditional": "ᠪᠤᠭᠤᠶᠢᠪᠴᠢ",
+    "romanization": "buɣuyibči"
+  },
+  {
+    "id": "MGL-GRAMMAR-01248",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "тариалан",
+    "traditional": "ᠲᠠᠷᠢᠶᠠᠯᠠᠩ",
+    "romanization": "tariyalang"
+  },
+  {
+    "id": "MGL-GRAMMAR-01249",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "дугуйлан",
+    "traditional": "ᠳᠤᠭᠤᠶᠢᠯᠠᠩ",
+    "romanization": "duɣuyilang"
+  },
+  {
+    "id": "MGL-GRAMMAR-01250",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "хүрээлэн",
+    "traditional": "ᠬᠦᠷᠢᠶᠡᠯᠡᠩ",
+    "romanization": "küriyeleng"
+  },
+  {
+    "id": "MGL-GRAMMAR-01251",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "төмөрлөг",
+    "traditional": "ᠲᠥᠮᠥᠷᠯᠢᠭ",
+    "romanization": "tömörlig"
+  },
+  {
+    "id": "MGL-GRAMMAR-01252",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "баялаг",
+    "traditional": "ᠪᠠᠶᠠᠯᠢᠭ",
+    "romanization": "bayaliɣ"
+  },
+  {
+    "id": "MGL-GRAMMAR-01253",
+    "category": "Lexicology & Derivational Suffixes",
+    "cyrillic": "санал",
+    "traditional": "ᠰᠠᠨᠠᠯ",
+    "romanization": "sanala"
+  },
+  {
+    "id": "MGL-GRAMMAR-01708",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Хэл зүй",
+    "traditional": "ᠬᠡᠯᠡᠨ ᠦ ᠵᠦᠢ",
+    "romanization": "kelen-ü jüi"
+  },
+  {
+    "id": "MGL-GRAMMAR-01709",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Үгийн аймаг",
+    "traditional": "ᠦᠭᠡ ᠶᠢᠨ ᠠᠶᠢᠮᠠᠭ",
+    "romanization": "üge-yin ayimaɣ"
+  },
+  {
+    "id": "MGL-GRAMMAR-01710",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Бодит үгийн аймаг",
+    "traditional": "ᠪᠣᠳᠠᠲᠤ ᠦᠭᠡ ᠶᠢᠨ ᠠᠶᠢᠮᠠᠭ",
+    "romanization": "bodatu üge-yin ayimaɣ"
+  },
+  {
+    "id": "MGL-GRAMMAR-01711",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Нэр үг",
+    "traditional": "ᠨᠡᠷ᠎ᠡ ᠦᠭᠡ",
+    "romanization": "ner-e üge"
+  },
+  {
+    "id": "MGL-GRAMMAR-01712",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Үйл үг",
+    "traditional": "ᠦᠢᠯᠡ ᠦᠭᠡ",
+    "romanization": "üile üge"
+  },
+  {
+    "id": "MGL-GRAMMAR-01713",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Тэмдэг үг",
+    "traditional": "ᠲᠡᠮᠳᠡᠭ ᠦᠭᠡ",
+    "romanization": "temdeg üge"
+  },
+  {
+    "id": "MGL-GRAMMAR-01714",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Төлөөний үг",
+    "traditional": "ᠲᠥᠯᠥᠭᠡᠨ ᠦ ᠦᠭᠡ",
+    "romanization": "tölögen-ü üge"
+  },
+  {
+    "id": "MGL-GRAMMAR-01715",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Хийсвэр үгийн аймаг",
+    "traditional": "ᠬᠣᠣᠰᠤᠨ ᠦᠭᠡ ᠶᠢᠨ ᠠᠶᠢᠮᠠᠭ",
+    "romanization": "qoɣusun üge-yin ayimaɣ",
+    "variants": [
+      "ᠬᠢᠶᠢᠰᠪᠦᠷᠢ ᠦᠭᠡ ᠶᠢᠨ ᠠᠶᠢᠮᠠᠭ"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-01716",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Дагавар үг",
+    "traditional": "ᠳᠠᠭᠠᠪᠤᠷᠢ ᠦᠭᠡ",
+    "romanization": "daɣaburi üge"
+  },
+  {
+    "id": "MGL-GRAMMAR-01717",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Холбох үг",
+    "traditional": "ᠬᠣᠯᠪᠣᠬᠤ ᠦᠭᠡ",
+    "romanization": "qolbuqu üge"
+  },
+  {
+    "id": "MGL-GRAMMAR-01718",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Сул үг",
+    "traditional": "ᠰᠢᠯᠭᠠᠳᠠᠭ ᠦᠭᠡ",
+    "romanization": "silɣadaɣ üge",
+    "variants": [
+      "ᠰᠤᠯᠠ ᠦᠭᠡ"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-01719",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Аялга үг",
+    "traditional": "ᠠᠶᠠᠯᠭᠤᠲᠤ ᠦᠭᠡ",
+    "romanization": "ayalgutu üge",
+    "variants": [
+      "ᠠᠶᠠᠯᠭᠤ ᠦᠭᠡ"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-01720",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Үг бүтээх дагавар",
+    "traditional": "ᠦᠭᠡ ᠪᠦᠲᠦᠭᠡᠬᠦ ᠳᠠᠭᠠᠪᠤᠷᠢ",
+    "romanization": "üge bütügekü daɣaburi"
+  },
+  {
+    "id": "MGL-GRAMMAR-01721",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Үг хувилгах нөхцөл",
+    "traditional": "ᠦᠭᠡ ᠬᠤᠪᠢᠯᠭᠠᠬᠤ ᠨᠥᠬᠥᠴᠡᠯ",
+    "romanization": "üge qubilɣaqu nököčel"
+  },
+  {
+    "id": "MGL-GRAMMAR-01722",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Бодит үгийн аймаг",
+    "traditional": "ᠪᠣᠳᠠᠲᠤ ᠦᠭᠡ ᠶᠢᠨ ᠠᠶᠢᠮᠠᠭ",
+    "romanization": "bodatu üge-yin ayimaɣ"
+  },
+  {
+    "id": "MGL-GRAMMAR-01723",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Хийсвэр үгийн аймаг",
+    "traditional": "ᠬᠢᠶᠢᠰᠪᠦᠷᠢ ᠦᠭᠡ ᠶᠢᠨ ᠠᠶᠢᠮᠠᠭ",
+    "romanization": "kiyisbüri üge-yin ayimaɣ"
+  },
+  {
+    "id": "MGL-GRAMMAR-01724",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Нэр үг",
+    "traditional": "ᠨᠡᠷ᠎ᠡ ᠦᠭᠡ",
+    "romanization": "ner-e üge"
+  },
+  {
+    "id": "MGL-GRAMMAR-01725",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Үйл үг",
+    "traditional": "ᠦᠢᠯᠡ ᠦᠭᠡ",
+    "romanization": "üile üge"
+  },
+  {
+    "id": "MGL-GRAMMAR-01726",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Тэмдэг нэр",
+    "traditional": "ᠲᠡᠮᠳᠡᠭ ᠨᠡᠷ᠎ᠡ",
+    "romanization": "temdeg ner-e"
+  },
+  {
+    "id": "MGL-GRAMMAR-01727",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Дайвар үг",
+    "traditional": "ᠳᠠᠶᠢᠪᠠᠷ ᠦᠭᠡ",
+    "romanization": "dayibar üge",
+    "variants": [
+      "ᠳᠠᠶᠢᠪᠤᠷ ᠦᠭᠡ"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-01728",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Тооны нэр",
+    "traditional": "ᠲᠣᠭᠠᠨ ᠤ ᠨᠡᠷ᠎ᠡ",
+    "romanization": "toɣan-u ner-e"
+  },
+  {
+    "id": "MGL-GRAMMAR-01729",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Төлөөний үг",
+    "traditional": "ᠲᠥᠯᠥᠭᠡᠨ ᠦ ᠦᠭᠡ",
+    "romanization": "tölögen-ü üge"
+  },
+  {
+    "id": "MGL-GRAMMAR-01730",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Дагавар үг",
+    "traditional": "ᠳᠠᠭᠠᠪᠤᠷᠢ ᠦᠭᠡ",
+    "romanization": "daɣaburi üge"
+  },
+  {
+    "id": "MGL-GRAMMAR-01731",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Холбох үг",
+    "traditional": "ᠬᠣᠯᠪᠣᠬᠤ ᠦᠭᠡ",
+    "romanization": "qolbuqu üge"
+  },
+  {
+    "id": "MGL-GRAMMAR-01732",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Сул үг",
+    "traditional": "ᠰᠤᠯᠠ ᠦᠭᠡ",
+    "romanization": "sula üge"
+  },
+  {
+    "id": "MGL-GRAMMAR-01733",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "Аялга үг",
+    "traditional": "ᠠᠶᠠᠯᠭᠤ ᠦᠭᠡ",
+    "romanization": "ayalɣu üge"
+  },
+  {
+    "id": "MGL-GRAMMAR-01734",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "-нууд² / -ууд²",
+    "traditional": "ᠨᠤᠭᠤᠳ",
+    "romanization": "-nuɣud / -nügüd"
+  },
+  {
+    "id": "MGL-GRAMMAR-01735",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "-чууд² / -чуул²",
+    "traditional": "ᠴᠤᠳ",
+    "romanization": "-čud / -čüd"
+  },
+  {
+    "id": "MGL-GRAMMAR-01736",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "нар²",
+    "traditional": "ᠨᠠᠷ",
+    "romanization": "nar / ner"
+  },
+  {
+    "id": "MGL-GRAMMAR-01737",
+    "category": "Morphology: Nouns, Plurals & Case Declensions",
+    "cyrillic": "-д",
+    "traditional": "ᠳ᠋",
+    "romanization": "-d / -ud / -üd"
+  },
+  {
+    "id": "MGL-GRAMMAR-02673",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Та жаахан явсхийгээрэй.",
+    "traditional": "ᠲᠠ ᠵᠢᠭᠠᠬᠠᠨ ᠶᠠᠪᠤᠰᠬᠢᠭᠡᠷᠡᠢ ᠃",
+    "romanization": "ta ǰiɣaqan yabuskigerei ."
+  },
+  {
+    "id": "MGL-GRAMMAR-02674",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Та дахиад жаахан бодосхий!",
+    "traditional": "ᠲᠠ ᠳᠠᠬᠢᠭᠠᠳ ᠵᠢᠭᠠᠬᠠᠨ ᠪᠣᠳᠤᠰᠬᠢ !",
+    "romanization": "ta dakiɣad ǰiɣaqan boduski !"
+  },
+  {
+    "id": "MGL-GRAMMAR-02675",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Гүйсхийгээрэй, бид хоцорлоо!",
+    "traditional": "ᠭᠦᠶᠢᠰᠬᠢᠭᠡᠷᠡᠢ ᠂ ᠪᠢᠳᠡ ᠬᠣᠴᠣᠷᠯᠤᠭ᠎ᠠ !",
+    "romanization": "güyiskigerei , bide qočorluɣ-a !"
+  },
+  {
+    "id": "MGL-GRAMMAR-02676",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Тэд чиний ажлыг зовосхийж байна лээ.",
+    "traditional": "ᠲᠡᠳᠡ ᠴᠢᠨᠦ ᠠᠵᠢᠯ ᠢ ᠵᠣᠪᠠᠰᠬᠢᠵᠤ ᠪᠠᠶᠢᠨ᠎ᠠ ᠯᠡᠭᠡ ᠃",
+    "romanization": "tede činü aǰil-i ǰobaskiǰu bayin-a lege ."
+  },
+  {
+    "id": "MGL-GRAMMAR-02677",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Багш миний хийсэн юмыг дөнгөж харсхийсэн болсон.",
+    "traditional": "ᠪᠠᠭᠰᠢ ᠮᠢᠨᠦ ᠬᠢᠭᠰᠡᠨ ᠶᠠᠭᠤᠮ᠎ᠠ ᠶᠢ ᠳᠥᠩᠭᠡᠵᠦ ᠬᠠᠷᠠᠰᠬᠢᠭᠰᠡᠨ ᠪᠣᠯᠤᠭᠰᠠᠨ ᠃",
+    "romanization": "baɣsi minü kigsen yaɣum-a-yi dönggeǰü qaraskigsan boluɣsan ."
+  },
+  {
+    "id": "MGL-GRAMMAR-02678",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Би жаахан унтсхийгээд ирнэ.",
+    "traditional": "ᠪᠢ ᠵᠢᠭᠠᠬᠠᠨ ᠤᠨᠲᠠᠰᠬᠢᠭᠡᠳ ᠢᠷᠡᠨ᠎ᠡ ᠃",
+    "romanization": "bi ǰiɣaqan untaskiged iren-e ."
+  },
+  {
+    "id": "MGL-GRAMMAR-02679",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Эгчийн найз залуу нь байсхийгээд л дандаа ирдэг.",
+    "traditional": "ᠡᠭᠴᠢ ᠶᠢᠨ ᠨᠠᠶᠢᠵᠠ ᠵᠠᠯᠠᠭᠤ ᠨᠢ ᠪᠠᠶᠢᠰᠬᠢᠭᠡᠳ ᠯᠡ ᠳᠠᠩᠳᠠᠭᠠ ᠢᠷᠡᠳᠡᠭ ᠃",
+    "romanization": "egči-yin nayiǰa ǰalaɣu ni bayiskiged le dangdaɣa iredeg ."
+  },
+  {
+    "id": "MGL-GRAMMAR-02680",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Тэр дэлгүүрт байсхийгээд л янз бүрийн гутал ирдэг.",
+    "traditional": "ᠲᠡᠷᠡ ᠳᠡᠯᠭᠡᠭᠦᠷ ᠲᠦ ᠪᠠᠶᠢᠰᠬᠢᠭᠡᠳ ᠯᠡ ᠶᠠᠩᠵᠤ ᠪᠦᠷᠢ ᠶᠢᠨ ᠭᠤᠲᠤᠯ ᠢᠷᠡᠳᠡᠭ ᠃",
+    "romanization": "tere delgegür-tü bayiskiged le yangǰu büri-yin ɣutul iredeg ."
+  },
+  {
+    "id": "MGL-GRAMMAR-02681",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Тэр хичээлдээ явчихсан. Ингэсхийгээд ирнэ л дээ.",
+    "traditional": "ᠲᠡᠷᠡ ᠬᠢᠴᠢᠶᠡᠯ ᠳᠡᠭᠡᠨ ᠶᠠᠪᠤᠴᠢᠬᠠᠭᠰᠠᠨ ᠃ ᠢᠩᠭᠢᠰᠬᠢᠭᠡᠳ ᠢᠷᠡᠨ᠎ᠡ ᠯᠡ ᠳᠡᠭᠡ ᠃",
+    "romanization": "tere kičiyel-degen yabučiqaɣsan . inggiskiged iren-e le dege ."
+  },
+  {
+    "id": "MGL-GRAMMAR-02682",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Харин ээ, тэгэсхийж хийж болох болов уу?",
+    "traditional": "ᠬᠠᠷᠢᠨ ᠡ ᠂ ᠲᠡᠭᠡᠰᠬᠢᠵᠦ ᠬᠢᠵᠦ ᠪᠣᠯᠬᠤ ᠪᠣᠯᠪᠠ ᠤᠤ ︖",
+    "romanization": "qarin e , tegeskiǰü kiǰü bolqu bolba uu ?"
+  },
+  {
+    "id": "MGL-GRAMMAR-02683",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Бид тэгэсхийгээд л амьдарч байна даа.",
+    "traditional": "ᠪᠢᠳᠡ ᠲᠡᠭᠡᠰᠬᠢᠭᠡᠳ ᠯᠡ ᠠᠮᠢᠳᠤᠷᠴᠤ ᠪᠠᠶᠢᠨ᠎ᠠ ᠳᠠᠭᠠ ᠃",
+    "romanization": "bide tegeskiged le amidurču bayin-a daɣa ."
+  },
+  {
+    "id": "MGL-GRAMMAR-02684",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Оо, тэд нар ингэсхийгээд хийчихсэн байна шүү дээ.",
+    "traditional": "ᠣᠣ ᠂ ᠲᠡᠳᠡ ᠨᠠᠷ ᠢᠩᠭᠢᠰᠬᠢᠭᠡᠳ ᠬᠢᠴᠢᠬᠡᠭᠰᠡᠨ ᠪᠠᠶᠢᠨ᠎ᠠ ᠰᠢᠦ ᠳᠡᠭᠡ ᠃",
+    "romanization": "oo , tede nar inggiskiged kičikeksen bayin-a siü dege ."
+  },
+  {
+    "id": "MGL-GRAMMAR-02685",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Ингэсхийгээд барьж байгаарай!",
+    "traditional": "ᠢᠩᠭᠢᠰᠬᠢᠭᠡᠳ ᠪᠠᠷᠢᠵᠤ ᠪᠠᠶᠢᠭᠠᠷᠠᠢ !",
+    "romanization": "inggiskiged bariǰu bayiɣarai !"
+  },
+  {
+    "id": "MGL-GRAMMAR-02686",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Та үүнийг харзнаж байгаарай!",
+    "traditional": "ᠲᠠ ᠡᠭᠦᠨ ᠢ ᠬᠠᠷᠠᠵᠠᠨᠠᠵᠤ ᠪᠠᠶᠢᠭᠠᠷᠠᠢ !",
+    "romanization": "ta egün-i qaraǰanaǰu bayiɣarai !"
+  },
+  {
+    "id": "MGL-GRAMMAR-02687",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Та жаахан хүлээзнэж байгаач!",
+    "traditional": "ᠲᠠ ᠵᠢᠭᠠᠬᠠᠨ ᠬᠦᠯᠢᠶᠡᠵᠡᠨᠡᠵᠦ ᠪᠠᠶᠢᠭᠠᠴᠢ !",
+    "romanization": "ta ǰiɣaqan küliyeǰeneǰü bayiɣači !"
+  },
+  {
+    "id": "MGL-GRAMMAR-02688",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Тэр хэдэн минут хүлээзнэсэн.",
+    "traditional": "ᠲᠡᠷᠡ ᠬᠡᠳᠦᠨ ᠮᠢᠨᠦᠲ ᠬᠦᠯᠢᠶᠡᠵᠡᠨᠡᠭᠰᠡᠨ ᠃",
+    "romanization": "tere kedün minut küliyeǰenegsen ."
+  },
+  {
+    "id": "MGL-GRAMMAR-02689",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Би байдлыг харзнахаар шийдэв.",
+    "traditional": "ᠪᠢ ᠪᠠᠶᠢᠳᠠᠯ ᠢ ᠬᠠᠷᠠᠵᠠᠨᠠᠬᠤ ᠪᠠᠷ ᠰᠢᠶᠢᠳᠪᠡ ᠃",
+    "romanization": "bi bayidal-i qaraǰanaqu-bar siyidbe ."
+  },
+  {
+    "id": "MGL-GRAMMAR-02690",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Тэр ажлаа хийчихсэн.",
+    "traditional": "ᠲᠡᠷᠡ ᠠᠵᠢᠯ ᠢᠶᠠᠨ ᠬᠢᠴᠢᠬᠡᠭᠰᠡᠨ ᠃",
+    "romanization": "tere aǰil-iyan kičikeksen ."
+  },
+  {
+    "id": "MGL-GRAMMAR-02691",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Хоолоо түргэн идчих!",
+    "traditional": "ᠬᠣᠭᠣᠯᠠ ᠪᠠᠨ ᠲᠦᠷᠭᠡᠨ ᠢᠳᠡᠴᠢᠬᠡ !",
+    "romanization": "qoɣula-ban türgen idečike !"
+  },
+  {
+    "id": "MGL-GRAMMAR-02692",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Би захиагаа биччихлээ.",
+    "traditional": "ᠪᠢ ᠵᠠᠬᠢᠶ᠎ᠠ ᠪᠠᠨ ᠪᠢᠴᠢᠴᠢᠬᠡᠯᠦᠭᠡ ᠃",
+    "romanization": "bi ǰaqiy-a-ban bičičikelüge ."
+  },
+  {
+    "id": "MGL-GRAMMAR-02693",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Тэр Герман явчихсан.",
+    "traditional": "ᠲᠡᠷᠡ ᠭᠧᠷᠮᠠᠨ ᠶᠠᠪᠤᠴᠢᠬᠠᠭᠰᠠᠨ ᠃",
+    "romanization": "tere german yabučiqaɣsan ."
+  },
+  {
+    "id": "MGL-GRAMMAR-02694",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Тэр маргааш өдийд явчихна.",
+    "traditional": "ᠲᠡᠷᠡ ᠮᠠᠷᠭᠠᠰᠢ ᠥᠳᠡᠶᠢᠳᠦ ᠶᠠᠪᠤᠴᠢᠬᠠᠨ᠎ᠠ ᠃",
+    "romanization": "tere marɣasi ödeyidü yabučiqan-a ."
+  },
+  {
+    "id": "MGL-GRAMMAR-02695",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Би үүнийг хийчихнэ.",
+    "traditional": "ᠪᠢ ᠡᠭᠦᠨ ᠢ ᠬᠢᠴᠢᠬᠡᠨ᠎ᠡ ᠃",
+    "romanization": "bi egün-i kičiken-e ."
+  },
+  {
+    "id": "MGL-GRAMMAR-02696",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Би маргааш орой гэхэд Доржтой ярьчихмаар байна.",
+    "traditional": "ᠪᠢ ᠮᠠᠷᠭᠠᠰᠢ ᠣᠷᠣᠢ ᠭᠡᠬᠦ ᠳᠦ ᠳᠣᠷᠵᠢ ᠲᠠᠢ ᠶᠠᠷᠢᠴᠢᠬᠠᠮᠠᠭᠠᠷ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+    "romanization": "bi marɣasi oroi gekü-dü dorǰi-tai yaričiqamaɣar bayin-a ."
+  },
+  {
+    "id": "MGL-GRAMMAR-02697",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Өнөөдөр чиний төрсөн өдөр гэдгийг би сая л саначихлаа.",
+    "traditional": "ᠥᠨᠥᠳᠥᠷ ᠴᠢᠨᠦ ᠲᠥᠷᠥᠭᠰᠡᠨ ᠡᠳᠦᠷ ᠭᠡᠳᠡᠭ ᠢ ᠪᠢ ᠰᠠᠶ᠎ᠠ ᠯᠠ ᠰᠠᠨᠠᠴᠢᠬᠠᠯᠤᠭ᠎ᠠ ᠃",
+    "romanization": "önödör činü törögsen edür gedeg-i bi say-a la sanačiqaluɣ-a ."
+  },
+  {
+    "id": "MGL-GRAMMAR-02698",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Миний хүү эмийгээ уучихсан.",
+    "traditional": "ᠮᠢᠨᠦ ᠬᠡᠦ ᠡᠮ ᠢᠶᠡᠨ ᠠᠭᠤᠴᠢᠬᠠᠭᠰᠠᠨ ᠃",
+    "romanization": "minü keü em-iyen aɣučiqaɣsan ."
+  },
+  {
+    "id": "MGL-GRAMMAR-02699",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Тэр гэнэт үхчихсэн.",
+    "traditional": "ᠲᠡᠷᠡ ᠭᠡᠨᠡᠲᠡ ᠦᠬᠦᠴᠢᠬᠡᠭᠰᠡᠨ ᠃",
+    "romanization": "tere genete üküčikeksen ."
+  },
+  {
+    "id": "MGL-GRAMMAR-02700",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Цай дэврээд асгарчихлаа!",
+    "traditional": "ᠴᠠᠢ ᠳᠡᠪᠡᠷᠢᠭᠡᠳ ᠠᠰᠬᠠᠷᠠᠴᠢᠬᠠᠯᠤᠭ᠎ᠠ ᠃",
+    "romanization": "čai deberiged asqaračiqaluɣ-a .",
+    "variants": [
+      "ᠴᠠᠢ ᠳᠡᠪᠡᠷᠢᠭᠡᠳ ᠠᠰᠬᠠᠷᠠᠴᠢᠬᠠᠯᠤᠭ᠎ᠠ !"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-02701",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Миний зүрх хүчтэй цохилж байна.",
+    "traditional": "ᠮᠢᠨᠦ ᠵᠢᠷᠦᠬᠡ ᠬᠦᠴᠦᠲᠡᠢ ᠴᠣᠬᠢᠯᠵᠤ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+    "romanization": "minü ǰirüke küčütei čoqilǰu bayin-a ."
+  },
+  {
+    "id": "MGL-GRAMMAR-02702",
+    "category": "Morphology: Verbs, Moods, Participles, Converbs & Tenses",
+    "cyrillic": "Сэрүүн салхи сэвэлзэж байна.",
+    "traditional": "ᠰᠡᠷᠭᠦᠨ ᠰᠠᠯᠬᠢ ᠰᠡᠪᠡᠯᠵᠡᠵᠦ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+    "romanization": "sergün salqi sebelǰeǰü bayin-a ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03412",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "Чулуугаар цонхны шилийг хага цохив.",
+    "traditional": "ᠴᠢᠯᠠᠭᠤᠨ ᠢᠶᠠᠷ ᠴᠣᠩᠬᠣᠨ ᠤ ᠰᠢᠯᠢ ᠶᠢ ᠬᠠᠭᠠ ᠴᠣᠬᠢᠪᠠ ᠃",
+    "romanization": "čilaɣun-iyar čongqon-u sili-yi qaɣa čoqiba ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03413",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "Тэр хаалганы бариулыг хуга татсан.",
+    "traditional": "ᠲᠡᠷᠡ ᠬᠠᠭᠠᠯᠭᠠᠨ ᠤ ᠪᠠᠷᠢᠭᠤᠯ ᠢ ᠬᠤᠭᠠ ᠲᠠᠲᠠᠭᠰᠠᠨ ᠃",
+    "romanization": "tere qaɣalɣan-u bariɣul-i quɣa tataɣsan ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03414",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "Тэр барилдаж зодогныхоо ханцуйг яз татав.",
+    "traditional": "ᠲᠡᠷᠡ ᠪᠠᠷᠢᠯᠳᠤᠵᠤ ᠵᠣᠳᠣᠭ ᠤᠨ ᠢᠶᠠᠨ ᠬᠠᠨᠴᠤᠢ ᠶᠢ ᠶᠠᠵᠠ ᠲᠠᠲᠠᠪᠠ ᠃",
+    "romanization": "tere barilduju jodoɣ-un-iyan qančui-yi yaja tataba ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03415",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "Би түлхүүрээ гээсэн тул гэрийнхээ хаалгыг хэмх татав.",
+    "traditional": "ᠪᠢ ᠲᠦᠯᠬᠢᠭᠦᠷ ᠢᠶᠡᠨ ᠭᠡᠭᠡᠭᠰᠡᠨ ᠲᠤᠯᠠ ᠭᠡᠷ ᠦᠨ ᠢᠶᠡᠨ ᠬᠠᠭᠠᠯᠭ᠎ᠠ ᠶᠢ ᠬᠡᠮᠬᠡ ᠲᠠᠲᠠᠪᠠ ᠃",
+    "romanization": "bi tülkigür-iyen gegegsen tula ger-ün-iyen qaɣalɣ-a-yi kemke tataba ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03416",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "Манай цэрэг дайсны бүслэлтийг дэлбэ цохив.",
+    "traditional": "ᠮᠠᠨᠠᠢ ᠴᠡᠷᠢᠭ ᠳᠠᠶᠢᠰᠤᠨ ᠤ ᠪᠦᠰᠡᠯᠡᠯᠲᠡ ᠶᠢ ᠳᠡᠯᠪᠡ ᠴᠣᠬᠢᠪᠠ ᠃",
+    "romanization": "manai čerig dayisun-u büselelte-yi delbe čoqiba ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03417",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "1939 оны зун Монгол, Зөвлөлтийн хамтарсан хүч Халх голд Японы цэргийг бут цохив.",
+    "traditional": "1939 ᠣᠨ ᠤ ᠵᠤᠨ ᠮᠣᠩᠭᠣᠯ᠂ ᠵᠥᠪᠯᠡᠯᠲᠦ ᠶᠢᠨ ᠬᠠᠮᠲᠤᠷᠠᠭᠰᠠᠨ ᠬᠦᠴᠦ ᠬᠠᠯᠬ᠎ᠠ ᠭᠣᠤᠯ ᠳᠤ ᠶᠠᠫᠣᠨ ᠤ ᠴᠡᠷᠢᠭ ᠢ ᠪᠤᠲᠠ ᠴᠣᠬᠢᠪᠠ ᠃",
+    "romanization": "1939 on-u jun mongɣol, jöbleltü-yin qamturaɣsan küčü qalq-a ɣoul-du yapon-u čerig-i buta čoqiba .",
+    "variants": [
+      "1939 ᠣᠨ ᠤ ᠵᠤᠨ ᠮᠣᠩᠭᠤᠯ᠂ ᠵᠥᠪᠯᠡᠯᠲᠦ ᠶᠢᠨ ᠬᠠᠮᠲᠤᠷᠠᠭᠰᠠᠨ ᠬᠦᠴᠦ ᠬᠠᠯᠬ᠎ᠠ ᠭᠣᠤᠯ ᠳᠤ ᠶᠠᠫᠣᠨ ᠤ ᠴᠡᠷᠢᠭ ᠢ ᠪᠤᠲᠠ ᠴᠣᠬᠢᠪᠠ ᠃",
+      "1939 ᠣᠨ ᠤ ᠵᠤᠨ ᠮᠣᠩᠭᠤᠯ᠂ ᠵᠥᠪᠯᠡᠯᠲᠦ ᠶᠢᠨ ᠬᠠᠮᠲᠠᠷᠠᠭᠰᠠᠨ ᠬᠦᠴᠦ ᠬᠠᠯᠬ᠎ᠠ ᠭᠣᠣᠯ ᠳᠤ ᠶᠠᠫᠣᠨ ᠤ ᠴᠡᠷᠢᠭ ᠢ ᠪᠤᠲᠠ ᠴᠣᠬᠢᠪᠠ ᠃"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-03418",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "хага",
+    "traditional": "ᠬᠠᠭᠠ",
+    "romanization": "qaɣa"
+  },
+  {
+    "id": "MGL-GRAMMAR-03419",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "хуга",
+    "traditional": "ᠬᠤᠭᠠ",
+    "romanization": "quɣa"
+  },
+  {
+    "id": "MGL-GRAMMAR-03420",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "яз",
+    "traditional": "ᠶᠠᠵᠠ",
+    "romanization": "yaja"
+  },
+  {
+    "id": "MGL-GRAMMAR-03421",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "хэмх",
+    "traditional": "ᠬᠡᠮᠬᠡ",
+    "romanization": "kemke"
+  },
+  {
+    "id": "MGL-GRAMMAR-03422",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "дэлбэ",
+    "traditional": "ᠳᠡᠯᠪᠡ",
+    "romanization": "delbe"
+  },
+  {
+    "id": "MGL-GRAMMAR-03423",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "бут",
+    "traditional": "ᠪᠤᠲᠠ",
+    "romanization": "buta"
+  },
+  {
+    "id": "MGL-GRAMMAR-03424",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "Цүнхэн дотор байсан өндөг няц дарагджээ.",
+    "traditional": "ᠴᠦᠩᠬᠡᠨ ᠳᠣᠲᠣᠷ᠎ᠠ ᠪᠠᠶᠢᠭᠰᠠᠨ ᠥᠨᠳᠡᠭᠡ ᠨᠢᠴᠠ ᠳᠠᠷᠤᠭᠳᠠᠵᠠᠢ ᠃",
+    "romanization": "čüngken dotor-a bayiɣsan öndege niča daruɣdajai ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03425",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "Энхтайвны гудамж Улаанбаатар хотын дундуур нэвт гардаг.",
+    "traditional": "ᠡᠩᠬᠡ ᠲᠠᠶᠢᠪᠤᠩ ᠤᠨ ᠭᠤᠳᠠᠮᠵᠢ ᠤᠯᠠᠭᠠᠨᠪᠠᠭᠠᠲᠤᠷ ᠬᠣᠲᠠ ᠶᠢᠨ ᠳᠤᠮᠳᠠᠭᠤᠷ ᠨᠡᠪᠲᠡ ᠭᠠᠷᠳᠠᠭ ᠃",
+    "romanization": "engke tayibung-un ɣudamji ulaɣanbaɣatur qota-yin dumdaɣur nebte ɣardaɣ ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03426",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "Түүний нүдийг мулт цохижээ.",
+    "traditional": "ᠲᠡᠭᠦᠨ ᠦ ᠨᠢᠳᠦ ᠶᠢ ᠮᠤᠯᠲᠤ ᠴᠣᠬᠢᠵᠠᠢ ᠃",
+    "romanization": "tegün-ü nidü-yi multu čoqijai ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03427",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "Хүчтэй салхи ургаа модыг суга татав.",
+    "traditional": "ᠬᦦᠴᠦᠲᠡᠢ ᠰᠠᠯᠬᠢ ᠤᠷᠭᠤᠭ᠎ᠠ ᠮᠣᠳᠣ ᠶᠢ ᠰᠤᠭᠠ ᠲᠠᠲᠠᠪᠠ ᠃",
+    "romanization": "küčütei salki urɣuɣ-a modu-yi suɣa tataba ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03428",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "няц",
+    "traditional": "ᠨᠢᠴᠠ",
+    "romanization": "niča"
+  },
+  {
+    "id": "MGL-GRAMMAR-03429",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "нэвт",
+    "traditional": "ᠨᠡᠪᠲᠡ",
+    "romanization": "nebte"
+  },
+  {
+    "id": "MGL-GRAMMAR-03430",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "мулт",
+    "traditional": "ᠮᠤᠯᠲᠤ",
+    "romanization": "multu"
+  },
+  {
+    "id": "MGL-GRAMMAR-03431",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "суга",
+    "traditional": "ᠰᠤᠭᠠ",
+    "romanization": "suɣa"
+  },
+  {
+    "id": "MGL-GRAMMAR-03432",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "Одоо зүүн гар тийшээ эргэ.",
+    "traditional": "ᠣᠳᠣ ᠵᠡᠭᠦᠨ ᠭᠠᠷ ᠲᠡᠶᠢᠰᠢ ᠪᠡᠨ ᠡᠷᠭᠢ ᠃",
+    "romanization": "odo jegün ɣar teyisi-ben ergi ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03433",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "Өнөөдөр би өдөржин ийш тийш явсан.",
+    "traditional": "ᠥᠨᠥᠳᠦᠷ ᠪᠢ ᠡᠳᠦᠷᠵᠢᠨ ᠢᠶᠢᠰᠢ ᠲᠡᠶᠢᠰᠢ ᠶᠠᠪᠤᠪᠠ ᠃",
+    "romanization": "önödür bi edürjin iyisi teyisi yabuba .",
+    "variants": [
+      "ᠥᠨᠦᠳᠦᠷ ᠪᠢ ᠡᠳᠦᠷᠵᠢᠨ ᠢᠶᠢᠰᠢ ᠲᠡᠶᠢᠰᠢ ᠶᠠᠪᠤᠪᠠ ᠃"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-03434",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "Би таныг ийшээ тийшээ олон явуулсанд өршөөгээрэй.",
+    "traditional": "ᠪᠢ ᠲᠠᠨ ᠢ ᠢᠶᠢᠰᠢ ᠪᠡᠨ ᠲᠡᠶᠢᠰᠢ ᠪᠡᠨ ᠣᠯᠠᠨ ᠶᠠᠪᠤᠭᠤᠯᠤᠭᠰᠠᠨ ᠳᠤ ᠥᠷᠢᠰᠢᠶᠡᠭᠡᠷᠡᠢ ᠃",
+    "romanization": "bi tan-i iyisi-ben teyisi-ben olan yabuɣulɣsan-du örisiyegerei ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03435",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "ийшээ",
+    "traditional": "ᠢᠶᠢᠰᠢ ᠪᠡᠨ",
+    "romanization": "iyisi-ben"
+  },
+  {
+    "id": "MGL-GRAMMAR-03436",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "тийшээ",
+    "traditional": "ᠲᠡᠶᠢᠰᠢ ᠪᠡᠨ",
+    "romanization": "teyisi-ben"
+  },
+  {
+    "id": "MGL-GRAMMAR-03437",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "наашаа",
+    "traditional": "ᠨᠠᠭᠠᠰᠢ ᠪᠠᠨ",
+    "romanization": "naɣasi-ban"
+  },
+  {
+    "id": "MGL-GRAMMAR-03438",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "цаашаа",
+    "traditional": "ᠴᠠᠭᠠᠰᠢ ᠪᠠᠨ",
+    "romanization": "čaɣasi-ban"
+  },
+  {
+    "id": "MGL-GRAMMAR-03439",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "дээшээ",
+    "traditional": "ᠳᠡᠭᠡᠭᠰᠢ ᠪᠡᠨ",
+    "romanization": "degegsi-ben"
+  },
+  {
+    "id": "MGL-GRAMMAR-03440",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "доошоо",
+    "traditional": "ᠳᠣᠭᠣᠭᠰᠢ ᠪᠠᠨ",
+    "romanization": "doɣoɣsi-ban"
+  },
+  {
+    "id": "MGL-GRAMMAR-03441",
+    "category": "Morphology: Numerals & Quantifiers",
+    "cyrillic": "гадагшаа",
+    "traditional": "ᠭᠠᠳᠠᠭᠰᠢ ᠪᠠᠨ",
+    "romanization": "ɣadaɣsi-ban"
+  },
+  {
+    "id": "MGL-GRAMMAR-03701",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "Өчигдрийн ирсэн оюутны арваадад нь дахин ажил өгөв.",
+    "traditional": "ᠥᠴᠦᠭᠡᠳᠦᠷ ᠦᠨ ᠢᠷᠡᠭᠰᠡᠨ ᠣᠶᠤᠲᠠᠨ ᠤ ᠠᠷᠪᠠᠭᠠᠳ ᠤᠳ ᠨᠢ ᠳᠠᠬᠢᠨ ᠠᠵᠢᠯ ᠥᠭᠪᠡ ᠃",
+    "romanization": "öčögedür-ün iregsen oyutan-u arbaɣad-ud ni dakin ajil ögbe ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03702",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "Нэгдлийн дарга оюутны арваадыг нь дуудав.",
+    "traditional": "ᠨᠢᠭᠡᠳᠦᠯ ᠦᠨ ᠳᠠᠷᠤᠭ᠎ᠠ ᠣᠶᠤᠲᠠᠨ ᠤ ᠠᠷᠪᠠᠭᠠᠳ ᠢ ᠨᠢ ᠳᠠᠭᠤᠳᠠᠪᠠ ᠃",
+    "romanization": "nigedül-ün daruɣ-a oyutan-u arbaɣad-i ni daɣudaba ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03703",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "Өчигдрийн ирсэн оюутны арваадаас нь энэ тухай асуусан.",
+    "traditional": "ᠥᠴᠦᠭᠡᠳᠦᠷ ᠦᠨ ᠢᠷᠡᠭᠰᠡᠨ ᠣᠶᠤᠲᠠᠨ ᠤ ᠠᠷᠪᠠᠭᠠᠳ ᠠᠴᠠ ᠨᠢ ᠡᠨᠡ ᠲᠤᠬᠠᠢ ᠠᠰᠠᠭᠤᠭᠰᠠᠨ ᠃",
+    "romanization": "öčögedür-ün iregsen oyutan-u arbaɣad-ača ni ene tuqai asaɣuɣsan ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03704",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "Өчигдрийн ирсэн оюутны арваадаар нь төмс, байцаа хураалгана.",
+    "traditional": "ᠥᠴᠦᠭᠡᠳᠦᠷ ᠦᠨ ᠢᠷᠡᠭᠰᠡᠨ ᠣᠶᠤᠲᠠᠨ ᠤ ᠠᠷᠪᠠᠭᠠᠳ ᠢᠶᠠᠷ ᠨᠢ ᠲᠥᠮᠥᠰᠦ᠂ ᠪᠠᠶᠢᠴᠠᠢ ᠬᠤᠷᠢᠶᠠᠯᠭᠠᠨ᠎ᠠ ᠃",
+    "romanization": "öčögedür-ün iregsen oyutan-u arbaɣad-iyar ni tömösü, bayičai quriya-lɣan-a ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03705",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "Бид өнөөдөр оюутны арваадтай нь хамт ажил хийсэн.",
+    "traditional": "ᠪᠢᠳᠠ ᠥᠨᠥᠳᠦᠷ ᠣᠶᠤᠲᠠᠨ ᠤ ᠠᠷᠪᠠᠭᠠᠳ ᠲᠠᠢ ᠨᠢ ᠬᠠᠮᠲᠤ ᠠᠵᠢᠯ ᠬᠢᠭᠰᠡᠨ ᠃",
+    "romanization": "bida önödür oyutan-u arbaɣad-tai ni qamtu ajil kigsen .",
+    "variants": [
+      "ᠪᠢᠳᠠ ᠥᠨᠦᠳᠦᠷ ᠣᠶᠤᠲᠠᠨ ᠤ ᠠᠷᠪᠠᠭᠠᠳ ᠲᠠᠢ ᠨᠢ ᠬᠠᠮᠲᠤ ᠠᠵᠢᠯ ᠬᠢᠭᠰᠡᠨ ᠃"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-03706",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "гуравны нэг",
+    "traditional": "ᠭᠤᠷᠪᠠᠨ ᠤ ᠨᠢᠭᠡ",
+    "romanization": "ɣurban-u nige"
+  },
+  {
+    "id": "MGL-GRAMMAR-03707",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "гуравны хоёр",
+    "traditional": "ᠭᠤᠷᠪᠠᠨ ᠤ ᠬᠣᠶᠠᠷ",
+    "romanization": "ɣurban-u qoyar"
+  },
+  {
+    "id": "MGL-GRAMMAR-03708",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "дөрөвний гурав",
+    "traditional": "ᠳᠥᠷᠪᠡᠨ ᠦ ᠭᠤᠷᠪᠠ",
+    "romanization": "dörben-ü ɣurba"
+  },
+  {
+    "id": "MGL-GRAMMAR-03709",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "аравны нэг",
+    "traditional": "ᠠᠷᠪᠠᠨ ᠤ ᠨᠢᠭᠡ",
+    "romanization": "arban-u nige"
+  },
+  {
+    "id": "MGL-GRAMMAR-03710",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "Би танайд хоёр дахин (удаа) ирсэн.",
+    "traditional": "ᠪᠢ ᠲᠠᠨᠠᠶᠢᠳᠤ ᠬᠣᠶᠠᠷ ᠳᠠᠬᠢᠨ (ᠤᠳᠠᠭ᠎ᠠ) ᠢᠷᠡᠭᠰᠡᠨ ᠃",
+    "romanization": "bi tanayidu qoyar dakin (udaɣ-a) iregsen ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03711",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "Манай хүү энэ өвөл гурван удаа ханиад хүрсэн.",
+    "traditional": "ᠮᠠᠨᠠᠢ ᠬᠡᠦ ᠡᠨᠡ ᠥᠪᠦᠯ ᠭᠤᠷᠪᠠᠨ ᠤᠳᠠᠭ᠎ᠠ ᠬᠠᠨᠢᠶᠠᠳᠤ ᠬᦦᠷᠪᠡ ᠃",
+    "romanization": "manai keü ene öbül ɣurban udaɣ-a qaniyadü kürbe ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03712",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "Та энэ эмийг өдөрт гурван удаа уугаарай.",
+    "traditional": "ᠲᠠ ᠡᠨᠡ ᠡᠮ ᠢ ᠡᠳᠦᠷ ᠲᠦ ᠭᠤᠷᠪᠠᠨ ᠤᠳᠠᠭ᠎ᠠ ᠠᠭᠤᠭᠠᠷᠠᠢ ᠃",
+    "romanization": "ta ene em-i edür-tü ɣurban udaɣ-a uɣuɣarai ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03713",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "Тэр шалгалтанд гурав дахин унасан.",
+    "traditional": "ᠲᠡᠷᠡ ᠰᠢᠯᠭᠠᠯᠲᠠᠨ ᠳᠤ ᠭᠤᠷᠪᠠ ᠳᠠᠬᠢᠨ ᠤᠨᠠᠭᠰᠠᠨ ᠃",
+    "romanization": "tere silɣaltan-du ɣurba dakin unaɣsan ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03714",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "Тэр шалгалтанд гурван удаа унасан.",
+    "traditional": "ᠲᠡᠷᠡ ᠰᠢᠯᠭᠠᠯᠲᠠᠨ ᠳᠤ ᠭᠤᠷᠪᠠᠨ ᠤᠳᠠᠭ᠎ᠠ ᠤᠨᠠᠭᠰᠠᠨ ᠃",
+    "romanization": "tere silɣaltan-du ɣurban udaɣ-a unaɣsan ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03715",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "ганцхан",
+    "traditional": "ᠭᠠᠩᠴᠠᠬᠠᠨ",
+    "romanization": "ɣančaqan"
+  },
+  {
+    "id": "MGL-GRAMMAR-03716",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "хоёрхон",
+    "traditional": "ᠬᠣᠶᠠᠷᠬᠠᠨ",
+    "romanization": "qoyarqan"
+  },
+  {
+    "id": "MGL-GRAMMAR-03717",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "гуравхан",
+    "traditional": "ᠭᠤᠷᠪᠠᠬᠠᠨ",
+    "romanization": "ɣurbaqan"
+  },
+  {
+    "id": "MGL-GRAMMAR-03718",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "дөрөвхөн",
+    "traditional": "ᠳᠥᠷᠪᠡᠬᠡᠨ",
+    "romanization": "dörbeken"
+  },
+  {
+    "id": "MGL-GRAMMAR-03719",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "тавхан",
+    "traditional": "ᠲᠠᠪᠤᠬᠠᠨ",
+    "romanization": "tabuqan"
+  },
+  {
+    "id": "MGL-GRAMMAR-03720",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "зургаахан",
+    "traditional": "ᠵᠢᠷᠭᠤᠭᠠᠬᠠᠨ",
+    "romanization": "jirɣuɣaqan"
+  },
+  {
+    "id": "MGL-GRAMMAR-03721",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "долоохон",
+    "traditional": "ᠳᠣᠯᠣᠭᠠᠬᠠᠨ",
+    "romanization": "doluɣaqan",
+    "variants": [
+      "ᠳᠣᠯᠤᠭᠠᠬᠠᠨ"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-03722",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "наймхан",
+    "traditional": "ᠨᠠᠶᠢᠮᠠᠬᠠᠨ",
+    "romanization": "nayimaqan"
+  },
+  {
+    "id": "MGL-GRAMMAR-03723",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "есхөн",
+    "traditional": "ᠶᠢᠰᠦᠬᠡᠨ",
+    "romanization": "yisüken"
+  },
+  {
+    "id": "MGL-GRAMMAR-03724",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "аравхан",
+    "traditional": "ᠠᠷᠪᠠᠬᠠᠨ",
+    "romanization": "arbaqan"
+  },
+  {
+    "id": "MGL-GRAMMAR-03725",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "Надад хоёрхон ах бий.",
+    "traditional": "ᠨᠠᠳᠤᠷ ᠬᠣᠶᠠᠷᠬᠠᠨ ᠠᠬ᠎ᠠ ᠪᠤᠢ ᠃",
+    "romanization": "nadur qoyarqan aqa bui ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03726",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "Тэр өнөөдөр тавхан цаг ажиллав.",
+    "traditional": "ᠲᠡᠷᠡ ᠥᠨᠥᠳᠦᠷ ᠲᠠᠪᠤᠬᠠᠨ ᠴᠠᠭ ᠠᠵᠢᠯᠯᠠᠪᠠ ᠃",
+    "romanization": "tere önödür tabuqan čaɣ ajillaba .",
+    "variants": [
+      "ᠲᠡᠷᠡ ᠥᠨᠦᠳᠦᠷ ᠲᠠᠪᠤᠬᠠᠨ ᠴᠠᠭ ᠠᠵᠢᠯᠯᠠᠪᠠ ᠃"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-03727",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "Танхимд аравхан хүн иржээ.",
+    "traditional": "ᠲᠠᠩᠬᠢᠮ ᠳᠤ ᠠᠷᠪᠠᠬᠠᠨ ᠬᠦᠮᠦᠨ ᠢᠷᠡᠵᠡᠢ ᠃",
+    "romanization": "tangkim-du arbaqan kümün irejei ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03728",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "Болд ганцхан оноогоор Баатараас дутуу байв.",
+    "traditional": "ᠪᠣᠯᠣᠳ ᠭᠠᠩᠴᠠᠬᠠᠨ ᠣᠨᠣᠭ᠎ᠠ ᠪᠠᠷ ᠪᠠᠭᠠᠲᠤᠷ ᠠᠴᠠ ᠳᠠᠲᠠᠭᠤ ᠪᠠᠶᠢᠪᠠ ᠃",
+    "romanization": "bolod ɣančaqan onoɣ-a-bar baɣatur-ača dutaɣu bayiba ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03729",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "Миний хүү, ээж нь хоёрхон цагийн дараа ирнэ.",
+    "traditional": "ᠮᠢᠨᠦ ᠬᠡᠦ᠂ ᠡᠵᠢ ᠨᠢ ᠬᠣᠶᠠᠷᠬᠠᠨ ᠴᠠᠭ ᠤᠨ ᠳᠠᠷᠠᠭ᠎ᠠ ᠢᠷᠡᠨ᠎ᠡ ᠃",
+    "romanization": "minü keü, eji ni qoyarqan čaɣ-un daraɣ-a irene ."
+  },
+  {
+    "id": "MGL-GRAMMAR-03730",
+    "category": "Morphology: Pronouns & Deixis",
+    "cyrillic": "Ах аа, та надад жижигхэнийг өгөөч дээ.",
+    "traditional": "ᠠᠬ᠎ᠠ ᠠ᠋᠂ ᠲᠠ ᠨᠠᠳᠤᠷ ᠵᠢᠵᠢᠭᠬᠡᠨ ᠢ ᠨᠢ ᠥᠭᠡᠭᠡᠴᠢ ᠳᠡᠭᠡ ᠃",
+    "romanization": "aqa a, ta nadur jijigken-i ni ögegeči dege ."
+  },
+  {
+    "id": "MGL-GRAMMAR-04342",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Бид Монголд ирээд 5 жил гаруй болж байна.",
+    "traditional": "ᠪᠢᠳᠡ ᠮᠣᠩᠭᠣᠯ ᠳᠤ ᠢᠷᠡᠭᠡᠳ 5 ᠵᠢᠯ ᠭᠠᠷᠤᠢ ᠪᠣᠯᠵᠤ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+    "romanization": "bide mongɣol-du ireged 5 jil ɣarui bolju bayin-a .",
+    "variants": [
+      "ᠪᠢᠳᠡ ᠮᠣᠩᠭᠤᠯ ᠳᠤ ᠢᠷᠡᠭᠡᠳ 5 ᠵᠢᠯ ᠭᠠᠷᠤᠢ ᠪᠣᠯᠵᠤ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-04343",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Энэ гол 40 метр гаруй гүнзгий.",
+    "traditional": "ᠡᠨᠡ ᠭᠣᠣᠯ 40 ᠮᠧᠲ᠋ᠷ ᠭᠠᠷᠤᠢ ᠭᠦᠨᠵᠡᠭᠡᠢ ᠃",
+    "romanization": "ene ɣool 40 metr ɣarui günjegei ."
+  },
+  {
+    "id": "MGL-GRAMMAR-04344",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Цэрэн гуай одоо 60 шахам настай, тэтгэвэртээ суудаг.",
+    "traditional": "ᠴᠡᠷᠢᠩ ᠭᠤᠤᠢ ᠣᠳᠣ 60 ᠰᠢᠬᠠᠮ ᠨᠠᠰᠤᠲᠠᠢ᠂ ᠲᠡᠲᠭᠡᠪᠦᠷᠢ ᠳᠡᠭᠡᠨ ᠰᠠᠭᠤᠳᠠᠭ ᠃",
+    "romanization": "chering ɣuui odo 60 siqam nasutai, tetgebüri-degen saɣudaɣ ."
+  },
+  {
+    "id": "MGL-GRAMMAR-04345",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Хөргөгчинд 2 литр шахам сүү байх ёстой.",
+    "traditional": "ᠬᠥᠷᠭᠡᠭᠴᠢᠨ ᠳᠦ 2 ᠯᠢᠲ᠋ᠷ ᠰᠢᠬᠠᠮ ᠰᠦᠨ ᠪᠠᠶᠢᠬᠤ ᠶᠣᠰᠣᠲᠠᠢ ᠃",
+    "romanization": "körgegchin-dü 2 litr siqam sün bayiqu yosotai ."
+  },
+  {
+    "id": "MGL-GRAMMAR-04346",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Бид Монголд 3 жил орчим амьдарна.",
+    "traditional": "ᠪᠢᠳᠡ ᠮᠣᠩᠭᠣᠯ ᠳᠤ 3 ᠵᠢᠯ ᠣᠷᠴᠢᠮ ᠠᠮᠢᠳᠤᠷᠨ᠎ᠠ ᠃",
+    "romanization": "bide mongɣol-du 3 jil orchim amidurn-a .",
+    "variants": [
+      "ᠪᠢᠳᠡ ᠮᠣᠩᠭᠤᠯ ᠳᠤ 3 ᠵᠢᠯ ᠣᠷᠴᠢᠮ ᠠᠮᠢᠳᠤᠷᠨ᠎ᠠ ᠃"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-04347",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Би дэлгүүрээс таван кило орчим алим авсан.",
+    "traditional": "ᠪᠢ ᠳᠡᠯᠭᠡᠭᠦᠷ ᠡᠴᠡ ᠲᠠᠪᠤᠨ ᠺᠢᠯᠣ ᠣᠷᠴᠢᠮ ᠠᠯᠢᠮ᠎ᠠ ᠠᠪᠤᠭᠰᠠᠨ ᠃",
+    "romanization": "bi delgegür-eche tabun kilo orchim alim-a abuɣsan ."
+  },
+  {
+    "id": "MGL-GRAMMAR-04348",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Онгоц 3 цаг гэхэд ирэх бололтой.",
+    "traditional": "ᠣᠩᠭᠣᠴᠠ 3 ᠴᠠᠭ ᠭᠡᠬᠦ ᠳᠦ ᠢᠷᠡᠬᠦ ᠪᠣᠯᠣᠯᠲᠠᠢ ᠃",
+    "romanization": "ongɣocha 3 chaɣ gekü-dü irekü bololtai ."
+  },
+  {
+    "id": "MGL-GRAMMAR-04349",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Энэ оны эцэс гэхэд энэ ажил дуусах байх.",
+    "traditional": "ᠡᠨᠡ ᠣᠨ ᠤ ᠡᠴᠦᠰ ᠭᠡᠬᠦ ᠳᠦ ᠡᠨᠡ ᠠᠵᠢᠯ ᠳᠠᠭᠤᠰᠬᠤ ᠪᠠᠶᠢᠬᠤ ᠃",
+    "romanization": "ene on-u echüs gekü-dü ene ajil daɣusqu bayiqu ."
+  },
+  {
+    "id": "MGL-GRAMMAR-04350",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Ирэх хавар гэхэд миний монгол хэл овоо болно гэж найдаж байна.",
+    "traditional": "ᠢᠷᠡᠬᠦ ᠬᠠᠪᠤᠷ ᠭᠡᠬᠦ ᠳᠦ ᠮᠢᠨᠦ ᠮᠣᠩᠭᠣᠯ ᠬᠡᠯᠡ ᠣᠪᠣᠭᠣ ᠪᠣᠯᠣᠨ᠎ᠠ ᠭᠡᠵᠦ ᠨᠠᠶᠢᠳᠠᠵᠤ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+    "romanization": "irekü qabur gekü-dü minü mongɣol kele oboɣo bolon-a gejü nayidaju bayin-a .",
+    "variants": [
+      "ᠢᠷᠡᠬᠦ ᠬᠠᠪᠤᠷ ᠭᠡᠬᠦ ᠳᠦ ᠮᠢᠨᠦ ᠮᠣᠩᠭᠤᠯ ᠬᠡᠯᠡ ᠣᠪᠣᠭᠣ ᠪᠣᠯᠣᠨ᠎ᠠ ᠭᠡᠵᠦ ᠨᠠᠶᠢᠳᠠᠵᠤ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+      "ᠢᠷᠡᠬᠦ ᠬᠠᠪᠤᠷ ᠭᠡᠬᠦ ᠳᠦ ᠮᠢᠨᠦ ᠮᠣᠩᠭᠣᠯ ᠬᠡᠯᠡ ᠣᠪᠣᠭᠣ ᠪᠣᠯᠣᠨ᠎ᠠ ᠭᠡᠵᠦ ᠨᠠᠢᠳᠠᠵᠤ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+      "ᠢᠷᠡᠬᠦ ᠬᠠᠪᠤᠷ ᠭᠡᠬᠦ ᠳᠦ ᠮᠢᠨᠦ ᠮᠣᠩᠭᠤᠯ ᠬᠡᠯᠡ ᠣᠪᠣᠭᠣ ᠪᠣᠯᠣᠨ᠎ᠠ ᠭᠡᠵᠦ ᠨᠠᠢᠳᠠᠵᠤ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-04351",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Нөгөө ном чинь ширээн дээр байна.",
+    "traditional": "ᠨᠥᠭᠥᠭᠡ ᠨᠣᠮ ᠴᠢᠨᠢ ᠰᠢᠷᠡᠭᠡᠨ ᠳᠡᠭᠡᠷ᠎ᠡ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+    "romanization": "nögöge nom chini shiregen deger-e bayin-a ."
+  },
+  {
+    "id": "MGL-GRAMMAR-04352",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Сэрүүлэгтэй цагийг телевиз дээр тавьжээ.",
+    "traditional": "ᠰᠡᠷᠭᠦᠭᠦᠯᠭᠡ ᠲᠡᠢ ᠴᠠᠭ ᠢ ᠲᠧᠯᠧᠸᠢᠽ ᠳᠡᠭᠡᠷ᠎ᠡ ᠲᠠᠪᠢᠵᠡᠢ ᠃",
+    "romanization": "sergüülge-tei chaɣ-i telewij deger-e tabijei ."
+  },
+  {
+    "id": "MGL-GRAMMAR-04353",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Чиний дэрэн доор сая юу хийсэн бэ?",
+    "traditional": "ᠴᠢᠨᠦ ᠳᠡᠷᠡᠨ ᠳᠣᠤᠷ᠎ᠠ ᠰᠠᠶᠠ ᠶᠠᠭᠤ ᠬᠢᠭᠰᠡᠨ ᠪᠤᠢ?",
+    "romanization": "chinü deren doɣur-a saya yaɣu kigsen bui ?"
+  },
+  {
+    "id": "MGL-GRAMMAR-04354",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Миний түлхүүр тавиур дээр, номон дор бий.",
+    "traditional": "ᠮᠢᠨᠦ ᠲᠦᠯᠬᠢᠭᠦᠷ ᠲᠠᠪᠢᠭᠤᠷ ᠳᠡᠭᠡᠷ᠎ᠡ᠂ ᠨᠣᠮᠣᠨ ᠳᠣᠷ᠎ᠠ ᠪᠤᠢ ᠃",
+    "romanization": "minü tülkigür tabiɣur deger-e, nomon dor-a bui ."
+  },
+  {
+    "id": "MGL-GRAMMAR-04355",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Тэр намар хүртэл энд байна.",
+    "traditional": "ᠲᠡᠷᠡ ᠨᠠᠮᠤᠷ ᠬᦦᠷᠲᠡᠯ᠎ᠡ ᠡᠨᠳᠡ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+    "romanization": "tere namur kürtel-e ende bayin-a ."
+  },
+  {
+    "id": "MGL-GRAMMAR-04356",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Улаанбаатараас Дархан хүртэл галт тэргээр явж болно.",
+    "traditional": "ᠤᠯᠠᠭᠠᠨᠪᠠᠭᠠᠲᠤᠷ ᠠᠴᠠ ᠳᠠᠷᠬᠠᠨ ᠬᠦᠷᠲᠡᠯ᠎ᠡ ᠭᠠᠯᠲᠤ ᠲᠡᠷᠭᠡ ᠪᠡᠷ ᠶᠠᠪᠤᠵᠤ ᠪᠣᠯᠣᠨ᠎ᠠ ᠃",
+    "romanization": "ulaɣanbaɣatur-acha darqan kürtel-e galtu terge-ber yabuju bolon-a ."
+  },
+  {
+    "id": "MGL-GRAMMAR-04357",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Би жил бүр / болгон амралтын газар явж амардаг.",
+    "traditional": "ᠪᠢ ᠵᠢᠯ ᠪᠦᠷᠢ / ᠪᠣᠯᠭᠠᠨ ᠠᠮᠠᠷᠠᠯᠲᠠ ᠶᠢᠨ ᠭᠠᠵᠠᠷ ᠶᠠᠪᠤᠵᠤ ᠠᠮᠠᠷᠳᠠᠭ ᠃",
+    "romanization": "bi jil büri / bolɣan amaralta-yin ɣajar yabuju amardaɣ ."
+  },
+  {
+    "id": "MGL-GRAMMAR-04358",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Хүн бүр / болгон англи хэлийг сайн сурах хэрэгтэй.",
+    "traditional": "ᠬᠦᠮᠦᠨ ᠪᠦᠷᠢ / ᠪᠣᠯᠭᠠᠨ ᠠᠩᠭᠯᠢ ᠬᠡᠯᠡ ᠶᠢ ᠰᠠᠶᠢᠨ ᠰᠤᠷᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠢ ᠃",
+    "romanization": "kümün büri / bolɣan anggli kele-yi sayin surqu keregtei ."
+  },
+  {
+    "id": "MGL-GRAMMAR-04359",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Би хүүхэд бүрдээ / болгондоо нэг нэг цүнх авсан.",
+    "traditional": "ᠪᠢ ᠬᠡᠦᠬᠡᠳ ᠪᠦᠷᠢ ᠳᠡᠭᠡᠨ / ᠪᠣᠯᠭᠠᠨ ᠳᠠᠭᠠᠨ ᠨᠢᠭᠡ ᠨᠢᠭᠡ ᠴᠦᠩᠬᠡ ᠠᠪᠤᠭᠰᠠᠨ ᠃",
+    "romanization": "bi keüked büri-degen / bolɣan-daɣan nige nige chüngke abuɣsan ."
+  },
+  {
+    "id": "MGL-GRAMMAR-04360",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Миний монгол хэл жил тутам улам сайн болсоор байна.",
+    "traditional": "ᠮᠢᠨᠦ ᠮᠣᠩᠭᠣᠯ ᠬᠡᠯᠡ ᠵᠢᠯ ᠲᠤᠲᠤᠮ ᠤᠯᠠᠮ ᠰᠠᠶᠢᠨ ᠪᠣᠯᠤᠭᠰᠠᠭᠠᠷ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+    "romanization": "minü mongɣol kele jil tutum ulam sayin boluɣsaɣar bayin-a .",
+    "variants": [
+      "ᠮᠢᠨᠦ ᠮᠣᠩᠭᠤᠯ ᠬᠡᠯᠡ ᠵᠢᠯ ᠲᠤᠲᠤᠮ ᠤᠯᠠᠮ ᠰᠠᠶᠢᠨ ᠪᠣᠯᠤᠭᠰᠠᠭᠠᠷ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-04361",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Монгол хэлээ сайжруулахын тулд өдөр тутам хичээллэж байна.",
+    "traditional": "ᠮᠣᠩᠭᠣᠯ ᠬᠡᠯᠡ ᠪᠡᠨ ᠰᠠᠶᠢᠵᠢᠷᠠᠭᠤᠯᠬᠤ ᠶᠢᠨ ᠲᠤᠯᠠᠳᠠ ᠡᠳᠦᠷ ᠲᠤᠲᠤᠮ ᠬᠢᠴᠢᠶᠡᠯᠯᠡᠵᠦ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+    "romanization": "mongɣol kele-ben sayijiraɣulqu-yin tulada edür tutum kichiyellejü bayin-a .",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ ᠬᠡᠯᠡ ᠪᠡᠨ ᠰᠠᠶᠢᠵᠢᠷᠠᠭᠤᠯᠬᠤ ᠶᠢᠨ ᠲᠤᠯᠠᠳᠠ ᠡᠳᠦᠷ ᠲᠤᠲᠤᠮ ᠬᠢᠴᠢᠶᠡᠯᠯᠡᠵᠦ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-04362",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Бүх юм бидний төлөвлөгөө ёсоор болсон.",
+    "traditional": "ᠪᠦᠬᠦ ᠶᠠᠭᠤᠮ᠎ᠠ ᠪᠢᠳᠡᠨ ᠦ ᠲᠥᠯᠥᠪᠯᠡᠭᠡ ᠶᠢᠨ ᠶᠣᠰᠣᠭᠠᠷ ᠪᠣᠯᠤᠭᠰᠠᠨ ᠃",
+    "romanization": "bükü yaɣum-a biden-ü tölöblege-yin yosoɣar boluɣsan ."
+  },
+  {
+    "id": "MGL-GRAMMAR-04363",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Тэр шүүгчийн тогтоол ёсоор бүх мөнгөө авсан.",
+    "traditional": "ᠲᠡᠷᠡ ᠰᠢᠭᠦᠭᠴᠢ ᠶᠢᠨ ᠲᠣᠭᠲᠠᠭᠠᠯ ᠤᠨ ᠶᠣᠰᠣᠭᠠᠷ ᠪᠦᠬᠦ ᠮᠥᠩᠭᠥ ᠪᠡᠨ ᠠᠪᠤᠭᠰᠠᠨ ᠃",
+    "romanization": "tere sigügchi-yin toɣtaɣal-un yosoɣar bükü mönggö-ben abuɣsan ."
+  },
+  {
+    "id": "MGL-GRAMMAR-04364",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Хоёр хүн эвтэй бол төмөр хэрэм мэт бат.",
+    "traditional": "ᠬᠣᠶᠠᠷ ᠬᠦᠮᠦᠨ ᠡᠪᠲᠡᠢ ᠪᠣᠯ ᠲᠡᠮᠦᠷ ᠬᠡᠷᠡᠮ ᠮᠡᠲᠦ ᠪᠠᠲᠤ ᠃",
+    "romanization": "qoyar kümün ebtei bol temür kerem metü batu ."
+  },
+  {
+    "id": "MGL-GRAMMAR-04365",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Хорин хүн эвгүй бол шавар хэрэм мэт хэврэг.",
+    "traditional": "ᠬᠣᠷᠢᠨ ᠬᠦᠮᠦᠨ ᠡᠪ ᠦᠭᠡᠢ ᠪᠣᠯ ᠰᠢᠪᠠᠷ ᠬᠡᠷᠡᠮ ᠮᠡᠲᠦ ᠬᠡᠪᠡᠷᠡᠭ ᠃",
+    "romanization": "qorin kümün eb-ügei bol sibar kerem metü kebereg ."
+  },
+  {
+    "id": "MGL-GRAMMAR-04366",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Түүн шиг сайн хүн өөр байхгүй байх.",
+    "traditional": "ᠲᠡᠭᠦᠨ ᠰᠢᠭ ᠰᠠᠶᠢᠨ ᠬᠦᠮᠦᠨ ᠥᠪᠡᠷ ᠪᠠᠶᠢᠬᠤ ᠦᠭᠡᠢ ᠪᠠᠶᠢᠬᠤ ᠃",
+    "romanization": "tegün siɣ sayin kümün öber bayiqu-ügei bayiqu ."
+  },
+  {
+    "id": "MGL-GRAMMAR-04367",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Би багш шигээ хүн болохыг хүсдэг.",
+    "traditional": "ᠪᠢ ᠪᠠᠭᠰᠢ ᠰᠢᠭ ᠢᠶᠡᠨ ᠬᠦᠮᠦᠨ ᠪᠣᠯᠬᠤ ᠶᠢ ᠬᠦᠰᠡᠳᠡᠭ ᠃",
+    "romanization": "bi baɣsi siɣ-iyan kümün bolqu-yi küsedeg ."
+  },
+  {
+    "id": "MGL-GRAMMAR-04368",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Алим шиг адил улаан хацартай хүүхэн олон бий.",
+    "traditional": "ᠠᠯᠢᠮ᠎ᠠ ᠠᠳᠠᠯᠢ ᠤᠯᠠᠭᠠᠨ ᠬᠠᠴᠠᠷᠲᠠᠢ ᠬᠡᠦᠬᠡᠨ ᠣᠯᠠᠨ ᠪᠤᠢ ᠃",
+    "romanization": "alim-a adali ulaɣan qachartai keüken olan bui ."
+  },
+  {
+    "id": "MGL-GRAMMAR-04369",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Тэр эмэгтэй хүүхэд адил зантай.",
+    "traditional": "ᠲᠡᠷᠡ ᠡᠮᠡᠭᠲᠡᠢ ᠬᠡᠦᠬᠡᠳ ᠠᠳᠠᠯᠢ ᠵᠠᠩ ᠲᠠᠢ ᠃",
+    "romanization": "tere emegtei keüked adali jang-tai ."
+  },
+  {
+    "id": "MGL-GRAMMAR-04370",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Монголд ирэхийн тулд виз авах хэрэгтэй.",
+    "traditional": "ᠮᠣᠩᠭᠣᠯ ᠳᠤ ᠢᠷᠡᠬᠦ ᠶᠢᠨ ᠲᠤᠯᠠᠳᠠ ᠸᠢᠽᠠ ᠠᠪᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠢ ᠃",
+    "romanization": "mongɣol-du irekü-yin tulada wisa abqu keregtei .",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ ᠳᠤ ᠢᠷᠡᠬᠦ ᠶᠢᠨ ᠲᠤᠯᠠᠳᠠ ᠸᠢᠽᠠ ᠠᠪᠬᠤ ᠬᠡᠷᠡᠭᠲᠡᠢ ᠃"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-04371",
+    "category": "Morphology: Adverbs & Postpositions",
+    "cyrillic": "Чи юуны тулд энэ бүхнийг хийж байна вэ?",
+    "traditional": "ᠴᠢ ᠶᠠᠭᠤᠨ ᠤ ᠲᠤᠯᠠᠳᠠ ᠡᠨᠡ ᠪᠦᠬᠦᠨ ᠢ ᠬᠢᠵᠦ ᠪᠠᠶᠢᠨ᠎ᠠ ᠪᠤᠢ?",
+    "romanization": "chi yaɣun-u tulada ene bükün-i kijü bayin-a bui ?"
+  },
+  {
+    "id": "MGL-GRAMMAR-04823",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Би ямар азгүй хүн бэ!",
+    "traditional": "ᠪᠢ ᠶᠠᠮᠠᠷ ᠠᠵᠢ ᠦᠭᠡᠢ ᠬᠦᠮᠦᠨ ᠪᠤᠢᠡ᠃",
+    "romanization": "Bi yamar azgüi khün be!",
+    "variants": [
+      "ᠪᠢ ᠶᠠᠮᠠᠷ ᠠᠵᠢ ᠦᠭᠡᠢ ᠬᠦᠮᠦᠨ ᠪᠤᠢᠡ!"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-04824",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Би өдөр шөнөгүй ажилласан.",
+    "traditional": "ᠪᠢ ᠡᠳᠦᠷ ᠰᠥᠨᠢ ᠦᠭᠡᠢ ᠠᠵᠢᠯᠯᠠᠭᠰᠠᠨ ᠃",
+    "romanization": "Bi ödör shönögüi ajillasan."
+  },
+  {
+    "id": "MGL-GRAMMAR-04825",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Эрдэм үгүй бол мөхөл.",
+    "traditional": "ᠡᠷᠳᠡᠮ ᠦᠭᠡᠢ ᠪᠣᠯ ᠮᠥᠬᠥᠯ ᠃",
+    "romanization": "Erdem ügüi bol mökhöl."
+  },
+  {
+    "id": "MGL-GRAMMAR-04826",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Тэр өчигдөр ирсэнгүй.",
+    "traditional": "ᠲᠡᠷᠡ ᠥᠴᠦᠭᠡᠳᠦᠷ ᠢᠷᠡᠭᠰᠡᠨ ᠦᠭᠡᠢ ᠃",
+    "romanization": "Ter öchigdör irsengüi."
+  },
+  {
+    "id": "MGL-GRAMMAR-04827",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Би үүнийг хийж чадсангүй.",
+    "traditional": "ᠪᠢ ᠡᠭᠦᠨ ᠢ ᠬᠢᠵᠤ ᠴᠢᠳᠠᠭᠰᠠᠨ ᠦᠭᠡᠢ ᠃",
+    "romanization": "Bi üüniig khiij chadsangüi."
+  },
+  {
+    "id": "MGL-GRAMMAR-04828",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Манай ах хөдөө явсангүй.",
+    "traditional": "ᠮᠠᠨᠠᠢ ᠠᠬ᠎ᠠ ᠬᠥᠳᠡᠭᠡ ᠶᠠᠪᠤᠭᠰᠠᠨ ᠦᠭᠡᠢ ᠃",
+    "romanization": "Manai akh khödöö yavsangüi."
+  },
+  {
+    "id": "MGL-GRAMMAR-04829",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Энд тамхи татаж болохгүй.",
+    "traditional": "ᠡᠨᠳᠡ ᠲᠠᠮᠠᠬᠢ ᠲᠠᠲᠠᠵᠤ ᠪᠣᠯᠬᠤ ᠦᠭᠡᠢ ᠃",
+    "romanization": "End tamkhi tatakh bolokhgüi."
+  },
+  {
+    "id": "MGL-GRAMMAR-04830",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Би хятад хэлийг хэзээ ч сурахгүй байх.",
+    "traditional": "ᠪᠢ ᠬᠢᠲᠠᠳ ᠬᠡᠯᠡ ᠶᠢ ᠬᠡᠵᠢᠶ᠎ᠡ ᠴᠤ ᠰᠤᠷᠬᠤ ᠦᠭᠡᠢ ᠪᠠᠶᠢᠬᠤ ᠃",
+    "romanization": "Bi khyatad kheliig khezee ch surakhgüi baikh."
+  },
+  {
+    "id": "MGL-GRAMMAR-04831",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Би түүнтэй ярьдаггүй.",
+    "traditional": "ᠪᠢ ᠲᠡᠭᠦᠨ ᠲᠡᠢ ᠶᠠᠷᠢᠳᠠᠭ ᠦᠭᠡᠢ ᠃",
+    "romanization": "Bi tüüntei yar'daggüi."
+  },
+  {
+    "id": "MGL-GRAMMAR-04832",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Тэр мах иддэггүй.",
+    "traditional": "ᠲᠡᠷᠡ ᠮᠢᠬ᠎ᠠ ᠢᠳᠡᠳᠡᠭ ᠦᠭᠡᠢ ᠃",
+    "romanization": "Ter makh iddaggüi."
+  },
+  {
+    "id": "MGL-GRAMMAR-04833",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Их хаан үгүй болов.",
+    "traditional": "ᠶᠡᠬᠡ ᠬᠠᠭᠠᠨ ᠦᠭᠡᠢ ᠪᠣᠯᠪᠠ ᠃",
+    "romanization": "Ikh khaan ügüi bolov."
+  },
+  {
+    "id": "MGL-GRAMMAR-04834",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Мөнгөнд дургүй хүн нэг ч үгүй.",
+    "traditional": "ᠮᠥᠩᠭᠥᠨ ᠳᠦ ᠳᠤᠷᠠ ᠦᠭᠡᠢ ᠬᠦᠮᠦᠨ ᠨᠢᠭᠡ ᠴᠤ ᠦᠭᠡᠢ ᠃",
+    "romanization": "Möngönd durgüi khün neg ch ügüi."
+  },
+  {
+    "id": "MGL-GRAMMAR-04835",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Та гэр бүлтэй юү? Үгүй.",
+    "traditional": "ᠲᠠ ᠭᠡᠷ ᠪᠦᠯᠢ ᠲᠡᠢ ᠶᠦᠦ﹖ ᠦᠭᠡᠢ ᠃",
+    "romanization": "Ta ger bültei yüü? Ügüi."
+  },
+  {
+    "id": "MGL-GRAMMAR-04836",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Та монголоор ярьдаг уу? Үгүй.",
+    "traditional": "ᠲᠠ ᠮᠣᠩᠭᠣᠯ ᠢᠶᠠᠷ ᠶᠠᠷᠢᠳᠠᠭ ᠤᠤ﹖ ᠦᠭᠡᠢ ᠃",
+    "romanization": "Ta mongoloor yaridag uu? Ügüi.",
+    "variants": [
+      "ᠲᠠ ᠮᠣᠩᠭᠤᠯ ᠢᠶᠠᠷ ᠶᠠᠷᠢᠳᠠᠭ ᠤᠤ﹖ ᠦᠭᠡᠢ ᠃"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-04837",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Би явахгүй (бол) болохгүй.",
+    "traditional": "ᠪᠢ ᠶᠠᠪᠤᠬᠤ ᠦᠭᠡᠢ (ᠪᠣᠯ) ᠪᠣᠯᠬᠤ ᠦᠭᠡᠢ ᠃",
+    "romanization": "Bi yavakhgüi (bol) bolokhgüi."
+  },
+  {
+    "id": "MGL-GRAMMAR-04838",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Тэр ирсэн үү, үгүй юү гэдгийг би мэдэхгүй.",
+    "traditional": "ᠲᠡᠷᠡ ᠢᠷᠡᠭᠰᠡᠨ ᠦᠦ᠂ ᠦᠭᠡᠢ ᠶᠦᠦ ᠭᠡᠳᠡᠭ ᠢ ᠪᠢ ᠮᠡᠳᠡᠬᠦ ᠦᠭᠡᠢ ᠃",
+    "romanization": "Ter irsen üü, ügüi yüü gedgiig bi medekhgüi."
+  },
+  {
+    "id": "MGL-GRAMMAR-04839",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Надад мөнгө алга.",
+    "traditional": "ᠨᠠᠳᠠᠳᠤ ᠮᠥᠩᠭᠥ ᠠᠯᠭ᠎ᠠ ᠃",
+    "romanization": "Nadad möngö alga."
+  },
+  {
+    "id": "MGL-GRAMMAR-04840",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Тэр өнөөдөр хичээлдээ алга байна.",
+    "traditional": "ᠲᠡᠷᠡ ᠥᠨᠦᠳᠦᠷ ᠬᠢᠴᠢᠶᠡᠯ ᠳᠦ ᠪᠡᠨ ᠠᠯᠭ᠎ᠠ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+    "romanization": "Ter önöödör khicheeldee alga baina."
+  },
+  {
+    "id": "MGL-GRAMMAR-04841",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Бид нар баярлаж ханахгүй алга даа.",
+    "traditional": "ᠪᠢᠳᠡ ᠨᠠᠷ ᠪᠠᠶᠠᠷᠯᠠᠵᠤ ᠬᠠᠨᠤᠬᠤ ᠦᠭᠡᠢ ᠠᠯᠭ᠎ᠠ ᠳᠠᠭ᠎ᠠ ᠃",
+    "romanization": "Bid nar bayarlaj khanakhgüi alga daa."
+  },
+  {
+    "id": "MGL-GRAMMAR-04842",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Тэр зүгээр л алга болчихлоо.",
+    "traditional": "ᠲᠡᠷᠡ ᠵᠦᠭᠡᠷ ᠯᠠ ᠠᠯᠭ᠎ᠠ ᠪᠣᠯᠴᠢᠬᠠᠯ᠎ᠠ ᠃",
+    "romanization": "Ter zügeer l alga bolchikhloo."
+  },
+  {
+    "id": "MGL-GRAMMAR-04843",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Тэр намайг үл ойшоов.",
+    "traditional": "ᠲᠡᠷᠡ ᠨᠠᠮᠠᠶᠢ ᠦᠯᠦ ᠣᠶᠢᠰᠢᠶᠠᠪᠠ ᠃",
+    "romanization": "Ter namaig ül oishoov."
+  },
+  {
+    "id": "MGL-GRAMMAR-04844",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Тэр үүнийг үл зөвшөөрч гарын үсэг зурахаас татгалзав.",
+    "traditional": "ᠲᠡᠷᠡ ᠡᠭᠦᠨ ᠢ ᠦᠯᠦ ᠵᠥᠪᠰᠢᠶᠡᠷᠴᠦ ᠭᠠᠷ ᠤᠨ ᠦᠰᠦᠭ ᠵᠢᠷᠤᠬᠤ ᠠᠴᠠ ᠲᠠᠲᠠᠭᠠᠯᠵᠠᠪᠠ ᠃",
+    "romanization": "Ter üüniig ül zövshöörch garyn üseg zurakhaas tatgalzav."
+  },
+  {
+    "id": "MGL-GRAMMAR-04845",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Та үүнийг үл зөвшөөрвөл гарын үсэг зурж үл болно.",
+    "traditional": "ᠲᠠ ᠡᠭᠦᠨ ᠢ ᠦᠯᠦ ᠵᠥᠪᠰᠢᠶᠡᠷᠪᠡᠯ ᠭᠠᠷ ᠤᠨ ᠦᠰᠦᠭ ᠵᠢᠷᠤᠵᠤ ᠦᠯᠦ ᠪᠣᠯᠣᠨ᠎ᠠ ᠃",
+    "romanization": "Ta üüniig ül zövshöörvöl garyn üseg zurj ül bolno."
+  },
+  {
+    "id": "MGL-GRAMMAR-04846",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Ах нь дүүгээ өнөөдөр үл оловч маргааш заавал олно гэж бодлоо.",
+    "traditional": "ᠠᠬ᠎ᠠ ᠨᠢ ᠳᠡᠭᠦᠦ ᠪᠡᠨ ᠥᠨᠦᠳᠦᠷ ᠦᠯᠦ ᠣᠯᠣᠪᠠᠴᠤ ᠮᠠᠷᠭᠠᠰᠢ ᠵᠠᠭᠠᠪᠠᠯ ᠣᠯᠣᠨ᠎ᠠ ᠭᠡᠵᠦ ᠪᠣᠳᠣᠯᠤᠭ᠎ᠠ ᠃",
+    "romanization": "Akh n' düügee önöödör ül olovch margaash zaaval olno gej bodloo.",
+    "variants": [
+      "ᠠᠬ᠎ᠠ ᠨᠢ ᠳᠡᠭᠦᠦ ᠪᠡᠨ ᠥᠨᠦᠳᠦᠷ ᠦᠯᠦ ᠣᠯᠣᠪᠠᠴᠤ ᠮᠠᠷᠭᠠᠰᠢ ᠵᠢᠭᠠᠪᠠᠯ ᠣᠯᠣᠨ᠎ᠠ ᠭᠡᠵᠦ ᠪᠣᠳᠣᠯᠤᠭ᠎ᠠ ᠃"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-04847",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Тамхи татаж үл болно!",
+    "traditional": "ᠲᠠᠮᠠᠬᠢ ᠲᠠᠲᠠᠵᠤ ᠦᠯᠦ ᠪᠣᠯᠣᠨ᠎ᠠ ᠃",
+    "romanization": "Tamkhi tatakh ül bolno!",
+    "variants": [
+      "ᠲᠠᠮᠠᠬᠢ ᠲᠠᠲᠠᠵᠤ ᠦᠯᠦ ᠪᠣᠯᠣᠨ᠎ᠠ !"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-04848",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Орохыг үл зөвшөөрнө!",
+    "traditional": "ᠣᠷᠣᠬᠤ ᠶᠢ ᠦᠯᠦ ᠵᠥᠪᠰᠢᠶᠡᠷᠨ᠎ᠡ ᠃",
+    "romanization": "Orokhyg ül zövshöörnö!",
+    "variants": [
+      "ᠣᠷᠣᠬᠤ ᠶᠢ ᠦᠯᠦ ᠵᠥᠪᠰᠢᠶᠡᠷᠡᠨ᠎ᠡ ᠃",
+      "ᠣᠷᠣᠬᠤ ᠶᠢ ᠦᠯᠦ ᠵᠥᠪᠰᠢᠶᠡᠷᠨ᠎ᠡ !",
+      "ᠣᠷᠣᠬᠤ ᠶᠢ ᠦᠯᠦ ᠵᠥᠪᠰᠢᠶᠡᠷᠡᠨ᠎ᠡ !"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-04849",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Та үүнийг эс мэдвээс хэн мэдэх билээ?",
+    "traditional": "ᠲᠠ ᠡᠭᠦᠨ ᠢ ᠡᠰᠡ ᠮᠡᠳᠡᠪᠡᠰᠦ ᠬᠡᠨ ᠮᠡᠳᠡᠬᠦ ᠪᠢᠯᠡᠢ﹖",
+    "romanization": "Ta üüniig es medvees khen medekh bilee?"
+  },
+  {
+    "id": "MGL-GRAMMAR-04850",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Эс сурвал эс мэднэ.",
+    "traditional": "ᠡᠰᠡ ᠰᠤᠷᠪᠠᠯ ᠡᠰᠡ ᠮᠡᠳᠡᠨ᠎ᠡ ᠃",
+    "romanization": "Es surval es medne."
+  },
+  {
+    "id": "MGL-GRAMMAR-04851",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Айвал бүү хий, хийвэл бүү ай.",
+    "traditional": "ᠠᠶᠢᠪᠠᠯ ᠪᠦᠦ ᠬᠢᠢ᠂ ᠬᠢᠢᠪᠡᠯ ᠪᠦᠦ ᠠᠶᠢ ᠃",
+    "romanization": "Aival büü khii, khiivel büü ai."
+  },
+  {
+    "id": "MGL-GRAMMAR-04852",
+    "category": "Morphology: Conjunctions & Particles",
+    "cyrillic": "Муу хүнд бүү найд.",
+    "traditional": "ᠮᠠᠭᠤ ᠬᠦᠮᠦᠨ ᠳᠦ ᠪᠦᠦ ᠨᠠᠶᠢᠳᠠ ᠃",
+    "romanization": "Muu khünd büü naid."
+  },
+  {
+    "id": "MGL-GRAMMAR-05364",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Би энэ ширээг модоор хийсэн.",
+    "traditional": "ᠪᠢ ᠡᠨᠡ ᠰᠢᠷᠡᠭᠡ ᠶᠢ ᠮᠣᠳᠣ ᠪᠠᠷ ᠬᠢᠭᠰᠡᠨ ᠃",
+    "romanization": "Bi ene shireeg modoor khiisen."
+  },
+  {
+    "id": "MGL-GRAMMAR-05365",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Би эгчээрээ дээл хийлгэсэн.",
+    "traditional": "ᠪᠢ ᠡᠭᠴᠢ ᠪᠡᠷ ᠢᠶᠡᠨ ᠳᠡᠪᠡᠯ ᠬᠢᠯᠭᠡᠭᠰᠡᠨ ᠃",
+    "romanization": "Bi egcheeree deel khiilgesen."
+  },
+  {
+    "id": "MGL-GRAMMAR-05366",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Би чамд туслая.",
+    "traditional": "ᠪᠢ ᠴᠢᠮᠠᠳᠤ ᠲᠤᠰᠠᠯᠠᠶ᠎ᠠ ᠃",
+    "romanization": "Bi chamd tuslay."
+  },
+  {
+    "id": "MGL-GRAMMAR-05367",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Над руу үүний тухай утсаар яриарай.",
+    "traditional": "ᠨᠠᠳᠠ ᠷᠤᠭᠤ ᠡᠭᠦᠨ ᠦ ᠲᠤᠬᠠᠢ ᠤᠲᠠᠰᠤ ᠪᠠᠷ ᠶᠠᠷᠢᠶᠠᠷᠠᠢ ᠃",
+    "romanization": "Nad ruu üünii tukhai utsaar yariarei."
+  },
+  {
+    "id": "MGL-GRAMMAR-05368",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Чи түүнд бэлэг өгөв үү?",
+    "traditional": "ᠴᠢ ᠲᠡᠭᠦᠨ ᠳᠦ ᠪᠡᠯᠡᠭ ᠥᠭᠪᠡ ᠤᠤ ﹖",
+    "romanization": "Chi tüünd beleg ögöv üü?"
+  },
+  {
+    "id": "MGL-GRAMMAR-05369",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Би монгол багшаар англи хэл заалгадаг.",
+    "traditional": "ᠪᠢ ᠮᠣᠩᠭᠣᠯ ᠪᠠᠭᠰᠢ ᠪᠠᠷ ᠠᠩᠭᠯᠢ ᠬᠡᠯᠡ ᠵᠢᠭᠠᠯᠭᠠᠳᠠᠭ ᠃",
+    "romanization": "Bi mongol bagshaar angli khel zaalgadag.",
+    "variants": [
+      "ᠪᠢ ᠮᠣᠩᠭᠤᠯ ᠪᠠᠭᠰᠢ ᠪᠠᠷ ᠠᠩᠭᠯᠢ ᠬᠡᠯᠡ ᠵᠢᠭᠠᠯᠭᠠᠳᠠᠭ ᠃"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-05370",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Танд улаан цэцэг таалагддаггүй юү?",
+    "traditional": "ᠲᠠᠨ ᠳᠤ ᠤᠯᠠᠭᠠᠨ ᠴᠡᠴᠡᠭ ᠲᠠᠭᠠᠯᠠᠭᠳᠠᠳᠠᠭ ᠦᠭᠡᠢ ᠶᠠᠭᠤ ﹖",
+    "romanization": "Tand ulaan tsetseg taalagddaggüi yü?"
+  },
+  {
+    "id": "MGL-GRAMMAR-05371",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Аав минь модон сандал хийсэн.",
+    "traditional": "ᠠᠪᠤ ᠮᠢᠨᠢ ᠮᠣᠳᠣᠨ ᠰᠠᠨᠳᠠᠯᠢ ᠬᠢᠭᠰᠡᠨ ᠃",
+    "romanization": "Aav min' modon sandal khiisen."
+  },
+  {
+    "id": "MGL-GRAMMAR-05372",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Та усан онгоцоор явж үзсэн үү?",
+    "traditional": "ᠲᠠ ᠤᠰᠤᠨ ᠣᠩᠭᠣᠴᠠ ᠪᠠᠷ ᠶᠠᠪᠤᠵᠤ ᠦᠵᠡᠭᠰᠡᠨ ᠤᠤ ﹖",
+    "romanization": "Ta usan ongotsoor yavj üzsen üü?"
+  },
+  {
+    "id": "MGL-GRAMMAR-05373",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Морьтой хүн ирэв.",
+    "traditional": "ᠮᠣᠷᠢᠲᠠᠢ ᠬᠦᠮᠦᠨ ᠢᠷᠡᠪᠡ ᠃",
+    "romanization": "Moritoi khün irev."
+  },
+  {
+    "id": "MGL-GRAMMAR-05374",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Энэ дэндүү дэмий ажил юм.",
+    "traditional": "ᠡᠨᠡ ᠳᠡᠨᠳᠡᠭᠦ ᠳᠡᠮᠡᠢ ᠠᠵᠢᠯ ᠶᠤᠮ ᠃",
+    "romanization": "Ene dendüü demii ajil yum."
+  },
+  {
+    "id": "MGL-GRAMMAR-05375",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Чи тэс буруу хариу өгсөн.",
+    "traditional": "ᠴᠢ ᠲᠡᠰ ᠪᠤᠷᠤᠭᠤ ᠬᠠᠷᠢᠭᠤ ᠥᠭᠭᠦᠭᠰᠡᠨ ᠃",
+    "romanization": "Chi tes buruu khariu ögsön."
+  },
+  {
+    "id": "MGL-GRAMMAR-05376",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Тэр оюутан бол миний дүүгийн найз.",
+    "traditional": "ᠲᠡᠷᠡ ᠣᠶᠣᠲᠠᠨ ᠪᠣᠯ ᠮᠢᠨᠤ ᠳᠡᠭᠦᠦ ᠶᠢᠨ ᠨᠠᠶᠢᠵᠠ ᠃",
+    "romanization": "Ter oyutan bol minii düügiin naiz."
+  },
+  {
+    "id": "MGL-GRAMMAR-05377",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Эдгээр номыг унш!",
+    "traditional": "ᠡᠳᠡᠭᠡᠷ ᠨᠣᠮ ᠢ ᠤᠩᠰᠢ ᠃",
+    "romanization": "Edgeer nomyg unsh!",
+    "variants": [
+      "ᠡᠳᠡᠭᠡᠷ ᠨᠣᠮ ᠢ ᠤᠩᠰᠢ !"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-05378",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Үдэшлэг хоёр цаг үргэлжилсэн.",
+    "traditional": "ᠦᠳᠡᠰᠢᠯᠡᠭ ᠬᠣᠶᠠᠷ ᠴᠠᠭ ᠦᠷᠭᠦᠯᠵᠢᠯᠡᠭᠰᠡᠨ ᠃",
+    "romanization": "Üdeshleg khoyor tsag ürgeljilsen."
+  },
+  {
+    "id": "MGL-GRAMMAR-05379",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Танд олон монгол ном бий юү?",
+    "traditional": "ᠲᠠᠨ ᠳᠤ ᠣᠯᠠᠨ ᠮᠣᠩᠭᠣᠯ ᠨᠣᠮ ᠪᠤᠢ ᠶᠠᠭᠤ ﹖",
+    "romanization": "Tand olon mongol nom bii yü?",
+    "variants": [
+      "ᠲᠠᠨ ᠳᠤ ᠣᠯᠠᠨ ᠮᠣᠩᠭᠤᠯ ᠨᠣᠮ ᠪᠤᠢ ᠶᠠᠭᠤ ﹖"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-05380",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Та ирэх жил хөдөө явах уу?",
+    "traditional": "ᠲᠠ ᠢᠷᠡᠬᠦ ᠵᠢᠯ ᠬᠥᠳᠡᠭᠡ ᠶᠠᠪᠤᠬᠤ ᠤᠤ ﹖",
+    "romanization": "Ta irekh jil khödöö yavakh uu?"
+  },
+  {
+    "id": "MGL-GRAMMAR-05381",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Хүүхдүүд гадаа тоглож байна.",
+    "traditional": "ᠬᠡᠦᠬᠡᠳ ᠦᠳ ᠭᠠᠳᠠᠭᠠᠨ᠎ᠠ ᠲᠣᠭᠯᠠᠵᠤ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+    "romanization": "Khüükhdüüd gadaa togloj baina."
+  },
+  {
+    "id": "MGL-GRAMMAR-05382",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Энд зочид буудал байна.",
+    "traditional": "ᠡᠨᠳᠡ ᠵᠣᠴᠢᠳ ᠪᠠᠭᠤᠳᠠᠯ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+    "romanization": "End zochid buudal baina."
+  },
+  {
+    "id": "MGL-GRAMMAR-05383",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Би 3 өрөө байранд амьдардаг.",
+    "traditional": "ᠪᠢ ᠭᠤᠷᠪᠠᠨ ᠥᠷᠥᠭᠡ ᠪᠠᠶᠢᠷᠢᠨ ᠳᠤ ᠠᠮᠢᠳᠤᠷᠠᠳᠠᠭ ᠃",
+    "romanization": "Bi gurvan öröö bairand am'dardag."
+  },
+  {
+    "id": "MGL-GRAMMAR-05384",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Тэр орон дээр хэвтэж байна.",
+    "traditional": "ᠲᠡᠷᠡ ᠣᠷᠣᠨ ᠳᠡᠭᠡᠷ᠎ᠡ ᠬᠡᠪᠲᠡᠵᠦ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+    "romanization": "Ter oron deer khevtej baina."
+  },
+  {
+    "id": "MGL-GRAMMAR-05385",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Ийш тийш битгий гүйгээрэй.",
+    "traditional": "ᠡᠶᠢᠰᠢ ᠲᠡᠶᠢᠰᠢ ᠪᠢᠲᠡᠭᠡᠢ ᠭᠦᠶᠢᠭᠡᠷᠡᠢ ᠃",
+    "romanization": "Iish tiish bitgii güigeerei."
+  },
+  {
+    "id": "MGL-GRAMMAR-05386",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Тэр хойноос ирсэн.",
+    "traditional": "ᠲᠡᠷᠡ ᠬᠣᠶᠢᠨᠠ ᠠᠴᠠ ᠢᠷᠡᠭᠰᠡᠨ ᠃",
+    "romanization": "Ter khoinoos irsen."
+  },
+  {
+    "id": "MGL-GRAMMAR-05387",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Миний хүү сургуулиасаа ирсэн.",
+    "traditional": "ᠮᠢᠨᠤ ᠬᠦᠦ ᠰᠤᠷᠭᠠᠭᠤᠯᠢ ᠠᠴᠠ ᠪᠠᠨ ᠢᠷᠡᠭᠰᠡᠨ ᠃",
+    "romanization": "Minii khüü surguuliaasaa irsen."
+  },
+  {
+    "id": "MGL-GRAMMAR-05388",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Тэр Монголд хэзээ ирсэн бэ?",
+    "traditional": "ᠲᠡᠷᠡ ᠮᠣᠩᠭᠣᠯ ᠳᠤ ᠬᠡᠵᠢᠶᠡ ᠢᠷᠡᠭᠰᠡᠨ ᠪᠤᠢ ﹖",
+    "romanization": "Ter Mongold khezee irsen be?",
+    "variants": [
+      "ᠲᠡᠷᠡ ᠮᠣᠩᠭᠤᠯ ᠳᠤ ᠬᠡᠵᠢᠶᠡ ᠢᠷᠡᠭᠰᠡᠨ ᠪᠤᠢ ﹖"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-05389",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Бид машинаар Дархан хүртэл явсан.",
+    "traditional": "ᠪᠢᠳᠡ ᠮᠠᠰᠢᠨ ᠢᠶᠠᠷ ᠳᠠᠷᠬᠠᠨ ᠬᠦᠷᠲᠡᠯ᠎ᠡ ᠶᠠᠪᠤᠭᠰᠠᠨ ᠃",
+    "romanization": "Bid mashinaar Darkhan khürtel yavsan."
+  },
+  {
+    "id": "MGL-GRAMMAR-05390",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Шувуу дээгүүр нисч байна.",
+    "traditional": "ᠰᠢᠪᠠᠭᠤ ᠳᠡᠭᠡᠭᠦᠷ ᠨᠢᠰᠴᠦ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+    "romanization": "Shuvuu deegüür nisch baina."
+  },
+  {
+    "id": "MGL-GRAMMAR-05391",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Хойгуур мал туусан хүн явж байна.",
+    "traditional": "ᠬᠣᠶᠢᠭᠤᠷ ᠮᠠᠯ ᠲᠠᠭᠤᠭᠰᠠᠨ ᠬᠦᠮᠦᠨ ᠶᠠᠪᠤᠵᠤ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+    "romanization": "Khoiguur mal tuusan khün yavj baina."
+  },
+  {
+    "id": "MGL-GRAMMAR-05392",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Туул голын хөвөөгөөр олон хүн зугаалж байна.",
+    "traditional": "ᠲᠣᠭᠣᠯᠠ ᠭᠣᠣᠯ ᠤᠨ ᠬᠥᠪᠡᠭᠡ ᠪᠡᠷ ᠣᠯᠠᠨ ᠬᠦᠮᠦᠨ ᠵᠤᠭᠠᠴᠠᠯᠠᠵᠤ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+    "romanization": "Tuul golyn khövöögöör olon khün zugaalj baina."
+  },
+  {
+    "id": "MGL-GRAMMAR-05393",
+    "category": "Syntax: Sentence Structure, Clauses & Word Order",
+    "cyrillic": "Туул гол Улаанбаатар хотын урдуур урсдаг.",
+    "traditional": "ᠲᠣᠭᠣᠯᠠ ᠭᠣᠣᠯ ᠤᠯᠠᠭᠠᠨᠪᠠᠭᠠᠲᠤᠷ ᠬᠣᠲᠠ ᠶᠢᠨ ᠤᠷᠳᠤᠭᠤᠷ ᠤᠷᠤᠰᠤᠳᠠᠭ ᠃",
+    "romanization": "Tuul gol Ulaanbaatar khotyn urduur ursdag."
+  },
+  {
+    "id": "MGL-GRAMMAR-05691",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Би нохойноос айдаг.",
+    "traditional": "ᠪᠢ ᠨᠣᠬᠠᠢ ᠠᠴᠠ ᠠᠶᠤᠳᠠᠭ ᠃",
+    "romanization": "Bi noqai-ača ayudag."
+  },
+  {
+    "id": "MGL-GRAMMAR-05692",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Багшаас хичээлийн тухай асууя.",
+    "traditional": "ᠪᠠᠭᠰᠢ ᠠᠴᠠ ᠬᠢᠴᠢᠶᠡᠯ ᠦᠨ ᠲᠤᠬᠠᠢ ᠠᠰᠠᠭᠤᠶ᠎ᠠ ᠃",
+    "romanization": "Baγsi-ača kičiyel-ün tuqai asaγuy-a."
+  },
+  {
+    "id": "MGL-GRAMMAR-05693",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Танд маш их баярлалаа.",
+    "traditional": "ᠲᠠᠨ ᠳᠤ ᠮᠠᠰᠢ ᠶᠡᠬᠡ ᠪᠠᠶᠠᠷᠯᠠᠯ᠎ᠠ ᠃",
+    "romanization": "Tan-du maši yeke bayarlala."
+  },
+  {
+    "id": "MGL-GRAMMAR-05694",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Би чамд гомдоогүй.",
+    "traditional": "ᠪᠢ ᠴᠢᠮᠠᠳᠤ ᠭᠣᠮᠣᠳᠣᠭᠠᠰᠣᠨ ᠦᠭᠡᠢ ᠃",
+    "romanization": "Bi čimadu gomodoγsan-ügei."
+  },
+  {
+    "id": "MGL-GRAMMAR-05695",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Би монгол хоолонд дассан.",
+    "traditional": "ᠪᠢ ᠮᠣᠩᠭᠣᠯ ᠬᠣᠭᠣᠯᠠᠨ ᠳᠤ ᠳᠠᠰᠴᠢᠬᠠᠢ ᠃",
+    "romanization": "Bi mongγol qoγulan-du dasčaqai.",
+    "variants": [
+      "ᠪᠢ ᠮᠣᠩᠭᠤᠯ ᠬᠣᠭᠣᠯᠠᠨ ᠳᠤ ᠳᠠᠰᠴᠢᠬᠠᠢ ᠃"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-05696",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Тэр энэ охинд дурлажээ.",
+    "traditional": "ᠲᠡᠷᠡ ᠡᠨᠡ ᠥᠬᠢᠨ ᠳᠦ ᠳᠤᠷᠠᠯᠠᠵᠠᠢ ᠃",
+    "romanization": "Tere ene ökin-dü duralajai."
+  },
+  {
+    "id": "MGL-GRAMMAR-05697",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Би чамд итгэж байна.",
+    "traditional": "ᠪᠢ ᠴᠢᠮᠠᠳᠤ ᠢᠲᠡᠭᠡᠵᠦ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+    "romanization": "Bi čimadu itegejü baina."
+  },
+  {
+    "id": "MGL-GRAMMAR-05698",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Би чамд найдаж байна.",
+    "traditional": "ᠪᠢ ᠴᠢᠮᠠᠳᠤ ᠨᠠᠶᠢᠳᠠᠵᠤ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+    "romanization": "Bi čimadu nayidaju baina."
+  },
+  {
+    "id": "MGL-GRAMMAR-05699",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Та битгий санаа зовоорой.",
+    "traditional": "ᠲᠠ ᠪᠢᠲᠡᠭᠡᠢ ᠰᠠᠨᠠᠭ᠎ᠠ ᠵᠣᠪᠠᠭᠠᠷᠠᠢ ᠃",
+    "romanization": "Ta bitügöi sanaγ-a jobaγarai."
+  },
+  {
+    "id": "MGL-GRAMMAR-05700",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Би түүнтэй танилцсан.",
+    "traditional": "ᠪᠢ ᠲᠡᠭᠦᠨ ᠲᠡᠢ ᠲᠠᠨᠢᠯᠴᠠᠭᠰᠠᠨ ᠃",
+    "romanization": "Bi tegün-tei tanilčaγsan."
+  },
+  {
+    "id": "MGL-GRAMMAR-05701",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Надад туслаач!",
+    "traditional": "ᠨᠠᠳᠠᠳᠤ ᠲᠤᠰᠠᠯᠠᠭᠠᠴᠢ ᠎!",
+    "romanization": "Nadadu tusalaγači!"
+  },
+  {
+    "id": "MGL-GRAMMAR-05702",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Би энэ номоос уйдав.",
+    "traditional": "ᠪᠢ ᠡᠨᠡ ᠨᠣᠮ ᠠᠴᠠ ᠤᠶᠢᠳᠤᠪᠠ ᠃",
+    "romanization": "Bi ene nom-ača uyiduba."
+  },
+  {
+    "id": "MGL-GRAMMAR-05703",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Тэр надад уурласан.",
+    "traditional": "ᠲᠡᠷᠡ ᠨᠠᠳᠠᠳᠤ ᠠᠭᠤᠷᠯᠠᠭᠰᠠᠨ ᠃",
+    "romanization": "Tere nadadu aγurlaγsan."
+  },
+  {
+    "id": "MGL-GRAMMAR-05704",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Маргааш багштайгаа уулзана.",
+    "traditional": "ᠮᠠᠷᠭᠠᠰᠢ ᠪᠠᠭᠰᠢ ᠲᠠᠶᠢ ᠪᠠᠨ ᠠᠭᠤᠯᠵᠠᠨ᠎ᠠ ᠃",
+    "romanization": "Marγaši baγsi-tai-ban aγuljan-a."
+  },
+  {
+    "id": "MGL-GRAMMAR-05705",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Би Америк явахыг мөрөөдөж байна.",
+    "traditional": "ᠪᠢ ᠠᠮᠧᠷᠢᠺ ᠶᠠᠪᠤᠬᠤ ᠶᠢ ᠮᠥᠷᠥᠭᠡᠳᠦᠵᠦ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+    "romanization": "Bi amerik yabuqu-yi mörögedüjü baina."
+  },
+  {
+    "id": "MGL-GRAMMAR-05706",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Би эх орноороо бахархдаг.",
+    "traditional": "ᠪᠢ ᠡᠬᠡ ᠣᠷᠣᠨ ᠢᠶᠠᠷ ᠢᠶᠠᠨ ᠪᠠᠬᠠᠷᠬᠠᠳᠠᠭ ᠃",
+    "romanization": "Bi eke oron-iyar-iyan baqarqadaγ."
+  },
+  {
+    "id": "MGL-GRAMMAR-05707",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Байшингаа барьцаалж зээл авав.",
+    "traditional": "ᠪᠠᠶᠢᠰᠢᠩ ᠢᠶᠠᠨ ᠪᠠᠷᠢᠴᠠᠭᠠᠯᠠᠵᠤ ᠵᠡᠭᠡᠯᠢ ᠠᠪᠤᠪᠠ ᠃",
+    "romanization": "Bayišing-iyan baričaγalaju jegeli abuba."
+  },
+  {
+    "id": "MGL-GRAMMAR-05708",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Баяр хөөрөөр бялхаж байна.",
+    "traditional": "ᠪᠠᠶᠠᠷ ᠬᠥᠭᠡᠷ ᠢᠶᠡᠷ ᠪᠢᠯᠬᠠᠵᠤ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+    "romanization": "Bayar köger-iyer bilqaju baina."
+  },
+  {
+    "id": "MGL-GRAMMAR-05709",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Би үүнд гайхаж байна.",
+    "traditional": "ᠪᠢ ᠡᠭᠦᠨ ᠳᠦ ᠭᠠᠶᠢᠬᠠᠵᠤ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+    "romanization": "Bi egün-dü γayiqaju baina."
+  },
+  {
+    "id": "MGL-GRAMMAR-05710",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Мөнгөөр дутагдах.",
+    "traditional": "ᠮᠥᠩᠭᠥ ᠪᠡᠷ ᠳᠤᠲᠠᠭᠳᠠᠬᠤ ᠃",
+    "romanization": "Mönggü-ber dutaγdaqu."
+  },
+  {
+    "id": "MGL-GRAMMAR-05711",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Эмчтэй зөвлөлдөв.",
+    "traditional": "ᠡᠮᠴᠢ ᠲᠡᠢ ᠵᠥᠪᠯᠡᠯᠳᠦᠪᠡ ᠃",
+    "romanization": "Emči-tei jöbleldübe."
+  },
+  {
+    "id": "MGL-GRAMMAR-05712",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Ээждээ зориулав.",
+    "traditional": "ᠡᠵᠢ ᠳᠡᠭᠡᠨ ᠵᠣᠷᠢᠭᠤᠯᠪᠠ ᠃",
+    "romanization": "Eji-degen joriγulba."
+  },
+  {
+    "id": "MGL-GRAMMAR-05713",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Хуультай зөрчилдөж байна.",
+    "traditional": "ᠬᠠᠤᠯᠢ ᠲᠠᠢ ᠵᠥᠷᠢᠴᠢᠯᠳᠦᠵᠦ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+    "romanization": "Qauli-tai jöričildüjü baina."
+  },
+  {
+    "id": "MGL-GRAMMAR-05714",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Хуралд оролцов.",
+    "traditional": "ᠬᠤᠷᠠᠯ ᠳᠤ ᠣᠷᠣᠯᠴᠠᠪᠠ ᠃",
+    "romanization": "Qural-du oralčaba."
+  },
+  {
+    "id": "MGL-GRAMMAR-05715",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Таны саналтай нийлж байна.",
+    "traditional": "ᠲᠠᠨ ᠤ ᠰᠠᠨᠠᠯ ᠲᠠᠢ ᠨᠡᠶᠢᠯᠡᠵᠦ ᠪᠠᠶᠢᠨ᠎ᠠ ᠃",
+    "romanization": "Tan-u sanal-tai neyilejü baina."
+  },
+  {
+    "id": "MGL-GRAMMAR-05716",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Монгол хэлийг сонирхдог.",
+    "traditional": "ᠮᠣᠩᠭᠣᠯ ᠬᠡᠯᠡ ᠶᠢ ᠰᠣᠨᠢᠷᠬᠠᠳᠠᠭ ᠃",
+    "romanization": "Mongγol kele-yi sonirqadaγ.",
+    "variants": [
+      "ᠮᠣᠩᠭᠤᠯ ᠬᠡᠯᠡ ᠶᠢ ᠰᠣᠨᠢᠷᠬᠠᠳᠠᠭ ᠃"
+    ]
+  },
+  {
+    "id": "MGL-GRAMMAR-05717",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Саналаас татгалзав.",
+    "traditional": "ᠰᠠᠨᠠᠯ ᠠᠴᠠ ᠲᠠᠲᠠᠭᠠᠯᠵᠠᠪᠠ ᠃",
+    "romanization": "Sanal-ača tataγaljaba."
+  },
+  {
+    "id": "MGL-GRAMMAR-05718",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Энэ ажлыг би хариуцна.",
+    "traditional": "ᠡᠨᠡ ᠠᠵᠢᠯ ᠢ ᠪᠢ ᠬᠠᠷᠢᠭᠤᠴᠠᠨ᠎ᠠ ᠃",
+    "romanization": "Ene ajil-i bi qariγučan-a."
+  },
+  {
+    "id": "MGL-GRAMMAR-05719",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Танаас хүлцэл өчье.",
+    "traditional": "ᠲᠠᠨ ᠠᠴᠠ ᠬᠦᠯᠢᠴᠡᠯ ᠥᠴᠢᠶ᠎ᠡ ᠃",
+    "romanization": "Tan-ača küličel öčiy-e."
+  },
+  {
+    "id": "MGL-GRAMMAR-05720",
+    "category": "Appendices: Morphological Matrices & Trilingual Index",
+    "cyrillic": "Тийн ялгалын нөхцөл",
+    "traditional": "ᠲᠡᠶᠢᠨ ᠶᠠᠯᠭᠠᠯ ᠤᠨ ᠨᠥᠬᠥᠴᠡᠯ",
+    "romanization": "Tiyin yalγal-un nököčel"
+  }
+]

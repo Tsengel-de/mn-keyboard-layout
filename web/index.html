@@ -11,6 +11,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mongolian&display=swap" rel="stylesheet">
   <style>
+    @font-face {
+      font-family: 'Noto Sans Mongolian';
+      src: url('fonts/NotoSansMongolian-Regular.ttf') format('truetype');
+      font-display: swap;
+    }
+
     :root {
       --primary: #0055a5;
       --primary-hover: #003d75;
@@ -393,7 +399,11 @@
       height: 100%;
       min-height: 340px;
       white-space: pre-wrap;
-      word-break: normal;
+      word-break: keep-all;
+      overflow-wrap: normal;
+      text-rendering: optimizeLegibility;
+      font-feature-settings: "vert" 1;
+      -webkit-font-feature-settings: "vert" 1;
       user-select: text;
     }
     .bichig-num, .upright-num {
@@ -1155,7 +1165,7 @@
         </div>
       </div>
       <div class="converter-output-wrapper">
-        <div id="converted-bichig-output" class="converter-output-box"></div>
+        <div id="converted-bichig-output" class="converter-output-box" lang="mn-Mong"></div>
       </div>
     </div>
   </div>
@@ -1991,6 +2001,10 @@ function convertCurrentText() {
     return;
   }
   if (window.BichigConverter) {
+    if (!window.BichigConverter.isReady()) {
+      alert('Монгол бичгийн толь бичиг ачааллагдаж байна. Түр хүлээнэ үү...');
+      return;
+    }
     const res = window.BichigConverter.convertText(text);
     const panel = document.getElementById('converter-preview-panel');
     const out = document.getElementById('converted-bichig-output');
@@ -2014,6 +2028,7 @@ function convertCurrentText() {
     }
     if (wrapper) {
       wrapper.style.height = autoHeight + 'px';
+      wrapper.scrollLeft = 0;
       const btn = document.getElementById('btn-toggle-conv-height');
       if (btn) btn.innerText = '↕ ' + autoHeight + 'px';
     }
@@ -2544,6 +2559,12 @@ renderKeyboard();
 initTypingEmulation();
 </script>
 <script src="bichig-suggest.js?v=20261121_v36"></script>
-<!-- <script src="bichig-converter.js?v=20261122_v2"></script> -->
+<script src="data/lexicon.js?v=20261122_v4"></script>
+<script src="bichig-converter.js?v=20261123_v1"></script>
+<script>
+  if (window.BichigConverter && window.BichigConverter.initBrowserLexicon) {
+    window.BichigConverter.initBrowserLexicon('data/lexicon.json');
+  }
+</script>
 </body>
 </html>
